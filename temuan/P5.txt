@@ -1,0 +1,183 @@
+(Transcribed by TurboScribe. Go Unlimited to remove this message.)
+
+(0:05 - 0:29)
+Oke selamat malam Chiyo, jadi pada kesempatan kali ini kita mau melakukan testing kepada user dari aplikasi Danta Yoga. Oke, jadi sebelum itu Danta Yoga itu adalah aplikasi untuk pemesanan kelas yoga. Dan disini kita akan melakukan redesign terhadap aplikasi Danta Yoga.
+
+(0:29 - 0:50)
+Jadi kamu bakal ngelakuin maze untuk aplikasi Danta Yoga. Nah, tapi sebelum mulai ada beberapa pertanyaan. Yang pertama, seberapa sering kakak ikut kelas yoga atau olahraga di studio? Pernahnya sendiri, yoga sendiri.
+
+(0:51 - 1:24)
+Oke, terus pernah pakai aplikasi booking atau top up lain nggak? Booking atau top up, kayak oval gitu. Nah, itu kira-kira apa yang kakak suka dan tidak suka dari aplikasi tersebut? Paling repot buat ini sih, ngisi saldonya. Kenapa repotnya tuh? Repotnya tuh kayak harus ngisi nomor rekening kita dulu kan, di transferkan dari rekening ke situ.
+
+(1:24 - 1:35)
+Enaknya tuh kayak kalau mereka ada barcode kiris misalkan. Nah, itu kan langsung screenshot terus bisa ngisi saldo langsung dari situ tuh lebih gampang gitu loh. Oke, itu aja? Yes.
+
+(1:36 - 2:15)
+Oke, kalau misalnya nih, kakak dengar ada kata kuota kelas, menurut kakak artinya apa sih? Kuota kelas? Iya. Kuota kelas? Ini, batas member untuk kelas. Terus apa yang paling kakak pentingkan waktu mendaftar atau membayar suatu kelas? Misalnya mau ikut booking kelas gitu, apa yang paling penting pada saat mendaftar dan mau bayar? Buat bayarnya, yang pasti nominalnya itu harus jelas kan.
+
+(2:15 - 2:26)
+Terus abis itu, angkat pembayarannya juga sama invoice-nya. Kalau udah, ya udah bayar gitu invoice-nya. Itu sih yang paling penting invoice-nya buat jadi bukti.
+
+(2:26 - 2:35)
+Oke, berarti bukti pembayarannya sama kayak history gitu kali ya. Terus, oke, sekarang kita mau melakukan maze. Boleh dicoba.
+
+(2:35 - 2:57)
+Nanti kalau misalnya ada yang bingung atau apa, disebutin aja. Copy link-nya aja kakak. Rifki, Rifki, Rifki.
+
+(2:58 - 3:04)
+Kamu ngancar yang riska. Ngancar yang riska. Ngancar yang riska.
+
+(3:06 - 3:13)
+Tapi kamu jadi objek ngancar aku ya. Minta bayar, minta bayar. Dibayar 2M, makasih mbak.
+
+(3:14 - 3:19)
+Nah, get started. Ini apa nih, gak usah lah ya. Nyalain semuanya.
+
+(3:19 - 3:24)
+Iya, tadi udah. Eh udah, tinggal get started. Itu cuman itu doang.
+
+(3:24 - 3:37)
+Gue kira harus dipencet. Nah ini. Dia gak suka deh dia record-record.
+
+(3:43 - 3:51)
+Astaga. DIY UX sih kalau bisa dimaksimalkan. Merasa terpanggil.
+
+(3:51 - 3:59)
+Pilih 1 page aja. Bukan 1 page, 1 flow aja. Kayak yang pralohin itu kan ada flow apa.
+
+(4:00 - 4:10)
+Itu flow. Ntar record-annya kira-kira gue aja betul-betul record. Ini licik.
+
+(4:13 - 4:22)
+Ini gue beresikin. Kita ilang yang baru dulu ya. Jir.
+
+(4:23 - 4:35)
+Kok bagus? Oh ini? Ini tas gue kan? Iya, ada tasnya. Silahkan. Lihat kotak kelas yang anda miliki.
+
+(4:43 - 5:25)
+Apa ini? Artboard. Tukar-tutupan nih? Gimana itu ya? Udah selesai. Ini magic gue.
+
+(5:27 - 5:31)
+Jujur. Yang pertama. Untuk background.
+
+(5:33 - 5:39)
+Lu bisa bikin yang halaman ini. Halaman ini aja sih gak takut. Padahal dia udah dapet gambar-gambar.
+
+(5:41 - 5:51)
+Cuma dibagian gate doang. Kalau postcode kayaknya di sini. Dia cuma gate doang.
+
+(5:51 - 5:58)
+Tapi gate udah. Gue gak baca tasnya dengan bener. Itu salah gue sebenernya.
+
+(5:59 - 6:04)
+Susah kok. Udah cukup. Karena apa? Di sini.
+
+(6:05 - 6:11)
+Satu ini dari satu, pulih. Itu bisa dari satu endpoint. Terus.
+
+(6:12 - 6:18)
+Mereka ada yang bikin besar-besar. Ya ada filter. Ada background-nya juga.
+
+(6:19 - 6:24)
+Yang bikin kecil. Itu tuh masuknya dari endpoint. Nanti tuh ada parameter.
+
+(6:24 - 6:36)
+Di endpoint-nya. Kita coba di satu page aja. Pertama.
+
+(6:36 - 6:43)
+Untuk ini coba dulu. Jadi gimana cara dia meng-handle. Data banyak ini.
+
+(6:44 - 6:52)
+Terus gimana cara dia meng-handle. Wajar dong. Yaaay.
+
+(6:52 - 7:12)
+Tuh ada kiris bagus tuh. Iya sesuai yang. Wilayah transaksi.
+
+(7:17 - 7:23)
+Yaaay. Kayak. Besti.
+
+(7:24 - 7:32)
+Besti? Yaaay. Forever analysis. Mendaftar atau booking kelas yoga.
+
+(7:32 - 7:46)
+Barusan gue tadi. Di awal-awal udah beli dulu kan. Lucu deh.
+
+(7:47 - 7:57)
+Gemes. Bayar ya kayaknya. Nggak gratis.
+
+(7:58 - 8:13)
+Tidak ada yang gratis di dunia ini. Dibayar 2M. Aduh udah sakit lagi.
+
+(8:26 - 8:32)
+Yaaay. Banyak ya fiturnya. Keren.
+
+(8:41 - 8:47)
+Ini kelompok lain berarti ya. Kelompok lain. Iya itu kelompok lain.
+
+(8:48 - 8:57)
+Oh gitu. Jadi boleh pelajarin nanti. Bicara.
+
+(8:58 - 9:15)
+Parameter untuk. Susah. Ada satu lagi loh.
+
+(9:15 - 9:22)
+Yang questionnaire itu. Tapi ini udah kan? Udah. Questionnaire bawanya.
+
+(9:28 - 9:40)
+Sabar gue ganti akun dulu. Berikan penilaian. Baik gue mah.
+
+(9:40 - 9:47)
+Masalahnya terlalu romit. Yang sesuai aja. Saya merasa aplikasi ini mudah digunakan.
+
+(9:52 - 9:56)
+Ngintip. Nggak liat tapi ngintip. Saya merasa berbagai fitur.
+
+(10:03 - 10:13)
+Saya membayangkan kebanyakan orang. Sakit banget kok pinggue. Gara-gara pake masker.
+
+(10:17 - 10:27)
+Pake masker pake kacamata. Ini aja. Kok banyak? Iya.
+
+(10:47 - 10:53)
+Tingkat kerumitan. Rumit sampe sederhana. Nggak sesimpel.
+
+(10:56 - 11:04)
+Kejelasannya jelas. Kepaktisannya. Lumayan.
+
+(11:05 - 11:14)
+Prediktif. Ketertarikan. Lucu.
+
+(11:15 - 11:21)
+Soalnya warna pink. Kesannya. Berkesan.
+
+(11:27 - 11:45)
+Seru. Kejelasan. Ini pertanyaan lo tadi.
+
+(11:46 - 12:06)
+Oh iya. Masalah itu. Kayak tadi yang susah.
+
+(12:06 - 12:13)
+Nggak ada yang susah. Tadi itu karena gue salah. Nggak baca instruksi.
+
+(12:17 - 12:30)
+Kalau nggak ada yang sulit berarti Nggak usah gue jawab kan. Aduh nggak baca lagi. Nggak usah.
+
+(12:33 - 12:39)
+Yaudah kira-kira aja. Di pencet harus login dulu. Kalau rencana awalnya.
+
+(12:40 - 12:50)
+Nggak apa-apa. Jadi kita coba bikin Satu endpoint ini aja. Nanti pas di pencet Biar frontend aja yang handle.
+
+(12:50 - 13:03)
+Pas di pencet dia langsung otomatis Login. Sebenarnya itu tuh ASPJ yang nge-handle tuh backend. Backend frontend dua-duanya nge-handle.
+
+(13:03 - 13:18)
+Jadi dari backend nge-handle Supaya endpoint ini Nggak dipakai sama Unauthorize. Itu ilmu nya Autorisasi. Autentikasi dan Autorisasi.
+
+(13:18 - 13:46)
+Apa ya? Nggak ada. Apa ya warnanya ya? Gue pengen bilang warnanya adem Tapi bahasanya nggak bener apa sih? Warnanya adem. Terima kasih atas waktunya.
+
+(13:46 - 13:48)
+1M 2M. Terima kasih mbak.
+
+(Transcribed by TurboScribe. Go Unlimited to remove this message.)

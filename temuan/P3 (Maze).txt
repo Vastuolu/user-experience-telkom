@@ -1,0 +1,289 @@
+2026-10-14 17-22-43
+Transcribed by TurboScribe. Go Unlimited to remove this message.
+Oke, sebelum kita lanjut, let me ask you a few questions dulu ya. Ini direkam nggak? Ini baru mulai merekam, yes. Oke.
+
+Oke, third one. Seberapa sering ibu ikut kelas yoga atau olahraga di studio? Nggak pernah. Nggak pernah.
+
+Oke, kita skip to the next one. Pernahkah pakai aplikasi booking atau top-up lain? Booking, iya. Booking tiket atau booking something? Iya, booking tiket kereta api.
+
+Booking tiket kereta api. Oke, what do you like and don't like about it? Nggak ada biasanya. Lupa.
+
+Oke, kalau misalnya kamu dengar kata kuota kelas, katanya kuota kelas, menurut mama itu artinya apa? Pembatasan jumlah aplikan yang ikut, yang boleh ikut. Next one, apa yang paling pentingin kalau daftar atau membayar kelas? Pentingnya kalau membayar kelas, tentu aja kualitas apa yang mau diajarkan. Terus, siapa yang ngajarnya, mentornya, tutornya.
+
+Terus, berapa banyak jumlah partisipannya. Kalau kebanyakan kan nggak seru. Terus, itu dia hanya bersifat mengajarkan materi aja atau hands-on sama case kita, proyek kita.
+
+Terus, berapa kali pertemuan. Terus, harganya berapa. Iya, harus smart lah.
+
+Kalau aplikasinya aja udah kayak bodoh, ya kita nggak percaya lah. Look smart, look kayak bisa dipercaya gitu. Last one, oke.
+
+Kita bakal coba prototipenya langsung. Halo, terima kasih itu. Pada saat ini Anda akan mencoba prototipe aplikasi danta yoga untuk melihat bagaimana pengalaman penggunaan secara seluruhnya.
+
+Silahkan siapkan tugas sesuai pemahaman Anda lalu berikan penilaian. Setelah ini di sesi akhir Anda juga dapat menjelajahi aplikasi secara bebas dan membahagikan kesalahan Anda. Coba.
+
+This is the study request the following optional permission. Terus apa? Bisa dicek box-nya, mikrofon sama itu. Allow microphone and camera recording.
+
+This will help us capture your gesture, reaction, and thoughts. When prompted, click allow to grant permission. Allow.
+
+Ini, meaning what? We just click the recording or what? Start recording, skip or continue. Alright. Allow.
+
+And remember to share your thoughts aloud when you complete the study. So, what should I do now? Yang tadi sudah dilakukan sampai ke sini. Ya, my thought about what? Keep yourself a view and remember to share your thoughts aloud when you complete the study.
+
+Continue aja kan? Enable. Ini gak bisa di-click ya? Biasa aja ya, biarin aja. Hello.
+
+Gak bisa di-click. Start study. Think out loud as you go.
+
+Some tips. Start by reading the task instruction. Narrate what you're doing and why.
+
+Share your first impression, even if it seems obvious. There are no right or wrong answers. For example, this video shows what thinking aloud looks like.
+
+Your task will be different. So, ini di-click. Okay, wait.
+
+Okay, send thousand dollars to John. This screen is my bank account dashboard with my balance displayed. So, if I have to send money to John, this makes sense.
+
+I can add John's account number or it appears that I've sent money to John before. So, I'll click on John. This is what I was expecting.
+
+I'll enter the amount of money and sort of confirmation to follow. I'll click next to send. Suara siapa? Okay, continue.
+
+Apa itu aplikasi dante yoga? Aplikasi dante yoga adalah satu platform untuk melakukan penaftaran kelas yoga di studio dante yoga. Ini Anda dapat melihat dan mendaftar kelas yoga yang tersedia. Melihat fasilitas studio yoga.
+
+Melihat ilmuwan kelas yang pernah diikuti. Melakukan top-up untuk kota kelas dan bagian selanjutnya. Melihat kota kelas yang dimiliki.
+
+Pengguna dapat melihat jumlah kota kelas pada halaman profile yang dapat diakses oleh navigator driver. Please share your thoughts about allowed while performing data start. Melihat kota kelas yang dimiliki.
+
+Pengguna dapat melihat jumlah kota kelas pada halaman profile yang dapat diakses. Dante yoga Black Friday up to 50% discount. Orang-orang biasanya suka melihat discount, terutama jika 50%.
+
+Ramp di Ipsum. Ipsum, fasilitas. Oh, fasilitasnya ada berapa? Bagus sih diconjurkan fasilitasnya ya.
+
+Gallery, melihat aktivitas orang-orang. Location, location, location. Oh, disitu.
+
+Oke, oke. Jadi, setelah ini. Apa yang akan saya lakukan dengan lokasi ini? Mungkin untuk mendaftar ya.
+
+Jadi, profile. Ini profile. You have reached the end of this task.
+
+Continue. Lakukan kota kelas yang dimiliki. Oke, mudah.
+
+Continue. Akan top up atau memberikan kota kelas. Pengguna dapat mengakses top up melalui navigation drawer atau melalui task lagi.
+
+Akan top up. Oke. Top up is here.
+
+ID instruction. Top up. Profile terkelas.
+
+Jadwal top up. Paket standar. Top up.
+
+Pemilih paket. Diskon 50%. Terpopuler.
+
+Paket starter. Hemat 60%. 69%.
+
+Wow. Top up untuk 10 sesi. Paket basic.
+
+Paket pro. Paket superior. Paket hacker.
+
+Aku mau jadi hacker aja ya. Pilih. Syarat.
+
+Bayar dengan QRIS. Aku mau bayarnya pakai BGA. Oke.
+
+Untuk dipembayaran. Udah. Bayar pakai QRIS.
+
+Dan kemudian. Tapi nggak ada lanjutannya nih. Udah dipilih BGA.
+
+Diklik pembayaran. Sini mana? Mentok. I think abis diklik metode pembayaran keluar tab selanjutnya.
+
+Oh ini bayar. Oh oke. Di bawah.
+
+Test complete. Continue. Please.
+
+Apa? Oke. Menggunakan top up pembayaran keluar tab. Ngecek luar top up.
+
+Loading. Luar top up atau pembayaran keluar tab. Top up.
+
+Hmm. Kok kan ada top up? Berarti masuk ke profile ya. I think di profile nih.
+
+I think I have to go to profile. Baru. Nah.
+
+Kota pertemuan top up. Jadwalnya. Reward transaksi.
+
+Oke. Oke. Jadi kelihatan ya.
+
+Kuotanya masih ada berapa. Kalau kurang tinggal top up. Oke.
+
+Oke tapi kok gak keluar berhasil. Test nih. Berarti belum berhasil.
+
+File. Harus top up. Kan udah tadi top up.
+
+Top up dulu ntar duitnya habis. Bayar. Bayar.
+
+Tangga transaksi 22. Sebelum 24. Cara bayar.
+
+Oke unduh. Berhasil katanya. Download.
+
+Berhasil. Ting. Selesai.
+
+You can fund jadwal saya. You can fund yoga. Alright.
+
+Unduh kode QR kan. Udah. Hasil.
+
+Bayar. Udah. Udah.
+
+Hello. Are you sleeping? Udah beres. What else should I do? Akhirnya.
+
+I don't know what akhir. Begini. Kan dia udah berhasil.
+
+Test. Berapa kali. Coba ada gak datanya.
+
+I don't know. Dia gak nyuruh apa-apa lagi. Tuh.
+
+Udah. Eh, daftar dulu ya. Enggak disuruh.
+
+Daftar. Jadwal. Oke.
+
+Kayaknya udah daftar. Karena. Ini daftar.
+
+So, after I click daftar. Ini cuman kayak gini doang. And then I have to go back, right? Click daftar kayak gini.
+
+Cari jadwal gak bisa di-click. This one is dead. Iya, terus yang hidup.
+
+Yang hidup ini. Hidup yang ini. Pertama klik.
+
+Tik. Nih. Langsung aja kesini.
+
+And then the end. Abis. Tuh.
+
+Gak ada apa-apa lagi. I have to go back. Ada ini nih yang hidup.
+
+Yang 10. Tapi gak bisa di-click juga. So, go back.
+
+Ke detail ke last. Cari jadwal gak bisa. Semua gak bisa.
+
+September gak bisa. Udah. Ini yang ini gak bisa dipapain.
+
+I have to go back. Daftar ke last. Balik lagi.
+
+Jadwal. Udah, top up. Udah, posat bantuan.
+
+Profil. Posat bantuan apa? Halo. Daftaran ke last.
+
+Pembataan ke last. Ini pendaftaran ke last. Gitu aja.
+
+Wow. Pendaftaran ke last udah di-click gak bisa balik. Mari lagi.
+
+Udah. Ini gak bisa balikin lagi. Ini gak bisa balik.
+
+X-nya mati. X ini mati. Gak bisa.
+
+Tekan yang ini yang bawah juga gak bisa. Ini apaan lah ini. Gak bisa malah nge-refresh terus.
+
+Bisa-bisanya balik ke WhatsApp. Bukan kan? Mengecek rewayat. Top up ato pemberian kota ke last.
+
+Iya sih. Tapi ini, Ca. Ada di sini ternyata nih.
+
+Di sini task-nya. Yang panahnya ini. Yang scroll bisa nih.
+
+Ting. Tuh ada ya. Task-tasknya keluar lagi.
+
+Tadi mama hide. But. From this page.
+
+I cannot like go out. From this page. Ting.
+
+Gak bisa. Ting. Ting.
+
+Coba lap dulu. Ting. Ting.
+
+Ting. Ting. Ting.
+
+Hah? Hilang. It's gone. Kalau di-reload maksudnya.
+
+Wait. Bisa, bisa, bisa. Dia balik ke depan banget, balik ke sini.
+
+Di refresh, balik ke sini. Ini kelihatan Ona sendiri pas kelas. Ini harus continue lagi.
+
+Apakah Anda sudah mencoba sendiri? Belum kali. Dicoba belum sendiri, balik-balik ke sini. Benar? Buktinya tadi ada yang macet, ada yang... Mulai lagi nih, start task.
+
+Apa ini? This tasking. This is taking some time. Hang on.
+
+While the finish. This finish loading. Reload.
+
+Iya, reload. And then... Oke, dia balik ke yoga. So, I go with mengecek raya terakhir top-up.
+
+Atau pembelian kota kelas. I go with mengecek. Top-up.
+
+So, I top-up with packet hacker. I use BCA. And then bayar.
+
+Cara bayar, unduh kode QR. Download berhasil. So, first task ya, diulang ya.
+
+Top-up. Udah berhasil. Buka lagi.
+
+Oh, dari awal. Kan tadi di awal nih. Berhasil karena top-up.
+
+Ini top-up doang. Oke, buka tasknya coba. Tasknya ini.
+
+Tadi. Mengecek rewaya transaksi top-up. Atau pembelian kota kelas.
+
+Oh, udah tadi mana? Mengecek rewaya transaksi. Oke, ada di profile. Ini, di top-up.
+
+Top-up. Jadwal saya rewaya transaksi. Rewaya transaksi.
+
+Terus top-up ada mendaftar atau booking. Ini, kerjain juga. Mendaftar atau booking kelas yoga.
+
+Kemudian mendaftar kelas. Dan melakukan pembelian kelas yoga. Dan melakukan booking kelas.
+
+Oh, tadi memang ada dua nih. Mendaftar atau booking kelas yoga. Mendaftar.
+
+Mendaftar kelas. Dapat. Ini, yang mendaftar kelas ini yang tadi ngeheng.
+
+Ini, yang tadi ngeheng itu yang mendaftar kelas ini. Jadi, lama klik nih. Cari jadwal.
+
+Enggak nyala. Tapi kalau daftar yang ini nyala. Udah kayak gini.
+
+Tapi di bawahnya abis. Enggak ada apa-apa. Enggak ada klik.
+
+So, I go back. Lama balik lagi ke sini kan. Pak Anang ini kan.
+
+Kedita kelas. Udah. Jadi, di sini testnya enggak completed.
+
+Iya, tadi daftar. Ini daftar ini kan. Iya, ini.
+
+Yang pesan daftar. Yang merah, pink kan. Itu nih.
+
+Masuknya ke sini. Tapi enggak ada apa-apa di sini. Sampai bawah juga tuh.
+
+Enggak ada apa-apa. Masuk terus ya. Apa ya? Daftar kelas lagi.
+
+Scroll paling bawah. Udah. Ini enggak ada apa-apa.
+
+Udah. Enggak ada apa-apa. Ini enggak ada.
+
+Enggak ada. Tuh. Belum angkat kan? Enggak ada nih.
+
+Tuh. Apakah harus diganti HP? Dari sini ke sini. Enggak bisa ke mana-mana lagi.
+
+Eh, Mama balik ke sini lagi nih. Balik ke. Kita lihat tugasnya apa.
+
+Mendaftar atau booking class yoga? Udah. Booking class enggak bisa. Abandon task ya.
+
+Abandon task. Task stop. We love to hear more about your experience.
+
+So you can improve it for the better. Before you move on, please share your thoughts. Continue.
+
+Oh, ini kelasnya sangat sulit. Iya, masalahnya tadi pas udah daftar, enggak ada daftar. Iya.
+
+Pas daftar, tadi enggak ada tombol, enggak ada tombol klik untuk daftarnya. Itu yang enggak ada di bawah. Ditulis, emang ditulis? Enggak ada.
+
+Bintang satu aja. Tapi dia enggak mau continue, Cek, kalau bintang satu. Oh iya, bisa.
+
+Ini atur. Baru nulis nge-check, klik, langsung ada kayak ginian. Complete.
+
+Melakukan pembatalan kelas yang telah dibooking atau didaftar. Pembatalan kelas. Kalau batal kelas, kita ada di, coba lihat.
+
+Daftar kelas, ya. Oh batal, di mana batalnya? Melakukan pembatalan kelas yang telah dibooking atau didaftar. Pembatalan.
+
+Melakukan pembatalan kelas yang telah dibooking atau didaftar. Di jadwal, ya. Di jadwal.
+
+Dibatalin. Oh, I don't know this one. Di mana ngebatalin? Ngebatalin itu ngambil dari jadwal atau ngambil dari daftar kelas, jadwal, atau apa.
+
+Kalau didaftar, tadi kan melampat ya isinya. Kalau yang dari jadwal kelas, tadi enggak berhasil. Nah, ini juga aku enggak tahu.
+
+Ini tidak berhasil untuk melakukan pembatalan kelas. Pembatalan itu kan seharusnya ada di jadwal, ya. Didaftar.
+
+Di jadwal, kan.
+This file is longer than 30 minutes.
+Go Unlimited at TurboScribe to transcribe files up to 10 hours long.

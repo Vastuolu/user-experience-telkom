@@ -1,0 +1,2 @@
+- Communicates in Indonesian (Bahasa Indonesia); respond in Indonesian. Confidence: 0.6
+- Keeps project context in an `agents.md` file and asks the assistant to read it at the start of a session. Confidence: 0.5
