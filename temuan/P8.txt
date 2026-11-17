@@ -1,0 +1,185 @@
+(Transcribed by TurboScribe. Go Unlimited to remove this message.)
+
+(0:02 - 0:16)
+Boleh ngomong kan pas ngerjain? Boleh, boleh. Oke, Assalamualaikum Warahmatullahi Wabarakatuh. Selamat malam Nabilah, ya responden kita malam ini.
+
+(0:17 - 0:39)
+Mungkin seperti yang tadi udah di awal briefing ya, jadi hari ini aku pengen minta tolong nih buat Nabilah sebagai responden untuk mengisi wawancara kita. Nah nanti tugas Nabilah ada dua, yang pertama adalah mengerjakan maze. Ini yang maze-nya kebetulan udah Nabilah buka ya.
+
+(0:40 - 1:03)
+Dan juga nanti bakal melakukan pengisian untuk bagian questionnaire. Mungkin nanti alurnya sama ya, sama yang tadi di aku briefing, jadi di awal nanti kamu bakal start. Ini kan di tampilan maze ada dua halaman ya, ada tampilan bagian kiri dan kanan.
+
+(1:03 - 1:16)
+Nah di tampilan bagian kiri itu kamu akan dapat beberapa tugas. Dan sebelah kanan adalah tugas yang harus kamu kerjakan. Dimana sebelah kiri itu adalah arahan, kamu harus ngapain.
+
+(1:16 - 1:35)
+Contoh misalnya kamu harus mencari halaman apa, halaman A, halaman B gitu. Sementara yang akan muncul di sebelah kanan adalah tampilan dari aplikasi yang sedang kami bangun. Yang mana nanti kamu tinggal operasikan aplikasinya sesuai dengan arahan yang ada di tampilan sebelah kiri.
+
+(1:36 - 2:09)
+Nah nanti selama pengerjaannya berlangsung, di sela-selanya juga bakal ada sedikit pertanyaan terkait tugas yang dijalankan. Dan selama pengetesan ini berlangsung pun, nanti Nabilah boleh banget buat berkomentar. Jadi terkait websitenya atau terkait tampilannya, apakah ada yang ingin Nabilah kritikin, apakah ada yang ingin Nabilah tanyakan, itu bisa langsung dikatakan saja, tinggal disampaikan saja.
+
+(2:09 - 2:20)
+Nah baru abis itu nanti setelah miss kita bakal coba ngisi questionnaire, seperti itu. Oke, disini udah dibukakan ya missnya. Ini coba di get started aja.
+
+(2:22 - 2:36)
+Di bagian bawah itu ada get started. Ini bisa di skip aja, karena ini udah aku record dari Teams ya. Itu di skip.
+
+(2:38 - 2:46)
+Itu di skip aja. Ya, itu langsung start tadi aja. Jadi gak usah di apa-apain, karena ini udah ada di Teams.
+
+(2:56 - 3:33)
+Cek, cek, ada suara Nabilah? Ada, suara ku gak ada. Ada, ada. Nah, mungkin aku sedikit introdus dulu ya terkait artikel yang sedang di... Gimana? Kenapa? Ada... Cek, cek, ada sinyal gak? Kak, maaf banget sinyal aku jelek.
+
+(3:34 - 3:43)
+Gak apa-apa. Maaf kak. Jadi mungkin aku sedikit introdus dulu ya, sedikit perkenalan dulu terkait dantai yoga gitu ya.
+
+(3:45 - 3:58)
+Iya. Ya, jadi aku sedikit perkenalan dengan apa itu dantai yoga gitu ya. Jadi dantai yoga ini adalah platform untuk melakukan pendaftaran kelas yoga di studio dantai yoga.
+
+(3:58 - 4:13)
+Jadi nanti ada, kalau kamu masih ada di website, ada yang namanya studio dantai yoga. Nah, kamu bisa melakukan pendaftaran kelas lewat website yang sedang kami bangun saat ini. Nah, ini aku minta tolong banget untuk memberikan komentar secara jujur gitu ya.
+
+(4:13 - 4:24)
+Kalau misalkan ada yang kurang, silakan langsung dikritikin. Ya, gak usah takut diapa-apain lah ya. Karena ini untuk bagian dari riset kami gitu ya.
+
+(4:24 - 4:48)
+Jadi, yang kamu lakukan saat ini adalah kamu sedang membantu kita untuk penugasan untuk mata kuliah User Experiments gitu ya. Itu untuk menganalisa terkait User Behavior dan User Experience dalam aplikasi yang sedang kita bikin. Nah, di dantai yoga itu kamu punya beberapa fitur ya.
+
+(4:48 - 4:55)
+Yang pertama adalah melihat dan mendaktar kelas yoga yang tersedia. Melihat fasilitas studio yoga. Melihat riwayat.
+
+(4:55 - 5:07)
+Dan juga melakukan top up untuk kota kelas gitu ya. Nah, ini mungkin sebelumnya, sebelum kita continue ada yang mau ditanyain dulu. Enggak.
+
+(5:08 - 5:14)
+Enggak, oke. Berarti kita bisa langsung mulai aja. Ini langsung di klik aja continue.
+
+(5:16 - 5:30)
+Nah, di sebelah kiri ini akan muncul ya. Taks yang akan kamu lakukan. Ini emang, ini lagi loading.
+
+(5:31 - 5:43)
+Sebelah kanan. Nanti di sebelah kanan ini akan ada tampilan dari aplikasi yang sedang kita bangun. Muncul ya, kayak agak lambat sinyalnya.
+
+(5:43 - 5:46)
+Di sini jelek banget. Aman, aman. Gak apa-apa, gak apa-apa.
+
+(5:46 - 7:21)
+Di sini juga agak bermasalah sih sinyalnya. Ini gak apa-apa ya, kita sambil tunggu aja sinyalnya gitu. Aman kok, aman.
+
+(7:28 - 7:38)
+Karena emang, apa ya, emang lumayan berat sih image ini. Oke. Nah, udah muncul ya.
+
+(7:40 - 7:48)
+Oke. Oke, nah di sini kamu, ada taks nih di sebelah kiri. Kamu disuruh untuk melihat kuota kelas yang kamu milikin sekarang.
+
+(7:48 - 7:59)
+Jadi, kamu bisa melihat jumlah kuota kelas pada halaman profile. Nah, cara aksesnya adalah melalui navigation drawer. Yang ada di sebelah atas.
+
+(8:08 - 8:23)
+Di data kelas bukan? Enggak harus login dulu kan? Enggak, enggak perlu. Langsung di, ini aja yang langsung ngikutin arahan yang ada di sebelah kiri. Jadi, kamu bisa langsung buka halaman profile yang tadi.
+
+(8:24 - 8:37)
+Di yang tadi. Nah, iya. Iya, jadi nanti kalau udah selesai, dia bakal langsung selesai taksnya gitu.
+
+(8:38 - 8:56)
+Nah, di sini kamu ditanya nih, kira-kira menurut kamu mudah gak buat kamu melakukan akses buat melihat kuota kelas yang kamu milikin kayak tadi gitu. Apakah mudah atau sulit gitu buat kamu? Jujur, bingung. Aku kira tadi di jadwal kelas.
+
+(8:57 - 9:10)
+Gak apa-apa. Oke, langsung di-continue. Nah, sekarang taks kedua ya, yaitu untuk melakukan top-up atau pembelian kuota kelas, Nabilah.
+
+(9:11 - 10:11)
+Ini tinggal ditunggu lagi desainnya. Ini bukan yang? Iya, itu. Jadi, kamu tinggal pilih yang mana aja bebas.
+
+(10:14 - 10:23)
+Wah. Ini kamu coba buat pembayaran. Oke.
+
+(10:23 - 11:08)
+Iya. Ada gak ya? Nah, ini yang taks ketiga. Kamu disuruh buat melihat riwayat transaksi yang udah kamu lakukan sebelumnya.
+
+(11:08 - 11:15)
+Gitu. Ini kamu bisa lihat di... Nah, iya. Riwayat transaksi.
+
+(11:17 - 11:23)
+Sip. Nah, ini bisa dilanjut aja. Raftar atau booking kelas yoga.
+
+(12:01 - 12:11)
+Ini agak banyak, gak apa-apa ya? Aman kan ya? Gak apa-apa. Gak ganggu waktunya? Gak, aman aja. Lagi kosong kok.
+
+(13:11 - 13:17)
+Ini apa? Nah. Sudah, selesai. Oh, udah ya? Jadi, tadi udah ada.
+
+(13:18 - 13:31)
+Jadi, kamu udah selesaikan semua taks dari mesh yang sebelumnya. Yang sekarang. Nah, sekarang setelah pengujian mesh ini, ini kamu langsung isi yang QSNR.
+
+(13:32 - 13:41)
+Gitu. Aku udah share link-nya di chat teams ya, kalau mau dilihat. Oke.
+
+(13:42 - 13:57)
+Ini sambil di-subscribe juga. Nah, ada yang QSNR. Nah, ini bisa kamu coba isi dulu.
+
+(13:58 - 14:23)
+Oke. Maaf. Ini isi aja? Iya, ini tinggal di-isi aja.
+
+(14:24 - 15:53)
+Sesuai dengan yang Nabila rasakan ketika tadi menggunakan aplikasinya. Ini yang nomor dua tuh maksudnya, kamu gak merasa kerumitan gitu? Apakah secara overall, kamu merasa kesulitan dalam melakukan apapun? Enggak, ini kan? Satupan ya? Oke. Ini masuk ke QSNR yang kedua ya.
+
+(16:47 - 16:55)
+Nah, ini masuk ke QSNR ketiga. Ini bebas, tinggal di-isi aja. Sesuai dengan yang sejujurnya lah.
+
+(16:58 - 17:45)
+Oke. Apa ya? Nah, ini yang Nabila rasakan ketika tadi detox yang sulit tadi kira-kira kenapa gitu. Kalau menurut Nabila, apakah mungkin instruksinya kurang jelas atau misalkan tampilannya kurang bisa dimengerti gitu.
+
+(17:46 - 18:19)
+Boleh gak? Tidak. Potong kan tadi pesawatnya. Aku gak baca.
+
+(18:21 - 19:08)
+Kalau gak baca mungkin bisa di-isi yang tidak tahu aja. Ini kalau misalkan, kan tadi udah dicoba ya setiap tampilannya. Mungkin kalau dari Nabila sendiri, ada gak kira-kira masukan gitu.
+
+(19:08 - 19:26)
+Kira-kira kalau Nabila yang disuruh bikin tampilannya, nah Nabila tuh pengen tampilannya kayak gimana sih gitu. Kalau misalkan disuruh ngubah tampilannya, pengen diubah jadi kayak gimana gitu. Misalnya diperunik lagi sih.
+
+(19:27 - 19:34)
+Tapi tadi tuh udah bagus. Kayak kalau diunikin lagi. Tadi tuh kayak halm gitu ya.
+
+(19:34 - 20:03)
+Kesan desainnya tuh simpel gitu. Desainnya lebih diunikin lagi sih. Boleh, boleh. 
+
+Tinggal ditulisin aja. Tadi juga sudah bagus kok. Ini mungkin kesannya terhadap warna sama tampilannya.
+
+(20:04 - 20:21)
+Kira-kira gimana, apakah membosankan atau misalkan warnanya kurang menarik nih gitu. Ini bolehlah disebutin juga gitu. Mungkin terlalu simpel.
+
+(20:24 - 20:45)
+Gak apa-apa, ditulis aja. Oke, selanjutnya. Nah, jadi kursionnya cuma 3 page.
+
+(20:45 - 21:02)
+Ini udah selesai kursionnya. Ini aku ingin mengucapkan terima kasih banyak karena tadi udah bantu kita untuk jadi responden untuk yang test dan juga kursionnya gitu. Oke, mungkin sebelum kita akhiri ya.
+
+(21:02 - 21:20)
+Mungkin dari Nabilah sendiri lah. Ada saran gak buat tampilan yang udah Nabilah cobain tadi gitu? Ada masukan gak kira-kira dari Nabilah? Atau mungkin Nabilah pengen coba koreksi nih. Oh kayaknya website-nya masih terlalu ini, masih terlalu itu, itu boleh banget gitu.
+
+(21:23 - 21:36)
+Dari segi yang lainnya sih menurut aku oke ya. Tadi ya udah dipahami cuman emang kalau tadi aku tadi agak gimana ya kesulitan gitu buat nyergok. Ternyata tadi di profile gitu.
+
+(21:38 - 21:55)
+Terus kalau buat desainnya sebenarnya bagus, tadi simpel deh. Cuman gak tau ya mataku yang pekak kali ya. Jadi aku ngerasa kalau besarkan sedikit, ditambahin elemen lain atau apa, jadi kayak pesannya tuh simpel yang lebih naik lagi gitu.
+
+(21:57 - 22:07)
+Kayaknya tuh bagus gitu. Dari warna sih udah ya. Paling kayak desainnya tambah apa gitu.
+
+(22:10 - 22:28)
+Oh udah sih, semuanya bagus. Oke. Ada lagi? Atau udah cukup? Cek-cek.
+
+(22:29 - 22:37)
+Gendera tuh segitu cukup. Udah cukup? Oke. Ya jadi mungkin ya itu aja dari aku gitu ya.
+
+(22:38 - 23:00)
+Mungkin aku pengen ngucapin lagi terima kasih untuk Nabilah untuk udah mau meluangkan waktunya ya. Mungkin di salah-salah kesibukan kuliah atau kerja dan sebagainya udah mau meluangkan waktunya untuk jadi narasumber kita atau jadi responden kita untuk melakukan match testing dan juga questionnaire. Nah sekian dari aku.
+
+(23:01 - 23:07)
+Selebihnya mohon maaf. Selamat malam. Assalamualaikum warahmatullahi wabarakatuh.
+
+(23:09 - 23:17)
+Terima kasih Nabilah. Iya sama-sama. Oke bentar ya.
+
+(Transcribed by TurboScribe. Go Unlimited to remove this message.)

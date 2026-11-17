@@ -1,0 +1,13 @@
+{
+  "mcp": {
+    "servers": {
+      "figma": {
+        "type": "remote",
+        "url": "https://mcp.figma.com/mcp",
+        "headers": {
+          "Authorization": "Bearer figd_JqCvGeE0MI2oP-bVwt1VZsMzKUa278u40mCt23m4"
+        }
+      }
+    }
+  }
+}

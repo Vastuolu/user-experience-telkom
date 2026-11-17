@@ -1,0 +1,188 @@
+(Transcribed by TurboScribe. Go Unlimited to remove this message.)
+
+(0:02 - 1:06)
+Ini udah mulai? Oke, nah, selamat malam Gayda, udah lama gak ketemu ya, jadi hari ini aku minta tolong buat jadi responden untuk penyelesaian tugas dari Mata Kuliah User Experience. Nah, aku pengen minta tolong 2 hal sebenernya, jadi ada, kita punya 2 hal yang perlu diisi, yang pertama nanti kita bakal coba trial dengan Maseh, ini kebetulan kamu udah buka juga kan ya? Untuk si tampilannya, dan juga nanti mungkin di akhir setelah Maseh kita coba kuisioner gitu. Nah, kebetulan kan Gayda juga pernah ikut yoga dan juga punya orang tua yang ikut yoga juga, jadi harapannya sih bisa memberikan beberapa masukan terhadap desain yang sedang kami bangun.
+
+(1:07 - 2:04)
+Oke, nah Maseh sendiri dia lebih ke arah kita nyoba UI ya, jadi nanti kamu bakal dikasih task, misalnya nih kamu dapet task cari halaman apa atau lakukan apa, nanti kamu dikasih yang namanya Prototype Figma yang udah interaktif, karena dia langsung integration dengan Figma untuk kamu coba-coba. Nah, selama wawancara kalau kamu misalkan ada komentar nih, misalnya oh task ini kayaknya kesulitan nih atau masih susah buat navigation segala macem, nah itu gapapa disebutin aja gitu, jadi wawancara ini memang buat ngegali pendapat dari Gayda juga gitu. Oke, kalau mau dimulai boleh, nanti tinggal langsung get started, langsung dicoba aja.
+
+(2:07 - 2:42)
+Oke, ini skip atau continue? Continue aja, boleh. Jadi mungkin nanti recordingnya ada dua, ada yang dari kita, dari tim sini, dan nanti ada juga yang dari Masehnya, jadi double. Ini kameranya keblok gapapa nih? Gapapa-gapapa, karena udah ada dari kita.
+
+(2:47 - 3:08)
+Itu skip aja boleh kalau mau, karena udah seskin di kita juga kan, takutnya bentrok gitu. Ya, start tadi. Oh iya, sedikit gambaran dulu mungkin ya sebelum kita mulai juga.
+
+(3:08 - 3:43)
+Jadi kita tuh sekarang lagi bikin UI untuk aplikasi namanya tuh, aplikasi website ya, website dengan mobile view, namanya itu adalah Dantai Yoga. Nah Dantai Yoga sendiri tuh apa sih? Dantai Yoga ini sebenarnya berawal dari salah satu website yoga yang kebetulan secara bisnis modelnya itu masih berantakan. Jadi misalnya kayak kamu mau pesen kelas segala macem yang harusnya udah didigitalisasi, ini malah masih menggunakan metode manual gitu, walaupun mereka punya platform digitalnya, jadi kayak tanggung.
+
+(3:44 - 4:23)
+Makanya kita coba buat redesign, redesign dari sisi bisnis modelnya, dan sekarang kita juga lagi redesign ke arah user experience-nya. Boleh dicoba? Nah ini ya penjelasannya ya, jadi Dantai Yoga ini memang salah satu platform untuk melakukan pendaftaran kelas yoga di studio Dantai Yoga. Di mana kamu bisa melihat dan mendaftar kelas yoga, terus fasilitas studionya juga buat dilihat gitu ya, lihat riwayat dan juga melakukan top up untuk kuota kelas gitu.
+
+(4:24 - 4:53)
+Boleh di next aja atau mau dilihat dulu boleh? Nah ini mulai ke task pertama gitu ya, jadi disini kamu disuruh buat melihat jumlah kuota kelas pada halaman profile gitu. Yang bisa diakses melalui navigation drawer, nah boleh langsung dikerjain, boleh langsung dicoba maksudnya gitu. Nah ini sebelah kanan, nah ini ada UI-nya kan, nah ini bisa kamu coba-coba gitu.
+
+(4:55 - 5:31)
+Kuota kelas ya? Iya betul. Sambil dibaca aja arahan dari tasknya gitu, jadi ini kan dia nyuruhnya pada halaman profile gitu, jadi mungkin kamu bisa cek juga dari halaman profile. Ini berarti kita, oh enggak deh.
+
+(5:31 - 5:53)
+Enggak, enggak perlu. Nah, jadi kalau udah mau menuhi target nanti kamu bakal selesai tasknya dan nanti ada pertanyaan kayak gini gitu. Dengan kuota kelas kinda sosol lah.
+
+(5:53 - 6:11)
+Ya, gak apa-apa, gak apa-apa, senatural aja maksudnya sejujurnya aja gitu. Nah ini nanti bakal jadi bahan evaluasi juga buat kita kedepannya. Nah ini udah mulai ke task kedua, itu untuk melakukan top up atau pembelian kuota kelas.
+
+(6:14 - 6:36)
+Maksudnya sesuaikan top up atau melalui halaman profile. Ada di profile juga kita bisa. Aku mau yang paling mahal.
+
+(6:38 - 6:50)
+Lagi ada uang. Nah dicoba aja misalnya menggunakan yang mandiri coba. Aku maunya BNI, ya udah BN.
+
+(6:50 - 7:06)
+Oke, gak apa-apa. Tasknya udah komplet lagi, terus ini continue aja. Ya, ini masuk ke task ketiga.
+
+(7:06 - 7:29)
+Jadi kamu disuruh buat ngecek lewat transaksi top up atau pembelian kuota kelas. Hmm... Ya, betul. Oke.
+
+(7:31 - 8:02)
+Nah ini tinggal dilanjut aja sampai mesnya selesai. Mendaftar. Mendaftar, oke.
+
+(8:08 - 8:24)
+Kategori? Ini ada kategorinya gak sih, Ki? Ya, betul. Harusnya nanti ada kategorinya. Ini udah penuh kelasnya.
+
+(8:25 - 8:31)
+Ya, jadi kalau yang udah penuh itu kamu udah gak bisa daftar. Sama dia warnanya kita bedain. Gitu.
+
+(8:42 - 9:23)
+Oke. Ini aku harus ngobrol terus gak? Boleh kalau mau sambil komen, kalau mau sambil... Ya, sejujurnya aja lah maksudnya. Mengecek jadwal kelas.
+
+(9:23 - 9:42)
+Jadwal saya. Aku produktif sekali ya, jadwalnya banyak. Ya, jadi pokoknya kalau misalkan dari Gaida sendiri ada komentar atau ada pertanyaan juga boleh langsung disampaikan aja gitu.
+
+(9:43 - 10:25)
+Jadi supaya nanti kita transparan lah hasilnya. Eh, kok ke sini sih saya? Gue smiftah ya? Iya. Itu data dummy saja lah.
+
+(10:32 - 10:40)
+Ini? Oh, udah. Ya, ini lagi di-uploading. Terima kasih.
+
+(10:41 - 10:51)
+Sip, udah terima kasih. Nah, sekarang mungkin bisa lanjut ke yang kedua gitu ya. Itu untuk bagian pengisian si kuisionernya.
+
+(10:52 - 11:03)
+Gitu. Nah, ini kuisionernya kita menggunakan skala gitu ya. Jadi dari skala 1 sampai 5. Nanti kita ngasih beberapa statement.
+
+(11:04 - 11:48)
+Kalau gak setuju bisa pilih dari angka 1 atau kalau misalkan dari Gaidanya setuju atau sangat setuju mulai dari angka 5. Gue rasa gak tergantung kalau misalnya pertanyaannya sering atau enggak karena aku sendiri tidak terlalu produktif dalam berolahraga ya. Jadi sepertinya untuk booking-membooking akan netral-netral. Ini apa? Terlalu rumit tanpa perlu.
+
+(11:52 - 12:10)
+Ya, jadi aplikasinya itu secara overall apakah sulit untuk digunakan atau enggak? Enggak sih, menurut aku. Gampang. Saya merasa aplikasinya sudah digunakan.
+
+(12:10 - 12:22)
+Saya rasa saya membutuhkan bantuan orang lain. Enggak. Saya merasa banyak fitur terpadu, susu.
+
+(12:23 - 12:36)
+Saya merasa ada terlalu banyak ketidakonsistenan. Ini kalau dirasa dari aplikasi kita nih ada yang kurang konsisten nih. Ada kata-kata yang ambigua atau lempa boleh di ini aja.
+
+(12:38 - 12:54)
+Sepertinya netral. Nah, ini jujur. Sepertinya karena aku membayangkan orangtuaku ya.
+
+(12:54 - 13:08)
+Orangtuaku kalau misalnya pakai aplikasi itu kayaknya masih perlu untuk nanyain ke aku. Tapi ini tolong booking-in. Kebayang sama aku dia bakal begitu.
+
+(13:09 - 13:37)
+Oke. Gak apa-apa, gak apa-apa. Ini rumitnya dari segi UX gitu ya? Iya, betul.
+
+(13:49 - 14:37)
+Ini kalau bisa kan dirasain kurang jelas boleh dikasih gini aja. Dikasihnya praktis. Ini ketertarikan tuh berarti? Jadi kayak menurut kamu apakah dari segi UI-nya itu udah menarik gitu? Atau belum? Apakah tampilan ini terlalu flat nih? Gak menarik gitu? Masih bisa dirapihin.
+
+(14:38 - 14:51)
+Dirapihin, oke. Oke, boleh. Ini kesannya kayak gimana? Apakah aplikasi? Aduh, kayaknya aplikasinya biasa aja nih.
+
+(14:52 - 15:09)
+Atau ini aplikasi udah berkesan buat Kaida gitu? Seolah-olah netral lah. Innovative design. Menyenangkan.
+
+(15:09 - 15:18)
+Menyenangkan. Tampilannya masih bisa. Secara keseluruhan oke lah.
+
+(15:42 - 16:03)
+Tadi yang aku susah tuh yang pertama apa ya tadi? Buat ngeliat kota. Buat ngeliat kota yang Kaida punya. Oh enggak sih, justru buat nemuin ini.
+
+(16:03 - 16:23)
+Nemuin profile. Tadi agak bingung. Apa yang membuat tas tersebut sulit? Ini mungkin bisa dijelasin gitu, kenapa menurut Kaida tuh nemuin halaman profile tuh sulit gitu.
+
+(16:24 - 16:42)
+Apa yang bikin tas itu kayak terasa sulit gitu? Lebih ke instruksinya. Maaf ya keyboard aku huruf A-nya lagi mati. Gak apa-apa.
+
+(16:43 - 17:13)
+Lebih ke instruksinya. Profilnya itu baru muncul di akhir kalimat. Jadi aku udah terlalu fokus untuk nyari si kotanya tanpa aku sadar kalau misalnya si kota itu tuh harus dicarinya via profile.
+
+(17:18 - 17:35)
+Aduh aku gak merhatiin jujur Ki yang ini Ki. Tadi. Karena kalau misalkan dari kita belum terlalu dijelasin gitu tadi ada apa aja mungkin bisa diisi yang ketiga juga.
+
+(17:37 - 17:59)
+Iya maaf ya tadi aku gak ngecek. Seberapa yakin Anda bahwa pembantalan kelas tadi berhasil? Aku netral karena ini texting kali ya. Jadi aku gak bisa balik lagi buat ngecek list kelasnya tadi itu loh.
+
+(18:00 - 18:06)
+Apakah memang udah hilang atau enggak. Oke. Saat mengatur kode pembayaran.
+
+(18:19 - 18:38)
+Karena aku aksesnya dari laptop sih jadi agak. Kecilan? Jika Anda boleh mengubah satu hal di aplikasi. Tapi aku boleh nanya gak sih Ki? Boleh boleh.
+
+(18:39 - 18:57)
+Itu nanti targetnya untuk dibuka di laptop. Kalau mobile view berarti asumsi aku bakalan dibuka di handphone gak sih? Iya betul. Menurut aku kalau aku akan mengubah ini nya.
+
+(18:57 - 19:21)
+Apa namanya? Navigation menu nya. Menu nya jadi di bawah. Sebaliknya pakai hamburger menu.
+
+(19:26 - 19:51)
+Karena kalau di bawah kan secara alurnya juga dia lebih singkat. Dibanding sama di atas. Tentang warna. 
+
+Oke lucu. Pinky. Oke terima kasih banyak.
+
+(19:51 - 20:02)
+Sama-sama. Terima kasih banyak atas waktunya Zahida. Udah mau bantu kita buat testing di maze ya.
+
+(20:02 - 20:14)
+Untuk testing prototype. Dan juga udah mau bantu kita buat ngisi questionnaire juga. Ini insya Allah nanti bakal dijadikan bahan untuk pengajian tugas juga.
+
+(20:14 - 20:24)
+Dari kelompok Rifqi gitu. Semangat kelompok Rifqi. Ada kesimpulan yang mau disampaikan dulu sebelum kita akhirin.
+
+(20:26 - 20:40)
+Menurut aku secara bisnis. Apa namanya? Bisnis nya alurnya oke. Karena kan tadi mau mengubah yang konvensional jadi digital.
+
+(20:40 - 20:53)
+Cuma mungkin lebih ke arah first impression kali ya. First impression orang itu menurut aku masih bisa dikembangin lagi. Masih bisa dipersingkat lagi.
+
+(20:54 - 21:13)
+Masih bisa untuk memilih menggunakan design yang sekiranya lebih familiar gitu. Karena kan tadi di handphone first impression ke menu. Kayak tadi juga aku kira bakal ada di bawah menu.
+
+(21:13 - 21:25)
+Ternyata adanya di atas terus nama-nama gitu. Kayaknya kalau buat sekarang tuh orang-orang lebih familiar buat di bawah. First impression orang aja sih.
+
+(21:25 - 21:41)
+Karena kalau misalnya orang udah kenal dan udah beberapa kali pake aplikasinya. Menurut aku akan cukup mudah digunakan. Tapi kalau misalnya untuk orang yang baru pertama kali gunain aplikasi itu.
+
+(21:41 - 21:55)
+Terus itu tadi karena aku ngebayanginnya. Mama aku yang pake dan beliau umur-umurnya. Umur-umur yang memang gak selincah kita-kita kalau pake teknologi.
+
+(21:56 - 22:05)
+Jadi ya bisa lebih mudah. Eh bisa ditingkatkan lagi dalam segi kemudahan. Gitu dari aku.
+
+(22:05 - 22:17)
+Oke terima kasih banyak Gaida udah ngasih sarannya juga ya. Tadi ada beberapa perbaikan mungkin ya. Misalnya kayak perubahan posisi navigation.
+
+(22:17 - 22:28)
+First impression yang masih kurang gitu ya. Insyaallah nanti kedepannya kita bakal coba improve lagi ya. Terkait tampilannya, terkait penyesuaiannya dengan user behavior gitu ya.
+
+(22:29 - 22:38)
+Ya paling itu aja sih dari aku cukup. Mungkin ya sekian. Terima kasih banyak Gaida udah mau meluangkan waktunya.
+
+(22:39 - 22:48)
+Di salah-salah keseribukannya ya sebagai seorang UIUX juga kebetulan Gaida ini. Dan bisa dikatakan profesional dalam jadi UIUX. Aduh ya Tuhan.
+
+(22:49 - 22:55)
+Ya jadi terima kasih. Sekian dari aku. Assalamualaikum warahmatullahi wabarakatuh.
+
+(22:56 - 22:57)
+Selamat malam.
+
+(Transcribed by TurboScribe. Go Unlimited to remove this message.)
