@@ -1,7 +1,7 @@
 Task,Task Name,Opinion Question,Responses,Success Rate,Drop-off,Misclick Rate,Avg Duration,Opinion Avg Score
-Task 1,Mengecek Jadwal Kelas Yang Sudah Dibooking atau Didaftar,Seberapa mudah anda menemukan halaman kelas yang pernah dibooking/daftar?,6,100.0%,0.0%,22.7%,12.4s,5 (100% rated 5)
-Task 2,Mendaftar atau Booking Kelas Yoga,Seberapa mudah anda mendaftar ke suatu kelas yoga?,6,83.3%,16.7%,20.0%,21.7s,"4.2 (17% rated 1, 17% rated 4, 67% rated 5)"
-Task 3,Mengecek Riwayat Transaksi Top-up atau Pembelian Kuota Kelas,Seberapa mudah anda menemukan halaman riwayat top-up atau pembelian kuota kelas?,6,100.0%,0.0%,22.2%,34.5s,"4.8 (17% rated 4, 83% rated 5)"
-Task 4,Melakukan Top-up atau pembelian Kuota Kelas,Seberapa mudah anda melakukan top-up atau pembelian kuota kelas?,6,100.0%,0.0%,38.5%,31.7s,5 (100% rated 5)
-Task 5,Melihat Kuota Kelas yang Dimiliki,Seberapa mudah anda menemukan halaman kuota kelas yang dimiliki?,6,100.0%,0.0%,35.7%,42.2s,"4.7 (33% rated 4, 67% rated 5)"
-Task 6,Melakukan Pembatalan Kelas yang pernah dibooking atau didaftar,Seberapa mudah anda membatalkan kelas yang pernah dibooking/daftar?,6,100.0%,0.0%,27.1%,48.3s,"4.5 (17% rated 3, 17% rated 4, 67% rated 5)"
+Task 1,Mengecek Jadwal Kelas Yang Sudah Dibooking atau Didaftar,Seberapa mudah anda menemukan halaman kelas yang pernah dibooking/daftar?,8,100.0%,0.0%,18.5%,12.3s,5 (100% rated 5)
+Task 2,Mendaftar atau Booking Kelas Yoga,Seberapa mudah anda mendaftar ke suatu kelas yoga?,8,87.5%,12.5%,31.3%,25.7s,"4.3 (13% rated 1, 25% rated 4, 63% rated 5)"
+Task 3,Mengecek Riwayat Transaksi Top-up atau Pembelian Kuota Kelas,Seberapa mudah anda menemukan halaman riwayat top-up atau pembelian kuota kelas?,8,100.0%,0.0%,24.1%,30.1s,"4.9 (13% rated 4, 88% rated 5)"
+Task 4,Melakukan Top-up atau pembelian Kuota Kelas,Seberapa mudah anda melakukan top-up atau pembelian kuota kelas?,8,100.0%,0.0%,35.5%,35.6s,5 (100% rated 5)
+Task 5,Melihat Kuota Kelas yang Dimiliki,Seberapa mudah anda menemukan halaman kuota kelas yang dimiliki?,8,100.0%,0.0%,32.8%,43.8s,"4.4 (13% rated 3, 38% rated 4, 50% rated 5)"
+Task 6,Melakukan Pembatalan Kelas yang pernah dibooking atau didaftar,Seberapa mudah anda membatalkan kelas yang pernah dibooking/daftar?,8,100.0%,0.0%,24.7%,42.0s,"4.5 (13% rated 3, 25% rated 4, 63% rated 5)"

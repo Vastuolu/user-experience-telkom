@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulasi Google Form: Concept Test Danta Yoga Studio</title>
+<style>
+  /* ===== chrome khas Google Form (mockup statis, tanpa JS) ===== */
+  body{margin:0;background:#f0ebf8;font-family:'Segoe UI',Roboto,Arial,sans-serif;color:#202124}
+  .banner{height:120px;background:linear-gradient(135deg,#673ab7,#9575cd)}
+  .wrap{max-width:760px;margin:-56px auto 48px;padding:0 16px}
+  .card{background:#fff;border:1px solid #e0e0e0;border-radius:8px;padding:22px 24px;margin:0 0 12px;box-shadow:0 1px 2px rgba(60,64,67,.12)}
+  .card.titlecard{border-top:6px solid #673ab7}
+  h1{margin:0 0 4px;font-size:26px;font-weight:400}
+  .desc{font-size:13px;color:#5f6368;line-height:1.6;margin:6px 0 0}
+  .sec{background:#ede7f6;border-radius:8px 8px 0 0;border-bottom:1px solid #e0e0e0;padding:14px 24px;margin:24px 0 0}
+  .sec .sn{font-size:12px;color:#5f6368;margin:0 0 2px}
+  .sec h2{margin:0;font-size:18px;font-weight:500;color:#5e35b1}
+  .sec .sd{font-size:12.5px;color:#5f6368;margin:6px 0 0;line-height:1.55}
+  .q{border-top:4px solid transparent;border-radius:4px;padding:16px 0 6px;border-left:4px solid transparent}
+  .q+.q{border-top:1px solid #eee}
+  .qt{font-size:14.5px;line-height:1.55;margin:0 0 10px}
+  .qt .num{color:#5f6368;font-weight:600}
+  .req{color:#d93025;margin-left:2px}
+  .hint{font-size:12px;color:#5f6368;margin:-6px 0 10px}
+  .opt{display:flex;align-items:center;gap:10px;font-size:13.5px;padding:5px 0}
+  .radio{width:16px;height:16px;border:2px solid #767676;border-radius:50%;flex:0 0 auto}
+  .checkbox{width:15px;height:15px;border:2px solid #767676;border-radius:2.5px;flex:0 0 auto}
+  .short{border-bottom:1px solid #999;padding:2px 0 5px;margin:8px 0 4px;font-size:13.5px;color:#5f6368;min-width:220px;display:inline-block}
+  .long{border-bottom:1px solid #999;height:44px;margin:8px 0 4px;color:#5f6368;font-size:13px;padding-top:2px}
+  .grid{width:100%;border-collapse:collapse;font-size:12.5px;margin:6px 0}
+  .grid th{font-weight:400;color:#5f6368;border-bottom:1px solid #e0e0e0;padding:4px 2px;font-size:11.5px}
+  .grid td{border-bottom:1px solid #f1f1f1;padding:8px 2px;text-align:center}
+  .grid td.rowlab{text-align:left;color:#3c4043}
+  .fnote{background:#f3e5f5;border-left:4px solid #8e24aa;border-radius:0 6px 6px 0;padding:8px 12px;margin:10px 0 4px;font-size:12px;line-height:1.55;color:#4a148c}
+  .fnote b{letter-spacing:.4px}
+  .warn{background:#fff3e0;border-left:4px solid #ef6c00;border-radius:0 6px 6px 0;padding:8px 12px;margin:10px 0 4px;font-size:12px;line-height:1.55;color:#b34700}
+  /* ===== stimulus wireframe ===== */
+  .stim{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap;background:#fafafa;border:1px dashed #cfcfcf;border-radius:8px;padding:12px;margin:0 0 8px}
+  .stimtag{font-size:10px;font-weight:700;letter-spacing:.8px;color:#8a5568;text-transform:uppercase;margin:0 0 6px;width:100%}
+  .phone{width:150px;background:#fff;border:2px solid #2f2f2f;border-radius:14px;padding:8px 7px;display:flex;flex-direction:column;gap:5px}
+  .notch{width:30px;height:3px;border-radius:2px;background:#2f2f2f;margin:0 auto 3px}
+  .hd{display:flex;justify-content:space-between;align-items:center;font-size:7px;font-weight:700;color:#333}
+  .chip{border:1.1px solid #2f2f2f;border-radius:14px;padding:1.5px 5px;font-size:5.6px;font-weight:700;background:#fbe3ea;color:#8a2f4f}
+  .hero{border:1.4px solid #2f2f2f;border-radius:8px;padding:6px;background:#fdf1f4}
+  .hero .lab{font-size:5.6px;letter-spacing:.5px;text-transform:uppercase;color:#8a5568;font-weight:700}
+  .hero .val{font-size:11px;font-weight:800;color:#2f2f2f}
+  .hero .sub{font-size:5.6px;color:#555;margin-top:2px}
+  .card2{border:1.1px solid #bbb;border-radius:6px;padding:5px}
+  .card2 .meta{font-size:5.6px;color:#666}
+  .line{height:3.5px;background:#e4e4e4;border-radius:2px;margin:2.5px 0}
+  .line.w60{width:60%}.line.w40{width:40%}.line.dk{background:#cfcfcf}
+  .line.pk{background:#f7d8e2}
+  .btn{border-radius:5px;padding:4px;text-align:center;font-size:6.2px;font-weight:700;background:#2f2f2f;color:#fff}
+  .btn.pink{background:#b0436a}
+  .btn.ghost{background:#fff;color:#2f2f2f;border:1.2px solid #2f2f2f}
+  .nav{display:flex;border-top:1.1px solid #ddd;padding-top:4px;margin-top:auto}
+  .nav .it{flex:1;text-align:center;font-size:5px;color:#666}
+  .nav .it.on{color:#b0436a;font-weight:700}
+  .nav .it .ic{display:block;width:9px;height:9px;border:1.1px solid #999;border-radius:3px;margin:0 auto 2px}
+  .nav .it.on .ic{border-color:#b0436a;background:#f7d8e2}
+  .blob{border:1.1px dashed #b0436a;border-radius:50%;width:22px;height:22px;background:#f7d8e2}
+  .vlab{font-size:9px;font-weight:800;color:#8a2f4f;letter-spacing:.6px;margin:6px 0 0;width:100%}
+  .termcard{background:#fff;border:2px solid #2f2f2f;border-radius:10px;padding:14px 18px;min-width:220px}
+  .termcard .tl{font-size:15px;font-weight:800;color:#2f2f2f}
+  .termcard .tn{font-size:26px;font-weight:800;color:#b0436a;margin-top:2px}
+  .board{background:#fff;border:2px solid #2f2f2f;border-radius:10px;padding:12px;width:210px}
+  .board .btag{font-size:8.5px;font-weight:800;color:#b0436a;letter-spacing:.8px;margin:0 0 8px}
+  .board .capline{height:4px;background:#e4e4e4;border-radius:2px;margin:5px 0}
+  .pill5{display:inline-flex;gap:6px;align-items:center;color:#5f6368;font-size:11px;margin-top:4px}
+  .footer{max-width:760px;margin:0 auto 32px;padding:0 16px;font-size:11.5px;color:#5f6368;line-height:1.6}
+  @media print{ body{background:#fff} .banner{display:none} .wrap{margin:0 auto} .sec{page-break-after:avoid} .card{box-shadow:none} }
+</style>
+</head>
+<body>
+<header>
+<div class="banner"></div>
+</header>
+<main class="wrap">
+
+  <!-- ============ JUDUL FORM ============ -->
+  <div class="card titlecard">
+    <h1>Concept Test: Danta Yoga Studio</h1>
+    <p class="desc">Pengujian <b>konsep low fidelity</b> (sketsa), bukan aplikasi jadi. Kami menguji idenya, bukan kerapihan gambarnya, dan bukan Anda yang kami uji. Tidak ada jawaban benar atau salah: yang paling berharga adalah pendapat jujur Anda.<br>
+    <b>Isi bersama fasilitator.</b> Jawab secara lisan; fasilitator yang mengetikkan apa adanya. Sesi kira-kira 60 menit, suara direkam untuk keperluan tugas kuliah, dan Anda boleh berhenti kapan saja.<br>
+    <span style="color:#b34700">⚠ MOCKUP SIMULASI: jangan diisi sungguhan. Dokumen ini memperlihatkan susunan soal, stimulus, dan catatan fasilitator.</span></p>
+  </div>
+
+  <!-- ============ BAGIAN 1 ============ -->
+  <div class="sec">
+    <p class="sn">Bagian 1 dari 8</p>
+    <h2>Persetujuan & data partisipan</h2>
+    <p class="sd">Dibacakan fasilitator sebelum merekam. Isi administrasi supaya data tetap anonim (kode, bukan nama).</p>
+  </div>
+  <div class="card">
+
+    <div class="q">
+      <p class="qt"><span class="num">1.</span> Saya sudah membaca penjelasan di atas, saya bersedia menjadi partisipan, dan saya setuju sesi ini direkam untuk keperluan tugas kuliah.<span class="req">*</span></p>
+      <div class="opt"><span class="checkbox"></span> Ya, saya bersedia</div>
+      <div class="opt"><span class="checkbox"></span> Saya tidak bersedia (sesi dihentikan)</div>
+      <div class="fnote"><b>CATATAN FASILITATOR:</b> Untuk partisipan remaja (16-18), pastikan izin orang tua sudah tertulis sebelum sesi. Kalau tidak bersedia, jangan direkam dan sesi cukup sampai di sini.</div>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="num">2.</span> Kode partisipan<span class="req">*</span></p>
+      <div class="opt"><span class="radio"></span> P001</div>
+      <div class="opt"><span class="radio"></span> P002</div>
+      <div class="opt"><span class="radio"></span> P003</div>
+      <div class="opt"><span class="radio"></span> P004</div>
+      <div class="opt"><span class="radio"></span> P005</div>
+      <div class="opt"><span class="radio"></span> P006</div>
+      <div class="opt"><span class="radio"></span> P007</div>
+      <div class="opt"><span class="radio"></span> P008</div>
+      <div class="fnote"><b>CATATAN FASILITATOR:</b> Jangan menuliskan nama asli di mana pun dalam form ini. Rekaman dan transkrip juga memakai kode yang sama.</div>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="num">3.</span> Anda termasuk kelompok mana?<span class="req">*</span></p>
+      <div class="opt"><span class="radio"></span> Ibu rumah tangga, 30-50 tahun</div>
+      <div class="opt"><span class="radio"></span> Mahasiswa, 18-23 tahun</div>
+      <div class="opt"><span class="radio"></span> Remaja, 16-18 tahun</div>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="num">4.</span> Apakah Anda pernah memakai aplikasi Danta Yoga?<span class="req">*</span></p>
+      <div class="opt"><span class="radio"></span> Pernah</div>
+      <div class="opt"><span class="radio"></span> Belum pernah</div>
+    </div>
+  </div>
+
+  <!-- ============ BAGIAN 2 ============ -->
+  <div class="sec">
+    <p class="sn">Bagian 2 dari 8</p>
+    <h2>Pemahaman istilah</h2>
+    <p class="sd">Dikerjakan <b>sebelum</b> melihat konsep lain, karena beberapa konsep di bagian berikutnya memuat penjelasan yang bisa membocorkan jawaban di bagian ini. Jawaban dicatat tanpa dikoreksi.</p>
+  </div>
+  <div class="card">
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">SEBELUM: tampilan aplikasi sekarang (halaman Profil)</p>
+        <img src="gambar/versi-lama/profil.png" width="170" height="300" alt="Halaman Profil aplikasi sekarang dengan kartu Kuota: 0 Pertemuan" style="width:170px;height:300px;object-fit:cover;object-position:center;border:2px solid #2f2f2f;border-radius:14px">
+        <div style="max-width:300px;font-size:12px;line-height:1.55;color:#333">Ini tampilan <b>aplikasi sekarang</b>. Perhatikan kotak bertuliskan <b>“Kuota : 0 Pertemuan”</b>.</div>
+      </div>
+      <p class="qt"><span class="num">5.</span> Menurut Anda, <b>“kuota”</b> pada tulisan itu <b>isinya apa</b>?<span class="req">*</span></p>
+      <div class="long">Jawaban lisan: fasilitator mengetik apa adanya</div>
+      <div class="fnote"><b>CATATAN FASILITATOR:</b> Soal ini adalah pembanding dengan temuan pengujian lama (83,3% mengartikan “kuota” sebagai batas peserta). Pakai kunci penilaian yang sama: benar = jatah/sisa kelas; meleset = batas peserta atau batas booking. Jangan menampilkan kartu kandidat istilah baru sebelum soal ini selesai.</div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">Stimulus A: ditunjukkan satu per satu</p>
+        <div class="termcard"><div class="tl">Sisa Pertemuan</div><div class="tn">6</div></div>
+      </div>
+      <p class="qt"><span class="num">6.</span> Kalau Anda melihat tulisan ini di aplikasi, kira-kira <b>isinya apa</b> menurut Anda? Jawab dengan kata-kata Anda sendiri.<span class="req">*</span></p>
+      <div class="long">Jawaban lisan: fasilitator mengetik apa adanya</div>
+      <div class="fnote"><b>CATATAN FASILITATOR:</b> Tidak boleh menjelaskan, mengoreksi, atau memberi contoh apa pun sampai soal 8 selesai. Kalau partisipan bertanya balik, jawab: “Menurut Anda bagaimana?”. Salin jawaban verbatim, jangan dirapikan.</div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">Stimulus B</p>
+        <div class="termcard"><div class="tl">Tiket Kelas</div><div class="tn">6</div></div>
+      </div>
+      <p class="qt"><span class="num">7.</span> Kalau yang ini, kira-kira <b>isinya apa</b> menurut Anda?<span class="req">*</span></p>
+      <div class="long">Jawaban lisan: fasilitator mengetik apa adanya</div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">Stimulus C</p>
+        <div class="termcard"><div class="tl">Kuota Booking Kelas</div><div class="tn">6</div></div>
+      </div>
+      <p class="qt"><span class="num">8.</span> Kalau yang ini, kira-kira <b>isinya apa</b> menurut Anda?<span class="req">*</span></p>
+      <div class="long">Jawaban lisan: fasilitator mengetik apa adanya</div>
+      <div class="fnote"><b>SKOR MENTAH (diisi fasilitator):</b> benar = menjawab “jatah/sisa kelas yang masih bisa diikuti”; meleset = menjawab “batas peserta” atau “batas booking”. Masukkan ke kolom terpisah di spreadsheet: benar/meleset per istilah.</div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">Stimulus D: istilah pembanding yang sering tertukar</p>
+        <div class="termcard"><div class="tl">Sisa tempat</div><div class="tn">16 orang</div></div>
+      </div>
+      <p class="qt"><span class="num">9.</span> Kalau yang ini, <b>isinya apa</b>? Apa bedanya dengan tiga tulisan tadi?<span class="req">*</span></p>
+      <div class="long">Jawaban lisan: fasilitator mengetik apa adanya</div>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="num">10.</span> Dari tiga istilah tadi: <b>Sisa Pertemuan</b>, <b>Tiket Kelas</b>, dan <b>Kuota Booking Kelas</b>, mana yang <b>paling jelas</b> menurut Anda, dan kenapa?<span class="req">*</span></p>
+      <div class="opt"><span class="radio"></span> Sisa Pertemuan</div>
+      <div class="opt"><span class="radio"></span> Tiket Kelas</div>
+      <div class="opt"><span class="radio"></span> Kuota Booking Kelas</div>
+      <p class="hint">Alasan (lisan, ditulis fasilitator):</p>
+      <div class="long"></div>
+      <div class="fnote"><b>CATATAN FASILITATOR:</b> Baru di soal ini pilihan istilah boleh terlihat. Soal 5-8 <b>wajib</b> selesai dulu: begitu partisipan melihat daftar kandidat, tebakannya tidak murni lagi.</div>
+    </div>
+  </div>
+
+  <!-- ============ BAGIAN 3 ============ -->
+  <div class="sec">
+    <p class="sn">Bagian 3 dari 8</p>
+    <h2>Skrining panel: C1 Navigasi (10 panel)</h2>
+    <p class="sd">Setiap soal cepat (kira-kira 30 detik). Ada dua jenis: <b>pilih mana yang lebih jelas</b> untuk panel yang bersaing, dan <b>perlu atau tidak</b> untuk panel tambahan.</p>
+  </div>
+  <div class="card">
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">C1 v1 vs v2: letak informasi sisa pertemuan</p>
+        <div>
+          <p class="vlab">v1 · chip kecil di header</p>
+          <div class="phone">
+            <div class="notch"></div>
+            <div class="hd"><span>Beranda</span><span class="chip">6 pertemuan</span></div>
+            <div class="line"></div>
+            <div class="card2"><div class="meta">Kelas pagi · Selasa</div><div class="line w60"></div><div class="line w40"></div></div>
+            <div class="card2"><div class="meta">Kelas sore · Kamis</div><div class="line w60"></div></div>
+            <div class="btn">Daftar</div>
+            <div class="nav"><div class="it on"><span class="ic"></span>Beranda</div><div class="it"><span class="ic"></span>Kelas</div><div class="it"><span class="ic"></span>Jadwal</div><div class="it"><span class="ic"></span>Profil</div></div>
+          </div>
+        </div>
+        <div>
+          <p class="vlab">v2 · kartu besar di beranda</p>
+          <div class="phone">
+            <div class="notch"></div>
+            <div class="hd"><span>Beranda</span></div>
+            <div class="hero"><div class="lab">sisa pertemuan</div><div class="val">6</div><div class="sub">6 pertemuan = bisa ikut 6 kelas</div></div>
+            <div class="card2"><div class="meta">Kelas pagi · Selasa</div><div class="line w60"></div></div>
+            <div class="btn pink">Daftar</div>
+            <div class="nav"><div class="it on"><span class="ic"></span>Beranda</div><div class="it"><span class="ic"></span>Kelas</div><div class="it"><span class="ic"></span>Jadwal</div><div class="it"><span class="ic"></span>Profil</div></div>
+          </div>
+        </div>
+      </div>
+      <p class="qt"><span class="num">11.</span> Anda baru buka aplikasi dan ingin tahu sisa pertemuan Anda. Dari dua tampilan ini, mana yang <b>lebih cepat membuat Anda menemukannya</b>?<span class="req">*</span></p>
+      <div class="opt"><span class="radio"></span> v1: informasi kecil di atas (chip)</div>
+      <div class="opt"><span class="radio"></span> v2: informasi besar di dalam kartu</div>
+      <p class="hint">Kenapa? (lisan)</p>
+      <div class="long"></div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">C1 v3 vs penanda garis bawah: penanda tab aktif</p>
+        <div>
+          <p class="vlab">v3 · tab aktif berbentuk pil</p>
+          <div class="phone" style="min-height:110px">
+            <div class="nav" style="margin-top:14px"><div class="it on"><span class="ic"></span>Beranda</div><div class="it"><span class="ic"></span>Kelas</div><div class="it"><span class="ic"></span>Jadwal</div><div class="it"><span class="ic"></span>Profil</div></div>
+          </div>
+        </div>
+        <div>
+          <p class="vlab">pembanding · tab aktif bergaris bawah</p>
+          <div class="phone" style="min-height:110px">
+            <div class="nav" style="margin-top:14px"><div class="it" style="color:#2f2f2f;font-weight:700;border-bottom:2px solid #2f2f2f"><span class="ic"></span>Beranda</div><div class="it"><span class="ic"></span>Kelas</div><div class="it"><span class="ic"></span>Jadwal</div><div class="it"><span class="ic"></span>Profil</div></div>
+          </div>
+        </div>
+      </div>
+      <p class="qt"><span class="num">12.</span> Penanda yang mana yang lebih cepat Anda sadari sebagai “halaman yang sedang saya buka”?<span class="req">*</span></p>
+      <div class="opt"><span class="radio"></span> v3: pil pink</div>
+      <div class="opt"><span class="radio"></span> Garis bawah</div>
+      <p class="hint">Kenapa? (lisan)</p>
+      <div class="long"></div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">C1 v5 vs v6: susunan tab</p>
+        <div>
+          <p class="vlab">v5 · lima tab (Riwayat jadi tab)</p>
+          <div class="phone" style="min-height:90px">
+            <div class="nav" style="margin-top:12px"><div class="it on"><span class="ic"></span>Beranda</div><div class="it"><span class="ic"></span>Kelas</div><div class="it"><span class="ic"></span>Riwayat</div><div class="it"><span class="ic"></span>Jadwal</div><div class="it"><span class="ic"></span>Profil</div></div>
+          </div>
+        </div>
+        <div>
+          <p class="vlab">v6 · empat tab, Jadwal di posisi kedua</p>
+          <div class="phone" style="min-height:90px">
+            <div class="nav" style="margin-top:12px"><div class="it on"><span class="ic"></span>Beranda</div><div class="it"><span class="ic"></span>Jadwal</div><div class="it"><span class="ic"></span>Kelas</div><div class="it"><span class="ic"></span>Profil</div></div>
+          </div>
+        </div>
+      </div>
+      <p class="qt"><span class="num">13.</span> Menurut Anda mana yang lebih enak dipakai sehari-hari?<span class="req">*</span></p>
+      <div class="opt"><span class="radio"></span> v5: lima tab, Riwayat sendiri</div>
+      <div class="opt"><span class="radio"></span> v6: empat tab, Jadwal di posisi kedua</div>
+      <div class="opt"><span class="radio"></span> Empat tab tapi urutan: Beranda, Kelas, Jadwal, Profil</div>
+      <p class="hint">Kenapa? (lisan)</p>
+      <div class="long"></div>
+      <div class="fnote"><b>CATATAN FASILITATOR:</b> Yang penting bukan cuma jumlah tab, tapi urutannya. Catat kalau partisipan menyebut kebiasaan dari aplikasi lain.</div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">C1 v4 & v7: elemen tambahan di tab</p>
+        <div class="phone" style="min-height:90px"><div class="nav" style="margin-top:12px"><div class="it on"><span class="ic"></span>Beranda</div><div class="it"><span class="ic"></span>Kelas</div><div class="it"><span class="ic"></span>Jadwal</div><div class="it"><span class="ic"></span>Profil</div><div class="chip" style="margin:auto;transform:translateY(-14px)">6</div></div></div>
+        <div class="phone" style="min-height:90px"><div class="nav" style="margin-top:12px"><div class="it on"><span class="ic"></span></div><div class="it"><span class="ic"></span></div><div class="it"><span class="ic"></span></div><div class="it"><span class="ic"></span></div></div></div>
+      </div>
+      <p class="qt"><span class="num">14.</span> Dua usulan kecil. Untuk masing-masing, pilih <b>perlu</b> atau <b>tidak perlu</b>:<span class="req">*</span></p>
+      <div class="pill5">v4: angka sisa pertemuan di tab Profil:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div>
+      <div class="opt"><span class="radio"></span> Tidak perlu</div>
+      <div class="pill5">v7: tab berisi ikon saja tanpa tulisan:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div>
+      <div class="opt"><span class="radio"></span> Tidak perlu (tulisan tetap dibutuhkan)</div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">C1 v8: kondisi: sisa pertemuan habis (0)</p>
+        <div class="phone">
+          <div class="notch"></div>
+          <div class="hd"><span>Beranda</span></div>
+          <div class="hero"><div class="lab">sisa pertemuan</div><div class="val">0</div><div class="sub">?</div></div>
+          <div class="btn pink">Daftar</div>
+          <div class="nav"><div class="it on"><span class="ic"></span>Beranda</div><div class="it"><span class="ic"></span>Kelas</div><div class="it"><span class="ic"></span>Jadwal</div><div class="it"><span class="ic"></span>Profil</div></div>
+        </div>
+      </div>
+      <p class="qt"><span class="num">15.</span> Bayangkan sisa pertemuan Anda tinggal 0. Menurut Anda, apa yang <b>seharusnya terlihat</b> di layar ini?<span class="req">*</span></p>
+      <div class="long">Jawaban lisan: fasilitator mengetik apa adanya</div>
+      <div class="fnote"><b>CATATAN FASILITATOR:</b> Ini soal ekspektasi, bukan pilihan. Jangan menunjukkan jawaban. Catat harapan mereka: peringatan? tombol top-up? penjelasan aturan?</div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">C1 v9 & v10: dua kondisi lagi</p>
+        <div class="phone" style="min-height:90px"><div class="notch"></div><div class="hd"><span>Jadwal Saya</span><span class="chip">dari notifikasi</span></div><div class="line w60"></div><div class="nav"><div class="it"><span class="ic"></span>Beranda</div><div class="it"><span class="ic"></span>Kelas</div><div class="it on"><span class="ic"></span>Jadwal</div><div class="it"><span class="ic"></span>Profil</div></div></div>
+        <div class="phone" style="min-height:90px"><div class="btn pink" style="border-radius:50%;width:34px;height:34px;margin:20px auto 0;display:grid;place-items:center">+</div><div class="nav" style="margin-top:16px"><div class="it on"><span class="ic"></span>Beranda</div><div class="it"><span class="ic"></span>Kelas</div><div class="it"><span class="ic"></span>Jadwal</div><div class="it"><span class="ic"></span>Profil</div></div></div>
+      </div>
+      <p class="qt"><span class="num">16.</span> Dua usulan lagi, perlu atau tidak perlu:<span class="req">*</span></p>
+      <div class="pill5">v9: dibuka dari notifikasi, halaman yang dituju langsung ditandai aktif:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div>
+      <div class="opt"><span class="radio"></span> Tidak perlu</div>
+      <div class="pill5">v10: tombol Top Up mengambang di atas navigasi:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div>
+      <div class="opt"><span class="radio"></span> Tidak perlu (menghalangi/tidak nyaman)</div>
+    </div>
+  </div>
+
+  <!-- ============ BAGIAN 4 ============ -->
+  <div class="sec">
+    <p class="sn">Bagian 4 dari 8</p>
+    <h2>Skrining panel: C2 Istilah & penjelasan (8 panel)</h2>
+    <p class="sd">Cara menjelaskan istilah di dalam aplikasi. Penjelasan di bawah ini memakai istilah kerja; hasil Bagian 2 akan menentukan istilah finalnya.</p>
+  </div>
+  <div class="card">
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">C2 v3 vs v4: bentuk penjelasan</p>
+        <div>
+          <p class="vlab">v3 · penjelasan satu kalimat permanen</p>
+          <div class="hero" style="width:150px"><div class="lab">sisa pertemuan</div><div class="val">6</div><div class="sub">6 pertemuan = bisa ikut 6 kelas</div></div>
+        </div>
+        <div>
+          <p class="vlab">v4 · ikon tanya, penjelasan di bottom sheet</p>
+          <div class="hero" style="width:150px"><div class="lab">sisa pertemuan <span style="border:1px solid #2f2f2f;border-radius:50%;padding:0 3px">?</span></div><div class="val">6</div></div>
+        </div>
+      </div>
+      <p class="qt"><span class="num">17.</span> Penjelasan yang mana yang lebih membantu?<span class="req">*</span></p>
+      <div class="opt"><span class="radio"></span> v3: satu kalimat langsung di kartu</div>
+      <div class="opt"><span class="radio"></span> v4: ikon tanya, dibuka kalau perlu</div>
+      <div class="opt"><span class="radio"></span> Keduanya (kalimat pendek + ikon tanya untuk rincian)</div>
+      <p class="hint">Kenapa? (lisan)</p>
+      <div class="long"></div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">C2 v5, v6, v7: isi informasi pada kartu</p>
+        <div class="hero" style="width:150px"><div class="lab">v5 · contoh angka</div><div class="val">6</div><div class="sub">6 pertemuan = bisa ikut 6 kelas</div></div>
+        <div class="card2" style="width:150px"><div class="meta">v6 · dua kolom</div><div class="line w60 pk"></div><div class="line w40"></div><div class="line w60 pk"></div><div class="line w40"></div></div>
+        <div class="card2" style="width:150px"><div class="meta">v7 · bar progres 6 dari 10</div><div style="height:6px;background:#eee;border-radius:3px"><div style="width:60%;height:6px;background:#b0436a;border-radius:3px"></div></div></div>
+      </div>
+      <p class="qt"><span class="num">18.</span> Untuk masing-masing, perlu atau tidak perlu:<span class="req">*</span></p>
+      <div class="pill5">v5: contoh angka langsung di kartu:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu</div>
+      <div class="pill5">v6: milik Anda dan punya kelas dibuat dua kolom berdampingan:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu</div>
+      <div class="pill5">v7: bar progres pemakaian pertemuan:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu (menambah bingung)</div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">C2 v8, v9, v10: cara penjelasan muncul</p>
+        <div class="phone" style="min-height:110px"><div class="hero" style="margin-top:20px"><div class="lab">sisa pertemuan</div><div class="val">6</div><div class="sub" style="background:#fff3e0;border-radius:4px;padding:3px">Sekali lihat saja: 1 kelas = 1 pertemuan · Mengerti / Lewati</div></div></div>
+        <div class="card2" style="width:150px"><div class="meta">v9 · Pusat Bantuan 3 poin</div><div class="line"></div><div class="line w60"></div><div class="line"></div><div class="line w40"></div></div>
+        <div class="card2" style="width:150px"><div class="meta">v10 · microcopy setelah daftar/batal</div><div class="line w60 pk"></div><div class="line dk w40"></div></div>
+      </div>
+      <p class="qt"><span class="num">19.</span> Perlu atau tidak perlu:<span class="req">*</span></p>
+      <div class="pill5">v8: petunjuk sekali muncul di kunjungan pertama, lalu hilang:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu</div>
+      <div class="pill5">v9: aturan ditulis tiga poin pendek di Pusat Bantuan:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu</div>
+      <div class="pill5">v10: setelah daftar/batal muncul “1 pertemuan terpakai, sisa 7”:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu</div>
+    </div>
+  </div>
+
+  <!-- ============ BAGIAN 5 ============ -->
+  <div class="sec">
+    <p class="sn">Bagian 5 dari 8</p>
+    <h2>Skrining panel: C3 Visual & umpan balik (10 panel)</h2>
+    <p class="sd">Soal cepat soal tampilan. Warna pink tetap identitas aplikasi; yang diuji variasi dan kejelasannya.</p>
+  </div>
+  <div class="card">
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">C3 v1 vs tampilan datar: kekuatan warna</p>
+        <div class="phone" style="background:#fff"><div class="notch"></div><div class="hd"><span>Beranda</span></div><div class="card2"><div class="line dk w60"></div><div class="line"></div></div><div class="card2"><div class="line"></div><div class="line w40"></div></div><div class="nav"><div class="it"><span class="ic"></span>Beranda</div><div class="it"><span class="ic"></span>Kelas</div><div class="it"><span class="ic"></span>Jadwal</div><div class="it"><span class="ic"></span>Profil</div></div></div>
+        <div class="phone" style="background:#fdf1f4"><div class="notch"></div><div class="hd"><span>Beranda</span><span class="chip">6 pertemuan</span></div><div class="hero" style="background:#fff"><div class="lab">sisa pertemuan</div><div class="val">6</div></div><div class="card2" style="background:#fff"><div class="line pk w60"></div><div class="line w40"></div></div><div class="btn pink">Daftar</div><div class="nav"><div class="it on"><span class="ic"></span>Beranda</div><div class="it"><span class="ic"></span>Kelas</div><div class="it"><span class="ic"></span>Jadwal</div><div class="it"><span class="ic"></span>Profil</div></div></div>
+      </div>
+      <p class="qt"><span class="num">20.</span> Tampilan mana yang lebih enak dilihat?<span class="req">*</span></p>
+      <div class="opt"><span class="radio"></span> Kiri: datar, satu warna</div>
+      <div class="opt"><span class="radio"></span> Kanan: bertingkat (v1), ada variasi pink</div>
+      <p class="hint">Kenapa? (lisan)</p>
+      <div class="long"></div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">C3 v2, v3, v5, v9: unsur tambahan</p>
+        <div class="card2" style="width:140px"><div class="blob" style="margin:4px auto"></div><div class="meta">v2 · ilustrasi pose di kartu</div></div>
+        <div class="card2" style="width:140px"><div class="line dk"></div><div class="line"></div><div class="meta">v3 · judul besar, meta kecil</div></div>
+        <div class="card2" style="width:140px"><div class="blob" style="width:34px;height:34px;margin:4px auto"></div><div class="meta">v5 · halaman kosong berilustrasi</div></div>
+        <div class="card2" style="width:140px"><span class="chip" style="font-size:7px">Sisa tempat: 16 orang</span><div class="meta">v9 · badge kontras tinggi</div></div>
+      </div>
+      <p class="qt"><span class="num">21.</span> Perlu atau tidak perlu:<span class="req">*</span></p>
+      <div class="pill5">v2: ilustrasi di kartu kelas:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu</div>
+      <div class="pill5">v3: hierarki tulisan tiga tingkat (judul besar, keterangan kecil):</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu</div>
+      <div class="pill5">v5: gambar di halaman kosong (misal jadwal masih kosong):</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu</div>
+      <div class="pill5">v9: badge “sisa tempat” dengan warna menonjol:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu</div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">C3 v4, v10: penyajian ketentuan & tombol</p>
+        <div class="card2" style="width:150px"><div class="meta">v4 · ketentuan bisa dibuka-tutup</div><div class="line"></div><div class="line w60"></div><div class="line" style="border-bottom:1px dashed #bbb"></div><div class="meta">▾ 7 ketentuan lainnya</div></div>
+        <div class="card2" style="width:150px"><div class="meta">v10 · tombol Daftar menempel di bawah</div><div class="line"></div><div class="line w40"></div><div class="btn pink">Daftar</div></div>
+      </div>
+      <p class="qt"><span class="num">22.</span> Perlu atau tidak perlu:<span class="req">*</span></p>
+      <div class="pill5">v4: ketentuan panjang diringkas, sisanya bisa dibuka:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu (lebih suka semuanya langsung tampil)</div>
+      <div class="pill5">v10: tombol “Daftar” selalu terlihat di bawah layar:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu</div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">C3 v6, v7, v8: momen transaksi</p>
+        <div class="card2" style="width:140px"><div class="btn" style="background:#eee;color:#999">Memproses...</div><div class="meta">v6 · tombol menunggu pembayaran</div></div>
+        <div class="hero" style="width:150px"><div class="lab">v7 · kartu sisa pertemuan jadi pusat</div><div class="val">6</div></div>
+        <div class="card2" style="width:150px"><div class="blob" style="margin:4px auto"></div><div class="meta">v8 · “Berhasil! 1 pertemuan terpakai, sisa 7”</div></div>
+      </div>
+      <p class="qt"><span class="num">23.</span> Perlu atau tidak perlu:<span class="req">*</span></p>
+      <div class="pill5">v6: tombol berubah jadi “memproses...” saat pembayaran:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu</div>
+      <div class="pill5">v7: kartu sisa pertemuan dibuat paling besar di halaman:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu (cukup seperti v1/v2 tadi)</div>
+      <div class="pill5">v8: pesan berhasil disertai dampak ke sisa pertemuan:</div>
+      <div class="opt"><span class="radio"></span> Perlu</div><div class="opt"><span class="radio"></span> Tidak perlu</div>
+    </div>
+  </div>
+
+  <!-- ============ BAGIAN 6 ============ -->
+  <div class="sec">
+    <p class="sn">Bagian 6 dari 8</p>
+    <h2>Penilaian tiga konsep</h2>
+    <p class="sd">Tiga konsep ditampilkan bergantian (urutan diacak per partisipan). Beri nilai 1-5 untuk tiap pernyataan, lalu satu jawaban “pasti akan dipakai”.</p>
+  </div>
+  <div class="card">
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">Concept board C1: Empat Tab, Satu Jalur</p>
+        <div class="board">
+          <p class="btag">C1 · EMPAT TAB, SATU JALUR</p>
+          <div class="hero"><div class="lab">sisa pertemuan</div><div class="val">6</div><div class="sub">6 pertemuan = bisa ikut 6 kelas</div></div>
+          <div class="nav"><div class="it on"><span class="ic"></span>Beranda</div><div class="it"><span class="ic"></span>Kelas</div><div class="it"><span class="ic"></span>Jadwal</div><div class="it"><span class="ic"></span>Profil</div></div>
+          <div class="capline"></div><div class="capline"></div>
+        </div>
+        <div style="max-width:300px;font-size:12px;line-height:1.55;color:#333">Navigasi bawah empat tab menjadi satu jalur ke semua fitur. Sisa pertemuan selalu terlihat di Beranda, riwayat top-up menjadi pintasan di Jadwal Saya, dan top-up hanya punya satu pintu.</div>
+      </div>
+      <p class="qt"><span class="num">24.</span> Beri nilai 1 sampai 5 untuk C1 (1 = sangat tidak setuju, 5 = sangat setuju):<span class="req">*</span></p>
+      <table class="grid">
+        <tr><th></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>
+        <tr><td class="rowlab">Menarik bagi saya</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+        <tr><td class="rowlab">Menjawab masalah saya</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+        <tr><td class="rowlab">Masuk akal, bisa dipercaya</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+        <tr><td class="rowlab">Berbeda dari aplikasi lain</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+      </table>
+      <p class="qt"><span class="num">25.</span> Kalau fitur ini jadi, <b>pasti akan Anda pakai</b>?<span class="req">*</span></p>
+      <div class="opt"><span class="radio"></span> Ya</div>
+      <div class="opt"><span class="radio"></span> Ragu</div>
+      <div class="opt"><span class="radio"></span> Tidak</div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">Concept board C2: Sisa Pertemuan, Dijelaskan di Tempat</p>
+        <div class="board">
+          <p class="btag">C2 · DIJELASKAN DI TEMPAT</p>
+          <div class="hero"><div class="lab">sisa pertemuan</div><div class="val">6</div><div class="sub">6 pertemuan = bisa ikut 6 kelas</div></div>
+          <div class="card2"><div class="meta">Sisa tempat: 16 orang</div></div>
+          <div class="capline"></div><div class="capline"></div>
+        </div>
+        <div style="max-width:300px;font-size:12px;line-height:1.55;color:#333">Istilah jatah kelas selalu datang bersama satu kalimat penjelas dan contoh angka, dipisahkan tegas dari “sisa tempat”, dan kalimat yang sama dipakai di Pusat Bantuan serta notifikasi.</div>
+      </div>
+      <p class="qt"><span class="num">26.</span> Beri nilai 1 sampai 5 untuk C2:<span class="req">*</span></p>
+      <table class="grid">
+        <tr><th></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>
+        <tr><td class="rowlab">Menarik bagi saya</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+        <tr><td class="rowlab">Menjawab masalah saya</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+        <tr><td class="rowlab">Masuk akal, bisa dipercaya</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+        <tr><td class="rowlab">Berbeda dari aplikasi lain</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+      </table>
+      <p class="qt"><span class="num">27.</span> Kalau fitur ini jadi, <b>pasti akan Anda pakai</b>?<span class="req">*</span></p>
+      <div class="opt"><span class="radio"></span> Ya</div>
+      <div class="opt"><span class="radio"></span> Ragu</div>
+      <div class="opt"><span class="radio"></span> Tidak</div>
+    </div>
+
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">Concept board C3: Pink Bertingkat</p>
+        <div class="board" style="background:#fdf1f4">
+          <p class="btag">C3 · PINK BERTINGKAT</p>
+          <div class="hero" style="background:#fff"><div class="lab">sisa pertemuan</div><div class="val">6</div></div>
+          <div class="card2" style="background:#fff;display:flex;gap:6px;align-items:center"><div class="blob"></div><div style="flex:1"><div class="line pk w60"></div><div class="line w40"></div></div></div>
+          <div class="capline"></div><div class="capline"></div>
+        </div>
+        <div style="max-width:300px;font-size:12px;line-height:1.55;color:#333">Tampilan tetap pink khas Danta Yoga tetapi lebih hidup: tiga tingkat warna pink, tulisan bertingkat, ilustrasi garis, dan gerak ringan setelah mendaftar atau top-up.</div>
+      </div>
+      <p class="qt"><span class="num">28.</span> Beri nilai 1 sampai 5 untuk C3:<span class="req">*</span></p>
+      <table class="grid">
+        <tr><th></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>
+        <tr><td class="rowlab">Menarik bagi saya</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+        <tr><td class="rowlab">Menjawab masalah saya</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+        <tr><td class="rowlab">Masuk akal, bisa dipercaya</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+        <tr><td class="rowlab">Berbeda dari aplikasi lain</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+      </table>
+      <p class="qt"><span class="num">29.</span> Kalau fitur ini jadi, <b>pasti akan Anda pakai</b>?<span class="req">*</span></p>
+      <div class="opt"><span class="radio"></span> Ya</div>
+      <div class="opt"><span class="radio"></span> Ragu</div>
+      <div class="opt"><span class="radio"></span> Tidak</div>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="num">30.</span> Dari tiga konsep tadi: mana yang <b>paling menarik</b>, mana yang <b>paling membingungkan</b>, dan apa yang <b>kurang</b>? Sebutkan konsepnya (C1/C2/C3).<span class="req">*</span></p>
+      <div class="long">Jawaban lisan: fasilitator mengetik apa adanya</div>
+    </div>
+  </div>
+
+  <!-- ============ BAGIAN 7 ============ -->
+  <div class="sec">
+    <p class="sn">Bagian 7 dari 8</p>
+    <h2>Kesan tampilan</h2>
+    <p class="sd">Dua tampilan dibandingkan: yang kiri tampilan sekarang, yang kanan konsep C3. Geser nilai sesuai kesan Anda.</p>
+  </div>
+  <div class="card">
+    <div class="q">
+      <div class="stim">
+        <p class="stimtag">SEBELUM · tampilan aplikasi sekarang (Homepage asli)   ⟶   SESUDAH · konsep C3 pink bertingkat</p>
+        <img src="gambar/versi-lama/homepage.png" width="170" height="300" alt="Homepage versi lama: banner merah-hitam dan teks lorem ipsum" style="width:170px;height:300px;object-fit:cover;object-position:top;border:2px solid #2f2f2f;border-radius:14px">
+        <div class="phone" style="background:#fdf1f4;min-height:300px"><div class="notch"></div><div class="hero" style="background:#fff"><div class="lab">sisa pertemuan</div><div class="val">6</div></div><div class="card2" style="background:#fff;display:flex;gap:5px;align-items:center"><div class="blob" style="width:16px;height:16px"></div><div style="flex:1"><div class="line pk"></div><div class="line w40"></div></div></div><div class="btn pink">Daftar</div></div>
+      </div>
+      <p class="qt"><span class="num">31.</span> Bandingkan dua tampilan di atas. Untuk tiap pasangan kata, pilih titik yang paling sesuai kesan Anda pada tampilan <b>kanan (C3)</b>:<span class="req">*</span></p>
+      <table class="grid">
+        <tr><th></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th></tr>
+        <tr><td class="rowlab">membosankan - menarik</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+        <tr><td class="rowlab">polos - berwarna</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+        <tr><td class="rowlab">kuno - modern</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+        <tr><td class="rowlab">biasa saja - inovatif</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+        <tr><td class="rowlab">berantakan - rapi</td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td><td><span class="radio"></span></td></tr>
+      </table>
+      <div class="warn"><b>PERINGATAN PEMBACAAN HASIL:</b> skor ini menilai <b>sketsa lo-fi</b>, bukan aplikasi jadi. Tidak disamakan dengan angka Inovatif Design 3,8/7 pada pengujian sebelumnya: pembanding setara baru dihitung pada prototype testing. Hasilnya dipakai sebagai indikasi arah saja.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="q">
+      <p class="qt"><span class="num">32.</span> Dari tampilan <b>sebelum</b> ke <b>sesudah</b> tadi, apa saja yang <b>berubah</b> menurut Anda, dan mana yang lebih baik?<span class="req">*</span></p>
+      <div class="long">Jawaban lisan: fasilitator mengetik apa adanya</div>
+      <div class="fnote"><b>CATATAN FASILITATOR:</b> Soal ini menunjukkan “perubahan di mana” dari sudut pandang pengguna sendiri, bukan daftar perubahan versi tim. Jangan menyebut daftar perubahannya lebih dulu; catat sebutan apa yang mereka pakai (mis. “kotak kuotanya”, “iklan jelek di atas”).</div>
+    </div>
+  </div>
+
+  <!-- ============ BAGIAN 8 ============ -->
+  <div class="sec">
+    <p class="sn">Bagian 8 dari 8</p>
+    <h2>Penutup</h2>
+    <p class="sd">Dilontarkan secara lisan seperti wawancara biasa. Kolom di bawah untuk mencatat jawabannya.</p>
+  </div>
+  <div class="card">
+    <div class="q">
+      <p class="qt"><span class="num">33.</span> Dari tiga ide tadi, mana yang paling membantu Anda? Kenapa?</p>
+      <div class="long">Catatan fasilitator</div>
+    </div>
+    <div class="q">
+      <p class="qt"><span class="num">34.</span> Ada yang bikin bingung, janggal, atau terlalu ramai?</p>
+      <div class="long">Catatan fasilitator</div>
+    </div>
+    <div class="q">
+      <p class="qt"><span class="num">35.</span> Kalau aplikasinya nanti jadi seperti ini, mau Anda pakai lagi tidak? Apa yang bikin mau atau tidak mau?</p>
+      <div class="long">Catatan fasilitator</div>
+      <div class="fnote"><b>CATATAN FASILITATOR:</b> Setelah semua jawaban tercatat, baru boleh menjelaskan konsep dan istilah yang belum dipahami partisipan (terutama hasil Bagian 2). Tutup sesi dengan terima kasih dan tawarkan ringkasan hasil.</div>
+    </div>
+  </div>
+
+  <div class="card" style="background:#ede7f6;border:0">
+    <p class="desc" style="color:#4a148c"><b>Rekap pasangan form ↔ metode (untuk laporan):</b> Bagian 2 = micro-check istilah (bahan penentuan istilah final) · Bagian 3-5 = skrining panel 30 variasi (A/B pasangan, perlu/tidak, ekspektasi state) · Bagian 6 = concept screening 3 board (skor 1-5 + top-box) · Bagian 7 = semantic differential skala 1-7 (indikasi arah) · Bagian 1 & 8 = administrasi dan wawancara penutup. Metrik misclick, durasi, success rate, dan SUS tidak ada di form ini: semuanya milik prototype testing.</p>
+  </div>
+
+</main>
+
+<footer>
+<p class="footer">Simulasi Google Form untuk pengujian konsep low fidelity Project 06: Danta Yoga Studio. Mockup statis tanpa JS; seluruh butir tes memakai teks dan stimulus wireframe. Naskah sesi dan cara membaca hasilnya ada di <b>draft/simulasi-sesi-concept-test.md</b>.</p>
+</footer>
+
+</body>
+</html>

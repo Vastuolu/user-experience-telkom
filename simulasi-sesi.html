@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulasi Sesi Concept Test: Danta Yoga Studio</title>
+<style>
+  body{margin:0;padding:24px;background:#fff;color:#222;font-family:'Segoe UI',Arial,sans-serif}
+  h1{margin:0 0 6px;font-size:17px;font-weight:700;color:#111}
+  .sub{margin:0 0 20px;font-size:12px;color:#666}
+  .scene{width:1060px;background:#fff;margin:0 0 34px;border-top:2px solid #2f2f2f;padding-top:14px}
+  .scene h2{margin:0 0 4px;font-size:15px;font-weight:700}
+  .scene h2 .code{color:#b0436a}
+  .scene h2 .opp{font-size:11px;font-weight:600;color:#666;letter-spacing:.6px;margin-left:6px}
+  .scene .cap{margin:0 0 12px;font-size:12px;color:#666}
+  .stage{background:#fdf1f4;border:1.5px solid #2f2f2f;border-radius:14px;padding:18px;display:flex;gap:18px;align-items:flex-start}
+  .note{width:100%;margin:10px 0 0;font-size:12px;line-height:1.55;color:#333}
+  .note b{color:#111}
+  .note .who{font-weight:700;color:#8a2f4f}
+
+  /* --- meja & kluster kartu --- */
+  .cluster{background:#fff;border:1.5px dashed #b0436a;border-radius:10px;padding:10px}
+  .cluster .cl{font-size:9px;font-weight:700;letter-spacing:.8px;color:#8a5568;text-transform:uppercase;margin:0 0 8px}
+  .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+  .mini{width:38px;height:62px;background:#fff;border:1.5px solid #2f2f2f;border-radius:6px;padding:4px;display:flex;flex-direction:column;gap:3px}
+  .mini .l{height:3px;background:#e4e4e4;border-radius:2px}
+  .mini .l.pk{background:#f7d8e2}
+  .mini .l.dpk{background:#b0436a;height:5px}
+  .kitcol{display:flex;flex-direction:column;gap:10px}
+
+  /* --- concept board --- */
+  .board{background:#fff;border:1.5px solid #2f2f2f;border-radius:10px;padding:12px;width:150px}
+  .board .btag{font-size:9px;font-weight:700;color:#b0436a;letter-spacing:.8px;margin:0 0 8px}
+  .board .capline{height:4px;background:#e4e4e4;border-radius:2px;margin-top:6px}
+
+  /* --- kartu gaya --- */
+  .stylecard{width:110px;background:#fff;border:1.5px solid #2f2f2f;border-radius:10px;padding:10px}
+  .stylecard .st{font-size:9px;font-weight:700;color:#666;letter-spacing:.6px;margin:0 0 8px;text-transform:uppercase}
+
+  /* --- lembar skala --- */
+  .lsheet{background:#fff;border:1.5px solid #2f2f2f;border-radius:10px;padding:12px}
+  .lsheet .lt{font-size:9px;font-weight:700;color:#666;letter-spacing:.6px;margin:0 0 10px;text-transform:uppercase}
+  .lrow{display:flex;align-items:center;gap:8px;margin:0 0 9px;font-size:9px;color:#333}
+  .lrow .pl{width:64px;text-align:right;color:#555}
+  .lrow .pr{width:64px;color:#555}
+  .circ{width:13px;height:13px;border:1.5px solid #2f2f2f;border-radius:50%;background:#fff;flex:0 0 auto}
+  .circ.on{background:#b0436a;border-color:#b0436a}
+  .lrow .lab{width:78px}
+
+  /* --- ponsel wireframe --- */
+  .phone{width:200px;min-height:310px;background:#fff;border:2px solid #2f2f2f;border-radius:18px;padding:10px 9px;display:flex;flex-direction:column;gap:6px;position:relative}
+  .phone.flat{background:#fff}
+  .notch{width:38px;height:3px;border-radius:2px;background:#2f2f2f;margin:0 auto 4px;flex:0 0 auto}
+  .hd{display:flex;justify-content:space-between;align-items:center;font-size:8px;font-weight:700;color:#333}
+  .chip{border:1.2px solid #2f2f2f;border-radius:20px;padding:2px 6px;font-size:6.5px;font-weight:700;background:#fbe3ea;color:#8a2f4f}
+  .hero{border:1.5px solid #2f2f2f;border-radius:10px;padding:7px;background:#fdf1f4}
+  .hero .lab{font-size:6.5px;letter-spacing:.6px;text-transform:uppercase;color:#8a5568;font-weight:700}
+  .hero .val{font-size:14px;font-weight:800;color:#2f2f2f}
+  .hero .sub{font-size:6.8px;color:#555;margin-top:2px}
+  .card{border:1.2px solid #bbb;border-radius:8px;padding:6px}
+  .card .meta{font-size:6.5px;color:#666}
+  .line{height:4px;background:#e4e4e4;border-radius:2px;margin:3px 0}
+  .line.w60{width:60%}
+  .line.w40{width:40%}
+  .line.dk{background:#cfcfcf}
+  .btn{border-radius:6px;padding:5px;text-align:center;font-size:7.5px;font-weight:700;background:#2f2f2f;color:#fff}
+  .btn.pink{background:#b0436a}
+  .nav{display:flex;border-top:1.2px solid #ddd;padding-top:5px;margin-top:auto}
+  .nav .it{flex:1;text-align:center;font-size:6px;color:#666}
+  .nav .it.on{color:#b0436a;font-weight:700}
+  .blob{border:1.2px dashed #b0436a;border-radius:50%;width:34px;height:34px;background:#f7d8e2}
+
+  /* --- baling-baling pilihan & gelembung --- */
+  .pick{position:absolute;top:-10px;right:-10px;background:#b0436a;color:#fff;font-size:8px;font-weight:700;border-radius:12px;padding:3px 7px}
+  .vs{align-self:center;background:#2f2f2f;color:#fff;font-size:10px;font-weight:800;border-radius:50%;width:28px;height:28px;display:grid;place-items:center}
+  .bubble{background:#fff;border:1.5px solid #2f2f2f;border-radius:10px;padding:8px 10px;font-size:10.5px;line-height:1.45;max-width:300px}
+  .bubble .who{display:block;font-size:8.5px;font-weight:800;color:#8a2f4f;letter-spacing:.6px;margin-bottom:3px}
+  .bubbles{display:flex;flex-direction:column;gap:8px}
+  .pad{background:#fff;border:1.5px solid #2f2f2f;border-radius:10px;padding:10px;width:230px}
+  .pad .pt{font-size:8.5px;font-weight:800;color:#666;letter-spacing:.6px;margin:0 0 7px;text-transform:uppercase}
+  .pad .pr2{font-size:10px;line-height:1.5;color:#333;margin:0 0 5px}
+  .check{display:flex;gap:6px;align-items:center;font-size:9px;color:#333;margin-top:6px}
+  .\boxed{width:11px;height:11px;border:1.5px solid #2f2f2f;border-radius:2px;background:#fff}
+  .box.on{background:#b0436a;border-color:#b0436a}
+  .col{display:flex;flex-direction:column;gap:10px}
+  @media print{ body{padding:0} .scene{page-break-after:always} }
+</style>
+</head>
+<body>
+
+<h1>Simulasi Sesi Concept Test: Danta Yoga Studio</h1>
+<p class="sub">Project 06 · pengujian konsep low fidelity (bukan prototipe interaktif) · ilustrasi wireframe, bukan foto pelaksanaan · cara pakai: buka di browser, screenshot tiap adegan dengan skala 2× menjadi <b>gambar/simulasi-sesi/0X-*.png</b></p>
+
+<!-- ============ ADEGAN 1 ============ -->
+<section class="scene" id="scene-1">
+  <h2><span class="code">Adegan 1</span> Materi yang disiapkan <span class="opp">sebelum sesi</span></h2>
+  <p class="cap">30 kartu panel dikelompokkan per kluster keputusan, 3 concept board, 2 kartu gaya, lembar skrining & skala, kertas catatan.</p>
+  <div class="stage">
+    <div class="cluster">
+      <p class="cl">C1 · kluster keputusan · 10 kartu</p>
+      <div class="grid">
+        <div class="mini"><div class="l pk"></div><div class="l"></div><div class="l dpk"></div><div class="l"></div></div>
+        <div class="mini"><div class="l"></div><div class="l"></div><div class="l dpk"></div><div class="l w60"></div></div>
+        <div class="mini"><div class="l pk"></div><div class="l"></div><div class="l dpk"></div></div>
+        <div class="mini"><div class="l"></div><div class="l dpk"></div><div class="l"></div></div>
+        <div class="mini"><div class="l pk"></div><div class="l w40"></div><div class="l dpk"></div></div>
+        <div class="mini"><div class="l"></div><div class="l"></div><div class="l dpk"></div><div class="l"></div></div>
+        <div class="mini"><div class="l pk"></div><div class="l dpk"></div></div>
+        <div class="mini"><div class="l"></div><div class="l"></div><div class="l"></div><div class="l dpk"></div></div>
+        <div class="mini"><div class="l w60"></div><div class="l dpk"></div><div class="l"></div></div>
+        <div class="mini"><div class="l"></div><div class="l pk"></div><div class="l"></div><div class="l dpk"></div></div>
+      </div>
+      <p class="cl" style="margin-top:10px">C2 · kluster keputusan · 10 kartu</p>
+      <div class="grid">
+        <div class="mini"><div class="l dpk"></div><div class="l"></div><div class="l w60"></div></div>
+        <div class="mini"><div class="l dpk"></div><div class="l"></div><div class="l"></div></div>
+        <div class="mini"><div class="l pk"></div><div class="l dpk"></div><div class="l"></div><div class="l w40"></div></div>
+        <div class="mini"><div class="l"></div><div class="l dpk"></div></div>
+        <div class="mini"><div class="l pk"></div><div class="l"></div><div class="l dpk"></div></div>
+        <div class="mini"><div class="l"></div><div class="l"></div><div class="l dpk"></div><div class="l"></div></div>
+        <div class="mini"><div class="l dpk"></div><div class="l w40"></div></div>
+        <div class="mini"><div class="l"></div><div class="l dpk"></div><div class="l w60"></div></div>
+        <div class="mini"><div class="l pk"></div><div class="l"></div><div class="l dpk"></div></div>
+        <div class="mini"><div class="l"></div><div class="l dpk"></div><div class="l"></div><div class="l"></div></div>
+      </div>
+      <p class="cl" style="margin-top:10px">C3 · kluster keputusan · 10 kartu</p>
+      <div class="grid">
+        <div class="mini"><div class="l pk"></div><div class="l"></div><div class="l"></div><div class="l dpk"></div></div>
+        <div class="mini"><div class="l pk"></div><div class="l w60"></div><div class="l"></div></div>
+        <div class="mini"><div class="l dpk"></div><div class="l"></div></div>
+        <div class="mini"><div class="l"></div><div class="l pk"></div><div class="l"></div><div class="l dpk"></div></div>
+        <div class="mini"><div class="l w40"></div><div class="l"></div><div class="l pk"></div></div>
+        <div class="mini"><div class="l dpk"></div><div class="l"></div><div class="l"></div></div>
+        <div class="mini"><div class="l"></div><div class="l pk"></div><div class="l dpk"></div></div>
+        <div class="mini"><div class="l"></div><div class="l"></div><div class="l"></div><div class="l dpk"></div></div>
+        <div class="mini"><div class="l pk"></div><div class="l dpk"></div><div class="l"></div></div>
+        <div class="mini"><div class="l"></div><div class="l"></div><div class="l pk"></div></div>
+      </div>
+    </div>
+    <div class="kitcol">
+      <div style="display:flex;gap:10px">
+        <div class="board">
+          <p class="btag">CONCEPT BOARD: C1</p>
+          <div class="line dk"></div><div class="line w60"></div>
+          <div class="capline"></div><div class="capline"></div>
+        </div>
+        <div class="board">
+          <p class="btag">CONCEPT BOARD: C2</p>
+          <div class="line dk"></div><div class="line w60"></div>
+          <div class="capline"></div><div class="capline"></div>
+        </div>
+        <div class="board">
+          <p class="btag">CONCEPT BOARD: C3</p>
+          <div class="line dk"></div><div class="line w60"></div>
+          <div class="capline"></div><div class="capline"></div>
+        </div>
+        <div style="display:flex;gap:10px">
+          <div class="stylecard">
+            <p class="st">kartu gaya · lama</p>
+            <div class="line"></div><div class="line w60"></div><div class="line"></div>
+          </div>
+          <div class="stylecard" style="background:#fdf1f4">
+            <p class="st">kartu gaya · C3</p>
+            <div class="line" style="background:#f7d8e2"></div><div class="line w60" style="background:#f7d8e2"></div><div class="blob" style="width:22px;height:22px"></div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;gap:10px">
+        <div class="lsheet" style="width:235px">
+          <p class="lt">lembar skrining panel · 30 baris</p>
+          <div class="lrow"><span class="lab">C1 v1 vs v2</span><div class="box on"></div><span>menang</span><div class="box"></div><span>kalah</span></div>
+          <div class="lrow"><span class="lab">C3 v2 ilustrasi</span><div class="box"></div><span>perlu</span><div class="box"></div><span>buang</span></div>
+          <div class="lrow"><span class="lab">C1 v8 state 0</span><div class="line w60" style="flex:1"></div></div>
+        </div>
+        <div class="lsheet" style="width:235px">
+          <p class="lt">lembar concept screening & skala 1–7</p>
+          <div class="lrow"><span class="lab">Menarik</span><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ on"></div><div class="circ"></div></div>
+          <div class="lrow"><span class="lab">Relevan</span><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ on"></div></div>
+          <div class="lrow"><span class="lab">membosankan–menarik</span><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ on"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="note"><b>Catatan materi:</b> 30 kartu panel dikelompokkan per kluster (C1: letak informasi, penanda tab, susunan tab, state; C2: pilihan istilah, bentuk penjelasan, microcopy; C3: tone & kartu, hierarki & ringkasan, momen umpan balik). Semua kartu bertanda netral: tidak ada tanda “pilihan tim”.</p>
+</section>
+
+<!-- ============ ADEGAN 2 ============ -->
+<section class="scene" id="scene-2">
+  <h2><span class="code">Adegan 2</span> Skrining per panel & A/B pasangan <span class="opp">menit 5–20 · 30 panel, ±30 detik per panel</span></h2>
+  <p class="cap">Fasilitator menampilkan dua kartu panel dalam satu kluster yang benar-benar bersaing (contoh: C1 v1 chip vs v2 kartu hero), partisipan memilih dan menyebut alasannya. Panel tambahan cukup ditanya “perlu atau tidak”; panel state ditanya skenario singkat.</p>
+  <div class="stage">
+    <div class="phone">
+      <div class="notch"></div>
+      <div class="hd"><span>Beranda</span><span class="chip">6 pertemuan</span></div>
+      <div class="line"></div>
+      <div class="card"><div class="meta">Kelas pagi · Selasa</div><div class="line w60"></div><div class="line w40"></div></div>
+      <div class="card"><div class="meta">Kelas sore · Kamis</div><div class="line w60"></div><div class="line w40"></div></div>
+      <div class="btn">Daftar</div>
+      <div class="nav"><div class="it on">Beranda</div><div class="it">Kelas</div><div class="it">Jadwal</div><div class="it">Profil</div></div>
+    </div>
+    <div class="vs">VS</div>
+    <div class="phone">
+      <div class="pick">dipilih P</div>
+      <div class="notch"></div>
+      <div class="hd"><span>Beranda</span></div>
+      <div class="hero"><div class="lab">sisa pertemuan</div><div class="val">6 pertemuan</div><div class="sub">6 pertemuan = bisa ikut 6 kelas</div></div>
+      <div class="card"><div class="meta">Kelas pagi · Selasa</div><div class="line w60"></div></div>
+      <div class="btn pink">Daftar</div>
+      <div class="nav"><div class="it on">Beranda</div><div class="it">Kelas</div><div class="it">Jadwal</div><div class="it">Profil</div></div>
+    </div>
+    <div class="bubbles">
+      <div class="bubble"><span class="who">FASILITATOR</span>“Kalau Ibu buka aplikasi dan mau tahu sisa pertemuan, menurut Ibu mana yang lebih cepat ketemu?”</div>
+      <div class="bubble"><span class="who">P</span>“Yang besar ini. Yang kecil itu kayak notifikasi, nggak kelihatan.”</div>
+    </div>
+    <div class="pad">
+      <p class="pt">lembar skrining · dicatat</p>
+      <p class="pr2"><b>C1 v1 vs v2</b> → v2 menang</p>
+      <p class="pr2">alasan: chip terbaca sebagai notifikasi, bukan informasi</p>
+      <p class="pr2"><b>C3 v2</b> (ilustrasi) → perlu: “biar nggak polos”</p>
+      <p class="pr2"><b>C1 v8</b> (state 0) → ekspektasi: peringatan + pintasan top-up</p>
+    </div>
+  </div>
+  <p class="note"><b>Aturan fasilitator:</b> tidak menjelaskan konsep lebih dulu, tidak mengoreksi jawaban, urutan pasangan diacak per partisipan. <b>Panel state contoh:</b> “Bayangkan sisa pertemuan Ibu tinggal 0. Menurut Ibu, apa yang seharusnya kelihatan?”</p>
+</section>
+
+<!-- ============ ADEGAN 3 ============ -->
+<section class="scene" id="scene-3">
+  <h2><span class="code">Adegan 3</span> Micro-check istilah <span class="opp">menit 20–25 · 3 kandidat istilah (bahan keputusan D9)</span></h2>
+  <p class="cap">Sebelum memilih, partisipan diminta menjelaskan arti istilah dengan kata sendiri. Jawaban dicatat apa adanya tanpa dikoreksi, baru setelah itu partisipan memilih istilah yang paling jelas.</p>
+  <div class="stage">
+    <div class="phone">
+      <div class="notch"></div>
+      <div class="hd"><span>Profil</span></div>
+      <div class="hero"><div class="lab">sisa pertemuan</div><div class="val">6</div><div class="sub">6 pertemuan = bisa ikut 6 kelas</div></div>
+      <div class="card"><div class="meta">Sisa tempat: 16 orang</div></div>
+      <div class="btn alt" style="background:#fff;color:#2f2f2f;border:1.5px solid #2f2f2f">Top Up</div>
+    </div>
+    <div class="bubbles">
+      <div class="bubble"><span class="who">FASILITATOR</span>“Kalau Ibu lihat tulisan ini, kira-kira <b>isinya apa</b> menurut Ibu?”</div>
+      <div class="bubble"><span class="who">P</span>“Sisa… kelas yang masih bisa diikuti ya? Enam kelas?”</div>
+      <div class="bubble"><span class="who">FASILITATOR (kartu “Kuota Booking Kelas: 6”)</span>"Kalau yang ini?", P: "Kuota booking… batas boleh booking berapa kali ya?”</div>
+      <div class="bubble"><span class="who">FASILITATOR</span>“Dari tiga ini, mana yang paling jelas menurut Ibu? Kenapa?”</div>
+    </div>
+    <div class="pad">
+      <p class="pt">catatan micro-check</p>
+      <p class="pr2"><b>Sisa Pertemuan</b> → benar ✔ “6 kelas lagi”</p>
+      <p class="pr2"><b>Tiket Kelas</b> → benar ✔ “sudah beli enam, dipakai kapan aja”</p>
+      <p class="pr2"><b>Kuota Booking Kelas</b> → meleset ✘ “batas boleh booking”</p>
+      <p class="pr2">pemenang preferensi: <b>Tiket Kelas</b></p>
+    </div>
+  </div>
+  <p class="note"><b>Kenapa penting:</b> temuan lama 83,3% partisipan salah mengartikan “kuota”. Pertanyaan 30 detik ini membuat keputusan istilah (D9) berbasis <b>pemahaman</b>, bukan selera. Pembandingnya kualitatif dengan temuan lama, bukan target angka.</p>
+</section>
+
+<!-- ============ ADEGAN 4 ============ -->
+<section class="scene" id="scene-4">
+  <h2><span class="code">Adegan 4</span> Concept screening <span class="opp">menit 25–33 · 3 concept board</span></h2>
+  <p class="cap">Tiga concept board dinilai bergantian (urutan diacak): skor 1–5 untuk menarik, relevan, kredibel, unik; lalu top-box “pasti akan dipakai?” dan tiga pertanyaan terbuka.</p>
+  <div class="stage">
+    <div class="board" style="width:180px">
+      <p class="btag">CONCEPT BOARD: C2</p>
+      <div class="hero" style="margin-bottom:8px"><div class="lab">sisa pertemuan</div><div class="val">6</div><div class="sub">6 pertemuan = bisa ikut 6 kelas</div></div>
+      <div class="capline"></div><div class="capline"></div><div class="capline" style="width:60%"></div>
+    </div>
+    <div class="lsheet" style="width:300px">
+      <p class="lt">lembar concept screening · C2</p>
+      <div class="lrow"><span class="pr">menarik</span><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ on"></div><span style="color:#8a5568">1 – 5</span></div>
+      <div class="lrow"><span class="pr">menjawab masalah saya</span><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ on"></div></div>
+      <div class="lrow"><span class="pr">masuk akal & kredibel</span><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ on"></div></div>
+      <div class="lrow"><span class="pr">berbeda dari lainnya</span><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ on"></div><div class="circ"></div></div>
+      <div class="check">pasti akan dipakai?<div class="box"></div><span>ya</span><div class="box"></div><span>ragu</span><div class="box"></div><span>tidak</span></div>
+    </div>
+    <div class="bubbles">
+      <div class="bubble"><span class="who">P · YANG PALING MENARIK</span>“Penjelasannya nolong, nggak perlu tanya admin.”</div>
+      <div class="bubble"><span class="who">P · YANG MEMBINGUNGKAN</span>“Kalau penjelasannya nempel terus, layar jadi panjang nggak?”</div>
+      <div class="bubble"><span class="who">P · YANG KURANG</span>“Contoh angkanya nambah meyakinkan sih.”</div>
+    </div>
+  </div>
+  <p class="note"><b>Cara membaca:</b> rata-rata 4 skor per konsep + jumlah “pasti dipakai” dipakai membandingkan C1, C2, dan C3 secara setara. Ini reaksi terhadap <b>konsep</b>, bukan perilaku memakai aplikasi.</p>
+</section>
+
+<!-- ============ ADEGAN 5 ============ -->
+<section class="scene" id="scene-5">
+  <h2><span class="code">Adegan 5</span> Semantic differential atas sketsa <span class="opp">menit 33–40 · indikasi arah, bukan angka pembanding</span></h2>
+  <p class="cap">Dua kartu gaya (gaya lama vs C3) dinilai pada 5 pasangan lawan makna skala 1–7. Hasilnya indikasi arah atas sketsa; angka pembanding Inovatif Design 3,8/7 dihitung ulang nanti saat prototipe.</p>
+  <div class="stage">
+    <div class="phone flat">
+      <div class="notch"></div>
+      <div class="hd"><span>Beranda</span></div>
+      <div class="card"><div class="line dk w60"></div><div class="line"></div><div class="line w40"></div></div>
+      <div class="card"><div class="line"></div><div class="line"></div></div>
+      <div class="card"><div class="line dk"></div><div class="line w60"></div></div>
+      <div class="nav"><div class="it">Beranda</div><div class="it">Kelas</div><div class="it">Jadwal</div><div class="it">Profil</div></div>
+    </div>
+    <div class="phone" style="background:#fdf1f4">
+      <div class="notch"></div>
+      <div class="hd"><span>Beranda</span><span class="chip">6 pertemuan</span></div>
+      <div class="hero" style="background:#fff"><div class="lab">sisa pertemuan</div><div class="val">6</div></div>
+      <div class="card" style="background:#fff;display:flex;gap:6px;align-items:center"><div class="blob" style="width:22px;height:22px"></div><div style="flex:1"><div class="line w60" style="background:#f7d8e2"></div><div class="line w40"></div></div></div>
+      <div class="btn pink">Daftar</div>
+      <div class="nav"><div class="it on">Beranda</div><div class="it">Kelas</div><div class="it">Jadwal</div><div class="it">Profil</div></div>
+    </div>
+    <div class="lsheet" style="width:330px">
+      <p class="lt">skala 1–7 · sketsa gaya lama vs C3</p>
+      <div class="lrow"><span class="pl">membosankan</span><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ on"></div><span class="pr">menarik</span></div>
+      <div class="lrow"><span class="pl">polos</span><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ on"></div><div class="circ"></div><span class="pr">berwarna</span></div>
+      <div class="lrow"><span class="pl">kuno</span><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ on"></div><span class="pr">modern</span></div>
+      <div class="lrow"><span class="pl">biasa saja</span><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ on"></div><div class="circ"></div><span class="pr">inovatif</span></div>
+      <div class="lrow"><span class="pl">berantakan</span><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ"></div><div class="circ on"></div><span class="pr">rapi</span></div>
+    </div>
+    <div class="pad">
+      <p class="pt">catatan penting</p>
+      <p class="pr2">Skor di atas menilai <b>sketsa lo-fi</b>, bukan aplikasi jadi.</p>
+      <p class="pr2">Tidak disamakan dengan Inovatif Design 3,8/7 pada baseline: angka setara dihitung ulang saat prototype testing.</p>
+      <p class="pr2">Dipakai hanya sebagai <b>indikasi arah</b> bahwa C3 terasa lebih hidup dari gaya lama.</p>
+    </div>
+  </div>
+  <p class="note"><b>Fase 6: wawancara singkat (menit 40–55):</b> “Dari tiga ide tadi, mana yang paling membantu? Kenapa?” · “Ada yang bikin bingung atau janggal?” · “Kalau aplikasinya nanti jadi begini, mau dipakai lagi nggak?”</p>
+</section>
+
+<p class="sub">Disusun untuk simulasi internal Project 06. Bukan data pengujian. Metrik misclick, durasi, success rate, dan SUS sengaja tidak muncul di sesi ini: semuanya diukur pada prototype testing setelah prototipe hi-fi jadi.</p>
+
+</body>
+</html>
