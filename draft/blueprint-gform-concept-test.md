@@ -138,8 +138,8 @@ Belum ada berkas stimulus yang dirakit per butir. Dua sumber sudah tersedia (ST-
 | ST-2 | Homepage versi lama (banner merah-hitam, teks lorem ipsum) | Sudah ada: `gambar/versi-lama/homepage.png` | 31, 32 |
 | ST-3 sampai ST-6 | Empat kartu istilah: "Sisa Pertemuan: 6", "Tiket Kelas: 6", "Kuota Booking Kelas: 6", "Sisa tempat: 16 orang" | Dirakit: screenshot tiap blok stimulus di `simulasi-gform.html` Bagian 2, potong per kartu | 6, 7, 8, 9 |
 | ST-7 sampai ST-9 | Concept board C1, C2, C3 beserta kalimat manfaat | Dirakit: screenshot `simulasi-gform.html` Bagian 6, atau pakai `gambar/project6_concept_01.png`, `gambar/project6_concept_04.png`, `gambar/project6_concept_08.png` plus teks manfaat dari `project6.md` Step 3 dan 4 | 24, 26, 28 |
-| ST-10 | Sketsa gaya sesudah (C3 pink bertingkat) | Dirakit: screenshot `simulasi-gform.html` Bagian 7 sisi kanan, atau panel pertama `gambar/project6_variasi_3.png` | 31 |
-| ST-11a sampai ST-23c | 26 panel keputusan per pasangan | Dirakit: crop per panel dari `gambar/project6_variasi_1.png` sampai `gambar/project6_variasi_3.png`, atau screenshot per blok stimulus di `simulasi-gform.html` Bagian 3 sampai 5 | 11 sampai 23 |
+| ST-10 | Sketsa gaya sesudah (C3 pink bertingkat) | Sudah ada: `gambar/variasi/c3/v1.png` (atau screenshot `simulasi-gform.html` Bagian 7 sisi kanan) | 31 |
+| ST-11a sampai ST-23c | 26 panel keputusan per pasangan | Sudah ada: 30 file panel terpisah di `gambar/variasi/c1/v1-10.png`, `gambar/variasi/c2/v1-10.png`, `gambar/variasi/c3/v1-10.png` (masing-masing mencakup label v dan caption, siap unggah per file). Pemetaan file ke butir mengikuti tabel butir di atas | 11 sampai 23 |
 
 Aturan stimulus saat sesi: kartu istilah pada butir 5 sampai 9 ditampilkan apa adanya tanpa penjelasan tambahan (di kartu hanya label dan angka, tanpa baris "6 pertemuan = bisa ikut 6 kelas", supaya jawaban tidak bocor). Baris penjelasan itu baru boleh tampil pada stimulus butir 17 ke atas.
 
