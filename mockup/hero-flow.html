@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hero-Flow · Danta Yoga Studio (Project 10)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  :root{
+    --blush:#FBF0F4; --blush-2:#F7E4EC; --white:#fff;
+    --rose:#C56B8C; --rose-soft:#EBC2D2; --rose-100:#F6DCE7;
+    --rose-700:#9E2A55; --rose-900:#7A1F42;
+    --ink:#3A2530; --ink-soft:#6B5563; --line:#EDD8E1;
+    --success:#2C7A57; --success-bg:#E6F2EC; --warn:#F5B301; --warn-ink:#4A3600;
+  }
+  html,body{margin:0}
+  body{font-family:'Nunito Sans','Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:#efe6ea;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{font-family:'Lora',Georgia,'Times New Roman',serif}
+  a{color:inherit}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+  /* ---- board ---- */
+  .boardhead{max-width:1200px;margin:0 auto;padding:46px 30px 6px}
+  .boardhead .kicker{font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--rose-700)}
+  .boardhead h1{font-size:31px;margin:8px 0 8px;font-weight:600;letter-spacing:-.01em}
+  .boardhead p{margin:0;color:var(--ink-soft);font-size:14px;line-height:1.6;max-width:74ch}
+  .boardhead .note{margin-top:12px;font-size:12.5px;color:var(--ink-soft);background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 13px;display:inline-block}
+  .board{display:flex;flex-wrap:wrap;gap:48px 40px;justify-content:center;align-items:flex-start;padding:34px 30px 100px}
+
+  .frame{width:360px;margin:0}
+  .phone{width:360px;height:800px;background:var(--blush);border-radius:34px;overflow:hidden;position:relative;display:flex;flex-direction:column;
+    box-shadow:0 0 0 9px #fff,0 30px 60px -30px rgba(58,37,48,.55),0 2px 6px rgba(58,37,48,.08)}
+  .cap{margin:14px 4px 0;font-size:12.5px;color:var(--ink-soft);line-height:1.45}
+  .cap b{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:var(--rose-700);border-radius:5px;padding:1px 7px;margin-right:7px;vertical-align:1px}
+  .cap .t{color:var(--ink);font-weight:800}
+  .cap span{display:block;margin-top:4px}
+
+  body.single{background:#fff}
+  body.single .boardhead{display:none}
+  body.single .board{padding:0;gap:0;display:block}
+  body.single .frame{width:360px;margin:0}
+  body.single .phone{width:360px;height:800px;border-radius:0;box-shadow:none}
+  body.single .cap{display:none}
+
+  /* ---- phone chrome ---- */
+  .statusbar{display:flex;justify-content:space-between;align-items:center;padding:11px 20px 3px;font-size:12px;font-weight:800;flex:none}
+  .statusbar .si{display:flex;gap:5px;align-items:center}
+  .appbar{display:flex;align-items:center;gap:11px;padding:3px 14px 8px;min-height:42px;flex:none}
+  .appbar .ttl{font-family:'Lora',serif;font-size:19px;font-weight:600;letter-spacing:-.01em;line-height:1.15}
+  .appbar .sub{font-size:11px;color:var(--ink-soft);font-weight:700;margin-top:1px}
+  .back{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid var(--line);color:var(--rose-700);text-decoration:none;flex:none}
+  .body{flex:1;min-height:0;padding:0 16px;overflow:hidden}
+  .body.pad{padding-top:2px}
+
+  /* ---- brand ---- */
+  .brand{display:flex;align-items:center;gap:9px;padding:2px 0}
+  .brand .lotus{width:27px;height:22px;color:var(--rose-700);flex:none}
+  .brand .bn{font-family:'Lora',serif;font-size:13.5px;font-weight:700;letter-spacing:.02em}
+  .brand .bn em{font-style:normal;color:var(--rose-700)}
+  .greet{font-size:22px;font-weight:600;margin:9px 0 12px;letter-spacing:-.01em}
+
+  /* ---- hero ---- */
+  .hero{position:relative;background:var(--rose-700);color:#fff;border-radius:20px;padding:14px 16px 16px;overflow:hidden;box-shadow:0 16px 30px -18px rgba(126,31,66,.9)}
+  .hero::after{content:"";position:absolute;right:-34px;bottom:-46px;width:136px;height:136px;border-radius:50%;background:rgba(255,255,255,.06);pointer-events:none}
+  .hero-eyebrow{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#F3CEDD}
+  .hero .count{font-family:'Lora',serif;font-size:25px;font-weight:600;line-height:1.1;margin:3px 0 8px}
+  .hero .countrow{display:flex;align-items:center;gap:9px;margin:4px 0 8px;position:relative;z-index:1}
+  .hero .clock{font-family:'Lora',serif;font-size:25px;font-weight:600;line-height:1}
+  .hero .line{font-size:12.5px;font-weight:700;color:#FCE7EF;position:relative;z-index:1}
+  .hero .sub{font-size:11px;color:#E9B9CD;margin-top:2px}
+  .hero-help{position:absolute;top:12px;right:12px;width:24px;height:24px;border-radius:50%;border:1.5px solid rgba(255,255,255,.55);color:#fff;font-weight:800;font-size:12px;display:grid;place-items:center;text-decoration:none;z-index:2}
+  .hero-help:hover{background:rgba(255,255,255,.15)}
+  .btn-hero{position:relative;z-index:1;display:block;text-align:center;margin-top:13px;background:#fff;color:var(--rose-700);border-radius:11px;padding:11px;font-weight:800;font-size:13.5px;text-decoration:none}
+
+  /* ---- chips ---- */
+  .chip{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:4px 9px;font-size:10.5px;font-weight:800;line-height:1;white-space:nowrap}
+  .chip-white{background:#fff;color:var(--rose-900);box-shadow:0 2px 6px rgba(58,37,48,.12)}
+  .chip-rose{background:var(--rose-700);color:#fff}
+  .chip-soft{background:var(--rose-100);color:var(--rose-900)}
+  .chip-warn{background:var(--warn);color:var(--warn-ink)}
+  .chip-ok{background:var(--success-bg);color:var(--success)}
+
+  /* ---- section + cards ---- */
+  .sect{font-family:'Lora',serif;font-size:16px;font-weight:600;margin:16px 0 10px}
+  .card{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;margin-bottom:12px}
+  .card:hover{box-shadow:0 12px 24px -16px rgba(58,37,48,.4)}
+  .thumb{position:relative;height:116px;background:linear-gradient(180deg,#F9E7EE,#F3DAE5);display:grid;place-items:center;color:#CFA3B5}
+  .thumb .art{width:98px;height:56px;opacity:.9}
+  .thumb .ph{position:absolute;left:10px;bottom:8px;font-size:8.5px;font-weight:800;letter-spacing:.13em;color:#B98C9E}
+  .thumb .tl{position:absolute;left:10px;top:10px}
+  .thumb .br{position:absolute;right:10px;bottom:10px}
+  .card-b{padding:11px 13px 13px}
+  .card-b h3{font-size:14px;line-height:1.3;margin:0 0 5px;font-weight:600}
+  .meta{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--ink-soft);margin-top:4px;font-weight:600}
+  .meta svg{width:13px;height:13px;color:var(--rose);flex:none}
+  .cardfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid #F5E6EC}
+  .btn{display:block;text-align:center;border-radius:12px;padding:12px 16px;font-weight:800;font-size:13.5px;text-decoration:none;border:1.5px solid transparent}
+  .btn-primary{background:var(--rose-700);color:#fff}
+  .btn-ghost{background:#fff;color:var(--rose-700);border-color:var(--rose-700)}
+  .btn-line{background:#fff;color:var(--ink);border-color:var(--line)}
+  .btn-sm{padding:8px 14px;font-size:12px;border-radius:10px;display:inline-block}
+
+  /* ---- filter ---- */
+  .search{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px;margin:2px 0 4px}
+  .search svg{width:15px;height:15px;color:var(--ink-soft);flex:none}
+  .search input{border:0;outline:0;font:inherit;font-size:12.5px;font-weight:700;color:var(--ink);width:100%;background:transparent}
+  .search input::placeholder{color:#A98A97;font-weight:700}
+  .listhint{font-size:10.5px;color:var(--ink-soft);font-weight:700;margin:8px 2px 10px}
+
+  /* ---- tabbar ---- */
+  .tabbar{flex:none;display:flex;align-items:center;gap:2px;background:#fff;border-top:1px solid var(--line);padding:7px 7px 9px;margin-top:auto}
+  .tab{flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;color:var(--ink-soft);font-size:10px;font-weight:800;min-height:46px;border-radius:999px}
+  .tab svg{width:21px;height:21px}
+  .tab.active{flex:0 0 auto;flex-direction:row;gap:6px;background:var(--rose-700);color:#fff;font-size:12px;padding:9px 13px}
+  .tab.active svg{width:18px;height:18px}
+
+  /* ---- detail ---- */
+  .d-hero{position:relative;height:168px;background:linear-gradient(180deg,#F9E7EE,#F0D4E1);display:grid;place-items:center;color:#CFA3B5;flex:none}
+  .d-hero .art{width:120px;height:70px;opacity:.9}
+  .d-hero .ph{position:absolute;left:14px;bottom:9px;font-size:8.5px;font-weight:800;letter-spacing:.13em;color:#B98C9E}
+  .d-hero .back{position:absolute;left:12px;top:12px;z-index:2}
+  .d-hero .cat{position:absolute;left:12px;bottom:28px}
+  .d-body{padding:14px 16px 0}
+  .d-title{font-size:20px;line-height:1.25;font-weight:600;margin:0 0 8px;letter-spacing:-.01em}
+  .d-note{font-size:10.5px;color:var(--ink-soft);font-weight:700;margin:6px 0 0}
+  .d-desc{font-size:12px;line-height:1.55;color:var(--ink-soft);margin:12px 0 0;font-weight:600}
+  .d-cta{flex:none;padding:12px 16px 16px;background:linear-gradient(180deg,rgba(251,240,244,0),var(--blush) 30%)}
+
+  /* ---- accordion / receipt ---- */
+  .acc{border:1px solid var(--line);border-radius:14px;background:#fff;margin-top:12px;overflow:hidden}
+  .acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:11px 14px;font-weight:700;font-size:13px;font-family:'Lora',serif}
+  .acc summary::-webkit-details-marker{display:none}
+  .acc summary .chev{transition:transform .2s;color:var(--rose-700);flex:none}
+  .acc[open] summary .chev{transform:rotate(180deg)}
+  .acc .inner{padding:0 14px 12px;font-size:11.5px;color:var(--ink-soft);line-height:1.5;font-weight:600}
+  .acc .inner ul{margin:0;padding-left:16px}
+  .acc .inner li{margin-bottom:5px}
+  .receipt{border:1px dashed var(--line);border-radius:12px;margin-top:8px;background:#fff}
+  .receipt summary{list-style:none;cursor:pointer;font-size:10.5px;font-weight:800;color:var(--rose-700);padding:8px 11px;display:flex;align-items:center;gap:6px}
+  .receipt summary::-webkit-details-marker{display:none}
+  .receipt .rin{padding:0 11px 10px;font-size:10.5px;color:var(--ink-soft);font-weight:700;line-height:1.5}
+
+  /* ---- status box ---- */
+  .statusbox{display:flex;gap:10px;border-radius:14px;padding:12px 13px;align-items:flex-start}
+  .statusbox .sic{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;flex:none}
+  .statusbox .stx b{display:block;font-size:12.5px;font-weight:800;line-height:1.3}
+  .statusbox .stx span{display:block;font-size:10.5px;font-weight:700;margin-top:3px;line-height:1.45}
+  .sb-rose{background:var(--rose-100)}
+  .sb-rose .sic{background:#fff;color:var(--rose-700)}
+  .sb-rose .stx b{color:var(--rose-900)}
+  .sb-rose .stx span{color:#8A4B67}
+  .sb-ok{background:var(--success-bg)}
+  .sb-ok .sic{background:#fff;color:var(--success)}
+  .sb-ok .stx b{color:#1F5C41}
+  .sb-ok .stx span{color:#2E6B52}
+
+  /* ---- result screens ---- */
+  .result{flex:1;display:flex;flex-direction:column;padding:6px 20px 18px;overflow:hidden}
+  .okbadge{width:68px;height:68px;border-radius:50%;background:var(--success-bg);color:var(--success);display:grid;place-items:center;margin:26px auto 14px;flex:none}
+  .res-title{font-size:21px;font-weight:600;text-align:center;margin:0 0 4px;letter-spacing:-.01em}
+  .res-sub{text-align:center;font-size:12px;color:var(--ink-soft);font-weight:700;margin:0 0 16px}
+  .mini{display:flex;gap:11px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px;margin-bottom:12px}
+  .mini .mthumb{width:54px;height:54px;border-radius:10px;background:linear-gradient(180deg,#F9E7EE,#F3DAE5);display:grid;place-items:center;color:#CFA3B5;flex:none}
+  .mini .mthumb .art{width:34px;height:34px}
+  .mini h4{font-family:'Lora',serif;font-size:13px;font-weight:600;margin:0 0 3px;line-height:1.25}
+  .mini .meta{margin-top:2px;font-size:10.5px}
+  .grow{flex:1}
+  .stack{display:flex;flex-direction:column;gap:10px}
+  .tlink{text-align:center;font-size:12px;font-weight:800;color:var(--rose-700);text-decoration:none;padding:6px}
+
+  /* ---- empty state ---- */
+  .empty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 30px}
+  .empty .eart{width:150px;height:120px;color:#D9A9BD;margin-bottom:8px}
+  .empty h3{font-size:18px;margin:0 0 6px;font-weight:600}
+  .empty p{font-size:12px;color:var(--ink-soft);font-weight:700;margin:0 0 18px;line-height:1.5}
+
+  /* ---- dialog / sheet / scrim ---- */
+  .scrim{position:absolute;inset:0;background:rgba(58,37,48,.42);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);display:grid;place-items:center;padding:22px;z-index:5}
+  .dialog{background:#fff;border-radius:20px;padding:22px 20px 18px;text-align:center;box-shadow:0 24px 50px -20px rgba(0,0,0,.45);width:100%}
+  .dialog .dic{width:54px;height:54px;border-radius:50%;background:var(--rose-100);color:var(--rose-700);display:grid;place-items:center;margin:0 auto 12px}
+  .dialog h3{font-size:17px;margin:0 0 6px;font-weight:600;line-height:1.3}
+  .dialog p{font-size:12px;color:var(--ink-soft);margin:0 0 16px;font-weight:700}
+  .dialog-actions{display:flex;gap:10px}
+  .dialog-actions .btn{flex:1}
+
+  .sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:24px 24px 0 0;padding:10px 18px 20px;z-index:6;box-shadow:0 -22px 44px -20px rgba(0,0,0,.4)}
+  .grab{width:40px;height:4px;border-radius:99px;background:var(--line);margin:2px auto 13px}
+  .sheet h3{font-size:18px;margin:0 0 4px}
+  .sheet .lede{font-size:12px;color:var(--ink-soft);font-weight:700;margin:0 0 14px;line-height:1.5}
+  .srow{display:flex;gap:11px;margin-bottom:12px}
+  .srow .num{width:24px;height:24px;border-radius:50%;background:var(--rose-100);color:var(--rose-900);font-size:11px;font-weight:800;display:grid;place-items:center;flex:none}
+  .srow .srt{font-size:12px;font-weight:600;line-height:1.45}
+  .srow .srt b{font-weight:800}
+
+  .tip{position:absolute;z-index:6;left:16px;right:16px;top:154px;background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 22px 44px -18px rgba(0,0,0,.4);border:1px solid var(--line)}
+  .tip::before{content:"";position:absolute;top:-8px;left:36px;width:14px;height:14px;background:#fff;border-left:1px solid var(--line);border-top:1px solid var(--line);transform:rotate(45deg)}
+  .tip p{font-size:12.5px;font-weight:700;margin:0 0 12px;line-height:1.5}
+
+  /* ---- payment ---- */
+  .qrwrap{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;display:grid;place-items:center;margin-top:6px}
+  .qr{width:168px;height:168px;display:grid;grid-template-columns:repeat(25,1fr);grid-template-rows:repeat(25,1fr);background:#fff}
+  .qr i{background:transparent}
+  .qr i.on{background:#241820}
+  .qrcap{font-size:9.5px;font-weight:800;letter-spacing:.04em;color:var(--ink-soft);margin-top:9px;text-align:center}
+  .sum{background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 14px;margin-top:12px}
+  .sum .row{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;color:var(--ink-soft);padding:3px 0}
+  .sum .row b{color:var(--ink);font-weight:800}
+  .sum .tot{border-top:1px dashed var(--line);margin-top:8px;padding-top:9px;font-size:13px}
+  .sum .tot b{font-family:'Lora',serif;font-size:17px;font-weight:600;color:var(--rose-700)}
+  .btn-loading{background:var(--rose-soft);color:var(--rose-900);display:flex;align-items:center;justify-content:center;gap:9px;cursor:default}
+  .spin{width:15px;height:15px;border-radius:50%;border:2.5px solid rgba(122,31,66,.25);border-top-color:var(--rose-900);animation:sp .8s linear infinite}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  .pnote{font-size:10px;color:var(--ink-soft);font-weight:700;text-align:center;margin-top:10px;line-height:1.5}
+  .steps{background:#fff;border:1px solid var(--line);border-radius:16px;padding:11px 14px 12px;margin-top:10px}
+  .steps-t{font-family:'Lora',serif;font-size:13px;font-weight:600;margin-bottom:5px}
+  .steps ol{margin:0;padding-left:15px;font-size:10.5px;font-weight:700;color:var(--ink-soft);line-height:1.5}
+  .steps li{margin-bottom:2px}
+  .steps li:last-child{margin-bottom:0}
+  .btn-sub{display:block;text-align:center;border-radius:12px;padding:10px 16px;font-weight:800;font-size:12.5px;text-decoration:none;background:#fff;color:var(--rose-700);border:1.5px solid var(--line);margin-top:8px}
+
+  /* ---- top up: pilih paket ---- */
+  .bc{display:flex;justify-content:flex-end;align-items:center;gap:5px;font-size:9.5px;font-weight:800;color:var(--ink-soft);margin:0 2px 7px}
+  .bc a{text-decoration:none;color:var(--ink-soft)}
+  .bc b{color:var(--rose-700)}
+  .bc .sepc{color:#CDA9B8}
+
+  .promo{display:flex;align-items:center;gap:11px;background:linear-gradient(112deg,var(--rose-700),#B94A74 62%,#C86086);border-radius:16px;padding:10px 13px;color:#fff;box-shadow:0 12px 24px -18px rgba(126,31,66,.95)}
+  .promo .ptxt{flex:1;min-width:0}
+  .promo b{display:block;font-family:'Lora',serif;font-size:13px;font-weight:600;line-height:1.25}
+  .promo span{display:block;font-size:9.5px;font-weight:700;color:#F6D6E2;margin-top:2px;line-height:1.4}
+  .promo .ptag{flex:none;background:#fff;color:var(--rose-700);border-radius:8px;padding:5px 7px;font-size:8.5px;font-weight:800;line-height:1.15;text-align:center;letter-spacing:.02em}
+
+  .balance{display:flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;color:var(--rose-900);margin:9px 2px 9px}
+  .balance svg{width:12px;height:12px;color:var(--rose-700);flex:none}
+  .balance i{font-style:normal;font-weight:700;color:var(--ink-soft)}
+
+  .pk{position:relative;display:block;background:#fff;border:1.5px solid var(--line);border-radius:15px;padding:10px 12px 0;margin-bottom:7px;cursor:pointer;overflow:hidden}
+  .pk input{position:absolute;opacity:0;pointer-events:none}
+  .pk-t{display:block;font-family:'Lora',serif;font-size:14.5px;font-weight:600;line-height:1.2;padding-right:74px}
+  .pk-d{display:block;font-size:10px;font-weight:700;color:var(--ink-soft);margin-top:2px;line-height:1.35}
+  .pk-tk{display:flex;align-items:center;gap:5px;font-size:10px;font-weight:800;color:var(--ink);margin-top:6px}
+  .pk-tk svg{width:12px;height:12px;color:var(--rose);flex:none}
+  .pk-flag{position:absolute;top:0;right:0;background:var(--rose-700);color:#fff;font-size:8.5px;font-weight:800;letter-spacing:.04em;padding:4px 9px 4px 10px;border-radius:0 15px 0 11px}
+  .pk-flag.soft{background:var(--rose-100);color:var(--rose-900)}
+  .pk-pay{display:flex;align-items:center;gap:8px;background:var(--blush);margin:8px -12px 0;padding:7px 12px;border-top:1px solid #F5E3EA}
+  .pk-money{display:block;flex:1;min-width:0}
+  .pk-price{display:flex;align-items:baseline;gap:6px;font-family:'Lora',serif;font-size:15px;font-weight:600;color:var(--rose-700);line-height:1.1}
+  .pk-price s{font-family:'Nunito Sans',sans-serif;font-size:9px;font-weight:800;color:#B08E9C}
+  .pk-unit{display:block;font-size:8.5px;font-weight:800;color:var(--ink-soft);margin-top:1px;letter-spacing:.01em}
+  .pk-btn{flex:none;background:#fff;color:var(--rose-700);border:1.5px solid var(--rose-700);border-radius:999px;padding:6px 15px;font-size:10.5px;font-weight:800}
+  .pk:has(input:checked){border-color:var(--rose-700);box-shadow:0 0 0 3px rgba(158,42,85,.09)}
+  .pk:has(input:checked) .pk-btn{background:var(--rose-700);color:#fff}
+
+  /* ---- top up: metode bayar ---- */
+  .opt{display:flex;align-items:center;gap:11px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:13px;margin-bottom:9px;cursor:pointer;position:relative}
+  .opt input{position:absolute;opacity:0;pointer-events:none}
+  .opt .rd{width:17px;height:17px;border-radius:50%;border:2px solid var(--line);flex:none}
+  .opt .oic{width:38px;height:26px;border-radius:7px;background:var(--blush);display:grid;place-items:center;flex:none;font-size:8.5px;font-weight:800;color:var(--rose-900);letter-spacing:.02em;border:1px solid #F1DCE5}
+  .opt .oic svg{width:15px;height:15px;color:var(--rose-700)}
+  .opt .ologo{width:56px;height:26px;display:grid;place-items:center;flex:none}
+  .opt .ologo img{max-width:56px;max-height:24px;object-fit:contain}
+  .opt .otx{flex:1;min-width:0}
+  .opt .on{font-size:12.5px;font-weight:800;display:block;line-height:1.25}
+  .opt .od{font-size:10px;font-weight:700;color:var(--ink-soft);display:block;margin-top:1px}
+  .opt:has(input:checked){border-color:var(--rose-700);box-shadow:0 0 0 3px rgba(158,42,85,.09)}
+  .opt:has(input:checked) .rd{border-color:var(--rose-700);background:var(--rose-700);box-shadow:inset 0 0 0 3px #fff}
+  .sect-sm{font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin:0 2px 7px}
+  .sect-sm.first{margin-top:6px}
+  .paybar{flex:none;padding:6px 16px 16px;background:linear-gradient(180deg,rgba(251,240,244,0),var(--blush) 34%)}
+  .paybar .tot{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+  .paybar .tot span{font-size:11px;font-weight:800;color:var(--ink-soft)}
+  .paybar .tot b{font-family:'Lora',serif;font-size:18px;font-weight:600;color:var(--rose-700)}
+
+  /* ---- virtual account ---- */
+  .vacard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin-top:8px}
+  .vacard .vtop{display:flex;align-items:center;justify-content:space-between;padding-bottom:10px;margin-bottom:10px;border-bottom:1px dashed var(--line)}
+  .vacard .vlogo{height:19px;width:auto}
+  .vacard .vtag{font-size:8.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft)}
+  .vacard .vlbl{font-size:9.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+  .vacard .vnum{display:flex;align-items:center;gap:10px;margin-top:5px}
+  .vacard .vnum b{font-family:'Lora',serif;font-size:20px;font-weight:600;letter-spacing:.02em;flex:1;min-width:0}
+  .vacard .vbtn{flex:none;background:var(--rose-100);color:var(--rose-900);border-radius:9px;padding:7px 11px;font-size:10.5px;font-weight:800;text-decoration:none}
+  .vacard .vbank{display:flex;align-items:center;gap:7px;margin-top:9px;padding-top:9px;border-top:1px dashed var(--line);font-size:10.5px;font-weight:800;color:var(--ink)}
+
+  /* ---- profile ---- */
+  .pf-ava{width:66px;height:66px;border-radius:50%;background:var(--rose-100);color:var(--rose-700);font-family:'Lora',serif;font-size:28px;font-weight:600;display:grid;place-items:center;margin:6px auto 8px}
+  .pf-name{text-align:center;font-family:'Lora',serif;font-size:17px;font-weight:600;margin:0}
+  .pf-phone{text-align:center;font-size:11.5px;color:var(--ink-soft);font-weight:700;margin:3px 0 14px}
+  .menu{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .mi{display:flex;align-items:center;gap:11px;padding:12px 14px;text-decoration:none;border-bottom:1px solid #F6E8EE;font-size:12.5px;font-weight:800;color:var(--ink)}
+  .mi:last-child{border-bottom:0}
+  .mi svg.ic{width:18px;height:18px;color:var(--rose-700);flex:none}
+  .mi .arw{margin-left:auto;color:#C9A9B6;flex:none}
+
+  /* ---- misc ---- */
+  .divider{height:1px;background:var(--line);margin:12px 0}
+  .banner{display:flex;align-items:center;gap:9px;background:var(--rose-100);border-radius:12px;padding:10px 12px;margin-bottom:12px}
+  .banner svg{width:16px;height:16px;color:var(--rose-700);flex:none}
+  .banner span{font-size:11px;font-weight:800;color:var(--rose-900);line-height:1.35}
+  .seg{display:flex;gap:6px;background:#F1DDE7;border-radius:12px;padding:4px;margin-bottom:12px}
+  .seg a{flex:1;text-align:center;font-size:11.5px;font-weight:800;padding:8px;border-radius:9px;text-decoration:none;color:var(--ink-soft)}
+  .seg a.on{background:#fff;color:var(--rose-700);box-shadow:0 2px 6px rgba(58,37,48,.12)}
+
+  @media (prefers-reduced-motion: reduce){
+    .spin{animation:none;border-top-color:rgba(122,31,66,.25);border-right-color:var(--rose-900)}
+    .acc summary .chev{transition:none}
+  }
+</style>
+</head>
+<body>
+<header class="boardhead">
+  <div class="kicker">Project 10 · Hero-Flow</div>
+  <h1>Danta Yoga Studio, satu alur dari Beranda sampai Riwayat</h1>
+  <p>Rangkaian layar 360×800 untuk Hero-Flow konsep final (Project 08–09: C1 lima tab, C2 "Tiket Kelas", C3 Pink Bertingkat). Setiap layar bisa diklik untuk mengikuti alur: Beranda → Kelas → Detail → Konfirmasi → Jadwal, dengan cabang Top Up → QRIS → Riwayat.</p>
+  <div class="note">Mockup statis untuk dokumentasi. Semua nama kelas, jadwal, harga, dan jumlah tiket adalah <b>data contoh</b>, bukan data nyata. Foto studio ditandai <b>[FOTO STUDIO ASLI]</b> sampai aset asli tersedia.</div>
+</header>
+
+<main class="board">
+
+  <!-- ================= F1 BERANDA ================= -->
+  <figure class="frame" id="beranda" data-code="beranda">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="body pad">
+        <div class="brand">LOTUS<span class="bn">danta <em>yoga studio</em></span></div>
+        <h1 class="greet">Halo, Rifky</h1>
+        <section class="hero">
+          <span class="hero-eyebrow">Tiket Kelas kamu:</span>
+          <a class="hero-help" href="#apa-itu-tiket" aria-label="Apa itu Tiket Kelas?">?</a>
+          <div class="count">6 tiket aktif</div>
+          <div class="line">1 kelas = 1 tiket, bisa ikut 6 kelas</div>
+          <div class="sub">Sistem paket tanpa langganan bulanan</div>
+          <a class="btn-hero" href="#topup-paket">Top Up</a>
+        </section>
+        <h2 class="sect">Kelas untuk kamu</h2>
+        <a class="card" href="#detail-kelas">
+          <div class="thumb">ART<span class="ph">[FOTO STUDIO ASLI]</span><span class="chip chip-white tl">Yoga Matras</span><span class="chip chip-rose br">Sisa tempat: 16 orang</span></div>
+          <div class="card-b">
+            <h3>Weekend Fun Flow Danta Yoga</h3>
+            <div class="meta">CAL 09 September 2024, 20.00</div>
+            <div class="meta">USER Gus Mifhat</div>
+          </div>
+        </a>
+        <a class="card" href="#detail-kelas">
+          <div class="thumb">ART<span class="ph">[FOTO STUDIO ASLI]</span><span class="chip chip-white tl">Yoga Matras</span><span class="chip chip-rose br">Sisa tempat: 8 orang</span></div>
+          <div class="card-b">
+            <h3>Weekend Fun Flow Danta Yoga</h3>
+            <div class="meta">CAL 16 September 2024, 09.00</div>
+            <div class="meta">USER Gus Mifhat</div>
+          </div>
+        </a>
+      </div>
+      <div class="tabbar-slot" data-active="beranda"></div>
+    </div>
+    <figcaption class="cap"><b>F1</b><span class="t">Beranda</span><span>Kartu hero Tiket Kelas jadi titik masuk utama. Top Up satu pintu ada di dalam kartu.</span></figcaption>
+  </figure>
+
+  <!-- ================= F2 KELAS ================= -->
+  <figure class="frame" id="kelas" data-code="kelas">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="appbar"><div><div class="ttl">Kelas</div><div class="sub">Pilih kelas, lalu tekan Daftar</div></div></div>
+      <div class="body">
+        <div class="search">SRCH<input type="search" placeholder="Cari kelas atau coach" aria-label="Cari kelas atau coach"></div>
+        <div class="listhint">Menampilkan semua kelas</div>
+        <a class="card" href="#detail-kelas">
+          <div class="thumb">ART<span class="ph">[FOTO STUDIO ASLI]</span><span class="chip chip-white tl">Yoga Matras</span><span class="chip chip-rose br">Sisa tempat: 16 orang</span></div>
+          <div class="card-b">
+            <h3>Weekend Fun Flow Danta Yoga</h3>
+            <div class="meta">CAL 09 September 2024, 20.00</div>
+            <div class="meta">USER Gus Mifhat · 1 Jam 23 Menit</div>
+            <div class="cardfoot"><span class="chip chip-soft">Sisa tempat: 16 orang</span><span class="btn btn-primary btn-sm">Daftar</span></div>
+          </div>
+        </a>
+        <a class="card" href="#detail-kelas">
+          <div class="thumb">ART<span class="ph">[FOTO STUDIO ASLI]</span><span class="chip chip-white tl">Yoga Matras</span><span class="chip chip-rose br">Sisa tempat: 8 orang</span></div>
+          <div class="card-b">
+            <h3>Weekend Fun Flow Danta Yoga</h3>
+            <div class="meta">CAL 16 September 2024, 09.00</div>
+            <div class="meta">USER Gus Mifhat · 1 Jam 23 Menit</div>
+            <div class="cardfoot"><span class="chip chip-soft">Sisa tempat: 8 orang</span><span class="btn btn-primary btn-sm">Daftar</span></div>
+          </div>
+        </a>
+      </div>
+      <div class="tabbar-slot" data-active="kelas"></div>
+    </div>
+    <figcaption class="cap"><b>F2</b><span class="t">Tab Kelas</span><span>Daftar kelas dengan "Sisa tempat" dipisah dari tiket. Tombol Daftar langsung di tiap kartu.</span></figcaption>
+  </figure>
+
+  <!-- ================= F3 DETAIL KELAS ================= -->
+  <figure class="frame" id="detail-kelas" data-code="detail-kelas">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="d-hero">
+        <a class="back" href="#kelas" aria-label="Kembali">BCK</a>
+        <svg class="art" viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 52V31a38 38 0 0 1 76 0v21"/><path d="M16 52h88"/><path d="M60 18v34"/><path d="M38 52V37a22 22 0 0 1 44 0v15"/></svg>
+        <span class="ph">[FOTO STUDIO ASLI]</span>
+        <span class="chip chip-white cat">Yoga Matras</span>
+      </div>
+      <div class="d-body">
+        <h1 class="d-title">Weekend Fun Flow Danta Yoga</h1>
+        <span class="chip chip-rose">Sisa tempat: 16 orang</span>
+        <p class="d-note">Jumlah kursi yang masih kosong di kelas ini, bukan jumlah tiket kamu.</p>
+        <div class="meta">CLK 1 Jam 23 Menit</div>
+        <div class="meta">USER Gus Mifhat</div>
+        <div class="meta">PIN Wheels Coffee Roasters Ir.H.Juanda 256 Bandung</div>
+        <p class="d-desc">Weekend Fun Flow: sesi yoga santai dan menyenangkan selama 75 menit yang menonjolkan transisi halus antar pose untuk membangun kekuatan, meningkatkan kontrol gerakan, dan meningkatkan kelenturan.</p>
+        <details class="acc" open>
+          <summary>Ketentuan Kelas CHEV</summary>
+          <div class="inner">
+            <ul>
+              <li>Hadir 15 menit sebelum kelas dimulai.</li>
+              <li>Kenakan pakaian yang nyaman dan bawa matras bila ada.</li>
+              <li>Batal maks. H-2 pukul 11.00, tiket kembali.</li>
+              <li>Hubungi instruktur bila butuh penyesuaian gerakan.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+      <div class="d-cta"><a class="btn btn-primary" href="#konfirmasi">Daftar</a></div>
+    </div>
+    <figcaption class="cap"><b>F3</b><span class="t">Detail Kelas</span><span>Foto studio, badge "Sisa tempat", ketentuan dalam akordeon, tombol Daftar menempel di bawah.</span></figcaption>
+  </figure>
+
+  <!-- ================= F4 KONFIRMASI DIALOG ================= -->
+  <figure class="frame" id="konfirmasi" data-code="konfirmasi">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="d-hero" style="height:150px">
+        <a class="back" href="#detail-kelas" aria-label="Kembali">BCK</a>
+        <svg class="art" viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 52V31a38 38 0 0 1 76 0v21"/><path d="M16 52h88"/><path d="M60 18v34"/></svg>
+        <span class="chip chip-white cat">Yoga Matras</span>
+      </div>
+      <div class="d-body">
+        <h1 class="d-title">Weekend Fun Flow Danta Yoga</h1>
+        <span class="chip chip-rose">Sisa tempat: 16 orang</span>
+        <div class="meta" style="margin-top:10px">CAL 09 September 2024, 20.00</div>
+        <div class="meta">USER Gus Mifhat</div>
+      </div>
+      <div class="scrim">
+        <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dlg1">
+          <div class="dic">CALCK</div>
+          <h3 id="dlg1">Apakah Anda yakin untuk memesan kelas ini?</h3>
+          <p>Weekend Fun Flow Danta Yoga · 09 September 2024, 20.00</p>
+          <div class="dialog-actions">
+            <a class="btn btn-line" href="#detail-kelas">Tidak</a>
+            <a class="btn btn-primary" href="#daftar-berhasil">Ya, daftar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <figcaption class="cap"><b>F4</b><span class="t">Konfirmasi</span><span>Dialog sebelum mendaftar. "Ya, daftar" memakai 1 Tiket Kelas.</span></figcaption>
+  </figure>
+
+  <!-- ================= F5 DAFTAR BERHASIL ================= -->
+  <figure class="frame" id="daftar-berhasil" data-code="daftar-berhasil">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="result">
+        <div class="okbadge">CHECK</div>
+        <h2 class="res-title">Kelas berhasil didaftarkan</h2>
+        <p class="res-sub">Sampai jumpa di studio, Rifky.</p>
+        <div class="mini">
+          <div class="mthumb"><svg class="art" viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M22 52V31a38 38 0 0 1 76 0v21"/><path d="M16 52h88"/><path d="M60 18v34"/></svg></div>
+          <div>
+            <h4>Weekend Fun Flow Danta Yoga</h4>
+            <div class="meta">CAL 09 September 2024, 20.00</div>
+            <div class="meta">PIN Wheels Coffee Roasters</div>
+          </div>
+        </div>
+        <div class="statusbox sb-rose">
+          <div class="sic">TICK</div>
+          <div class="stx">
+            <b>1 tiket dipesan. 5 tiket lagi masih bebas.</b>
+            <span>Tiket baru dihitung terpakai saat kelas dimulai. Batal maks. H-2 pukul 11.00: tiket kembali.</span>
+          </div>
+        </div>
+        <div class="grow"></div>
+        <div class="stack">
+          <a class="btn btn-primary" href="#jadwal-saya">Lihat Jadwal Saya</a>
+          <a class="tlink" href="#beranda">Kembali ke Beranda</a>
+        </div>
+      </div>
+    </div>
+    <figcaption class="cap"><b>F5</b><span class="t">Konfirmasi daftar</span><span>Status "1 tiket dipesan" lengkap aturan batal. Bukan "1 pertemuan terpakai".</span></figcaption>
+  </figure>
+
+  <!-- ================= F6 JADWAL SAYA ================= -->
+  <figure class="frame" id="jadwal-saya" data-code="jadwal-saya">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="appbar"><div><div class="ttl">Jadwal Saya</div><div class="sub">Kelas yang sudah kamu daftar</div></div></div>
+      <div class="body">
+        <div class="banner">TICK<span>1 tiket dipesan. 5 tiket lagi masih bebas. Batal maks. H-2 pukul 11.00.</span></div>
+        <a class="card" href="#detail-kelas">
+          <div class="thumb">ART<span class="ph">[FOTO STUDIO ASLI]</span><span class="chip chip-white tl">Yoga Matras</span><span class="chip chip-white br">Tiket aktif</span></div>
+          <div class="card-b">
+            <h3>Weekend Fun Flow Danta Yoga</h3>
+            <div class="meta">CAL 09 September 2024, 20.00</div>
+            <div class="meta">USER Gus Mifhat · 1 Jam 23 Menit</div>
+            <div class="cardfoot"><span class="chip chip-soft">Sisa tempat: 16 orang</span><span class="btn btn-ghost btn-sm">Lihat kelas</span></div>
+          </div>
+        </a>
+        <p class="listhint">Butuh membatalkan? Pembatalan dibuka sampai H-2 pukul 11.00 dan tiket otomatis kembali.</p>
+      </div>
+      <div class="tabbar-slot" data-active="jadwal-saya"></div>
+    </div>
+    <figcaption class="cap"><b>F6</b><span class="t">Jadwal Saya (terisi)</span><span>Banner status tiket kembali muncul di sini. Navigasi bawah menandai tab Jadwal.</span></figcaption>
+  </figure>
+
+  <!-- ================= F7 JADWAL KOSONG ================= -->
+  <figure class="frame" id="jadwal-kosong" data-code="jadwal-kosong">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="appbar"><div><div class="ttl">Jadwal Saya</div><div class="sub">Kelas yang sudah kamu daftar</div></div></div>
+      <div class="empty">
+        <svg class="eart" viewBox="0 0 150 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="75" cy="50" r="17"/>
+          <path d="M66 43c3-4 6-6 9-6s6 2 9 6"/>
+          <path d="M50 88c6-10 16-16 25-16s19 6 25 16"/>
+          <path d="M34 104h82"/>
+          <path d="M46 104v-8h58v8"/>
+        </svg>
+        <h3>Belum ada jadwal kelas</h3>
+        <p>Kelas yang kamu daftar akan muncul di sini, lengkap dengan status tiketnya.</p>
+        <a class="btn btn-primary" href="#kelas" style="min-width:160px">Cari Kelas</a>
+      </div>
+      <div class="tabbar-slot" data-active="jadwal-saya"></div>
+    </div>
+    <figcaption class="cap"><b>F7</b><span class="t">Jadwal Saya (kosong)</span><span>Empty state berilustrasi garis dengan satu aksi jelas: Cari Kelas.</span></figcaption>
+  </figure>
+
+  <!-- ================= F8 BERANDA 0 TIKET ================= -->
+  <figure class="frame" id="beranda-tiket-habis" data-code="beranda-tiket-habis">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="body pad">
+        <div class="brand">LOTUS<span class="bn">danta <em>yoga studio</em></span></div>
+        <h1 class="greet">Halo, Rifky</h1>
+        <section class="hero">
+          <span class="hero-eyebrow">Tiket Kelas kamu:</span>
+          <a class="hero-help" href="#apa-itu-tiket" aria-label="Apa itu Tiket Kelas?">?</a>
+          <div class="countrow"><span class="clock">0</span><span class="chip chip-warn">0 tiket aktif</span></div>
+          <div class="line">Tiket habis. Top up untuk mulai booking kelas lagi.</div>
+          <a class="btn-hero" href="#topup-paket">Top Up Sekarang</a>
+        </section>
+        <h2 class="sect">Kelas untuk kamu</h2>
+        <a class="card" href="#detail-kelas">
+          <div class="thumb">ART<span class="ph">[FOTO STUDIO ASLI]</span><span class="chip chip-white tl">Yoga Matras</span><span class="chip chip-rose br">Sisa tempat: 16 orang</span></div>
+          <div class="card-b">
+            <h3>Weekend Fun Flow Danta Yoga</h3>
+            <div class="meta">CAL 09 September 2024, 20.00</div>
+            <div class="meta">USER Gus Mifhat</div>
+          </div>
+        </a>
+      </div>
+      <div class="tabbar-slot" data-active="beranda"></div>
+    </div>
+    <figcaption class="cap"><b>F8</b><span class="t">Beranda, 0 tiket (cabang)</span><span>Keadaan sisa tiket nol: peringatan jelas + Top Up Sekarang. Masuk ke alur pembayaran.</span></figcaption>
+  </figure>
+
+  <!-- ================= F9 TOP UP PAKET ================= -->
+  <figure class="frame" id="topup-paket" data-code="topup-paket">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="appbar"><a class="back" href="#beranda-tiket-habis" aria-label="Kembali">BCK</a><div><div class="ttl">Top Up</div><div class="sub">Pilih paket Tiket Kelas</div></div></div>
+      <div class="body">
+        <div class="bc"><a href="#beranda">Top Up</a><span class="sepc">&rsaquo;</span><b>Pilih Paket</b></div>
+        <div class="promo">
+          <div class="ptxt">
+            <b>Satu tiket, satu kelas.</b>
+            <span>Tanpa langganan bulanan. Makin besar paketnya, makin murah harga per tiket.</span>
+          </div>
+          <div class="ptag">Hemat<br>s.d. 33%</div>
+        </div>
+        <div class="balance">TICK Tiket Kelas kamu: 6 tiket aktif <i>&middot; 1 kelas = 1 tiket</i></div>
+
+        <label class="pk"><input type="radio" name="paket" checked>
+          <span class="pk-flag">Terpopuler</span>
+          <span class="pk-t">Paket Starter</span>
+          <span class="pk-d">Cocok untuk pemula yang ingin coba dulu</span>
+          <span class="pk-tk">TICK 10 tiket kelas</span>
+          <span class="pk-pay">
+            <span class="pk-money">
+              <span class="pk-price">Rp 149.000 <s>Rp 499.000</s></span>
+              <span class="pk-unit">sekali bayar &middot; Rp 14.900 per tiket</span>
+            </span>
+            <span class="pk-btn">Pilih</span>
+          </span>
+        </label>
+
+        <label class="pk"><input type="radio" name="paket">
+          <span class="pk-flag soft">Hemat 16%</span>
+          <span class="pk-t">Paket Basic</span>
+          <span class="pk-d">Pilihan terbaik untuk belajar rutin tiap minggu</span>
+          <span class="pk-tk">TICK 20 tiket kelas</span>
+          <span class="pk-pay">
+            <span class="pk-money">
+              <span class="pk-price">Rp 249.000 <s>Rp 399.000</s></span>
+              <span class="pk-unit">sekali bayar &middot; Rp 12.450 per tiket</span>
+            </span>
+            <span class="pk-btn">Pilih</span>
+          </span>
+        </label>
+
+        <label class="pk"><input type="radio" name="paket">
+          <span class="pk-flag soft">Hemat 33%</span>
+          <span class="pk-t">Paket Pro</span>
+          <span class="pk-d">Untuk yang sudah rutin, 3-4 kelas sepekan</span>
+          <span class="pk-tk">TICK 40 tiket kelas</span>
+          <span class="pk-pay">
+            <span class="pk-money">
+              <span class="pk-price">Rp 399.000 <s>Rp 499.000</s></span>
+              <span class="pk-unit">sekali bayar &middot; Rp 9.975 per tiket</span>
+            </span>
+            <span class="pk-btn">Pilih</span>
+          </span>
+        </label>
+
+        <label class="pk"><input type="radio" name="paket">
+          <span class="pk-flag soft">Hemat 33%</span>
+          <span class="pk-t">Paket Superior</span>
+          <span class="pk-d">Untuk yang hampir tiap hari ke studio</span>
+          <span class="pk-tk">TICK 60 tiket kelas</span>
+          <span class="pk-pay">
+            <span class="pk-money">
+              <span class="pk-price">Rp 599.000 <s>Rp 699.000</s></span>
+              <span class="pk-unit">sekali bayar &middot; Rp 9.983 per tiket</span>
+            </span>
+            <span class="pk-btn">Pilih</span>
+          </span>
+        </label>
+        <p class="listhint" style="margin:10px 2px 0">Tiket kembali otomatis kalau kelas dibatalkan maks. H-2 pukul 11.00. Sisa tiket tidak hangus.</p>
+      </div>
+      <div class="d-cta"><a class="btn btn-primary" href="#metode-bayar">Lanjut bayar &middot; Rp 149.000</a></div>
+    </div>
+    <figcaption class="cap"><b>F9</b><span class="t">Top Up, pilih paket</span><span>Kartu paket mengikuti desain lama: nama, sasaran, jumlah tiket, harga, dan tombol Pilih. Yang diubah: "Top-up kuota untuk N sesi" jadi "N tiket kelas", "Per Bulan" jadi "sekali bayar", dan harga per tiket ditampilkan supaya paket bisa dibandingkan.</span></figcaption>
+  </figure>
+
+  <!-- ================= F10 METODE BAYAR ================= -->
+  <figure class="frame" id="metode-bayar" data-code="metode-bayar">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="appbar"><a class="back" href="#topup-paket" aria-label="Kembali">BCK</a><div><div class="ttl">Pembayaran</div><div class="sub">Paket Starter &middot; 10 tiket</div></div></div>
+      <div class="body">
+        <div class="bc"><a href="#topup-paket">Pilih Paket</a><span class="sepc">&rsaquo;</span><b>Metode Bayar</b></div>
+        <div class="sect-sm first">QRIS</div>
+        <label class="opt"><input type="radio" name="metode" checked>
+          <span class="rd"></span>
+          <span class="oic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.6"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.6"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.6"/><path d="M14 14h2.6v2.6H14z"/><path d="M20.5 14v.01M20.5 20.5v.01M14 20.5v.01M17.3 20.5v.01"/></svg></span>
+          <span class="otx"><span class="on">QRIS</span><span class="od">Semua bank dan e-wallet, satu kode</span></span>
+        </label>
+        <div class="sect-sm" style="margin-top:14px">Virtual Account</div>
+        <label class="opt"><input type="radio" name="metode">
+          <span class="rd"></span>
+          <span class="ologo"><img src="assets/mandiri.png" alt="Mandiri"></span>
+          <span class="otx"><span class="on">Mandiri</span><span class="od">Virtual Account</span></span>
+        </label>
+        <label class="opt"><input type="radio" name="metode">
+          <span class="rd"></span>
+          <span class="ologo"><img src="assets/bri.png" alt="BRI"></span>
+          <span class="otx"><span class="on">BRI</span><span class="od">Virtual Account (BRIVA)</span></span>
+        </label>
+        <label class="opt"><input type="radio" name="metode">
+          <span class="rd"></span>
+          <span class="ologo"><img src="assets/bni.png" alt="BNI"></span>
+          <span class="otx"><span class="on">BNI</span><span class="od">Virtual Account</span></span>
+        </label>
+        <label class="opt"><input type="radio" name="metode">
+          <span class="rd"></span>
+          <span class="ologo"><img src="assets/bca.png" alt="BCA"></span>
+          <span class="otx"><span class="on">BCA</span><span class="od">Virtual Account</span></span>
+        </label>
+        <p class="pnote" style="margin-top:8px;color:var(--rose-700)">Catatan prototipe: buka <a href="#bayar-va" style="text-decoration:underline">varian Virtual Account</a></p>
+        <div class="banner" style="margin:14px 0 0">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><path d="M12 7.6h.01"/></svg>
+          <span>Tiket masuk otomatis setelah pembayaran diterima, biasanya di bawah satu menit.</span>
+        </div>
+        <div class="sum" style="margin-top:10px">
+          <div class="row"><span>Paket dipilih</span><b>Starter &middot; 10 tiket</b></div>
+          <div class="row"><span>Harga per tiket</span><b>Rp 14.900</b></div>
+          <div class="row"><span>Biaya layanan</span><b>Rp 0</b></div>
+        </div>
+      </div>
+      <div class="paybar">
+        <div class="tot"><span>Total bayar</span><b>Rp 149.000</b></div>
+        <a class="btn btn-primary" href="#bayar-qris">Bayar</a>
+      </div>
+    </div>
+    <figcaption class="cap"><b>F10</b><span class="t">Pembayaran, pilih metode</span><span>QRIS dan empat Virtual Account seperti desain lama. Total dan tombol Bayar menempel di bawah. Logo bank masih monogram teks sampai aset resmi tersedia.</span></figcaption>
+  </figure>
+
+  <!-- ================= F11 BAYAR QRIS ================= -->
+  <figure class="frame" id="bayar-qris" data-code="bayar-qris">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="appbar"><a class="back" href="#metode-bayar" aria-label="Kembali">BCK</a><div><div class="ttl">Bayar</div><div class="sub">QRIS &middot; Paket Starter</div></div></div>
+      <div class="body">
+        <div class="statusbox" style="background:var(--warn);margin-top:2px;align-items:center">
+          <div class="sic" style="background:#fff;color:var(--warn-ink)">CLK</div>
+          <div class="stx"><b style="color:var(--warn-ink)">Menunggu pembayaran</b><span style="color:#6B5200">Selesaikan dalam <em style="font-style:normal;font-weight:800;color:#3B2A00">14:59</em></span></div>
+        </div>
+        <div class="qrwrap">
+          <div class="qr" data-qr aria-hidden="true"></div>
+          <div class="qrcap">Kode QR contoh · pindai dengan aplikasi bank atau e-wallet</div>
+        </div>
+        <div class="sum">
+          <div class="row"><span>Paket Starter</span><b>Tiket Kelas · 10 tiket</b></div>
+          <div class="row"><span>Metode</span><b>QRIS</b></div>
+          <div class="row tot"><span>Total bayar</span><b>Rp 149.000</b></div>
+        </div>
+        <div class="steps">
+          <div class="steps-t">Cara bayar</div>
+          <ol>
+            <li>Buka aplikasi bank atau e-wallet, pilih menu Scan QRIS.</li>
+            <li>Pindai kode di atas. Pastikan nama penerima Danta Yoga Studio.</li>
+            <li>Selesaikan pembayaran, lalu kembali ke aplikasi ini.</li>
+          </ol>
+        </div>
+        <a class="btn btn-loading" href="#bayar-qris" aria-disabled="true" style="margin-top:10px"><span class="spin" aria-hidden="true"></span>Memproses pembayaran...</a>
+        <a class="btn-sub" href="#bayar-qris">Unduh Kode QR</a>
+        <p class="pnote" style="margin-top:7px;color:var(--rose-700)">Catatan prototipe: <a href="#topup-berhasil" style="text-decoration:underline">lanjut ke status berhasil</a></p>
+      </div>
+    </div>
+    <figcaption class="cap"><b>F11</b><span class="t">QRIS memproses</span><span>Tombol terkunci "Memproses pembayaran..." untuk mencegah klik ganda. Status menunggu dipisah dari berhasil.</span></figcaption>
+  </figure>
+
+  <!-- ================= F12 BAYAR VIRTUAL ACCOUNT ================= -->
+  <figure class="frame" id="bayar-va" data-code="bayar-va">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="appbar"><a class="back" href="#metode-bayar" aria-label="Kembali">BCK</a><div><div class="ttl">Bayar</div><div class="sub">Virtual Account &middot; Mandiri</div></div></div>
+      <div class="body">
+        <div class="statusbox" style="background:var(--warn);margin-top:2px;align-items:center">
+          <div class="sic" style="background:#fff;color:var(--warn-ink)">CLK</div>
+          <div class="stx"><b style="color:var(--warn-ink)">Menunggu pembayaran</b><span style="color:#6B5200">Bayar sebelum <em style="font-style:normal;font-weight:800;color:#3B2A00">09 Sep 2024, 22.00</em></span></div>
+        </div>
+        <div class="vacard">
+          <div class="vtop"><img class="vlogo" src="assets/mandiri.png" alt="Mandiri"><span class="vtag">Virtual Account</span></div>
+          <div class="vlbl">Nomor Virtual Account</div>
+          <div class="vnum"><b>1112 2233 3444</b><a class="vbtn" href="#bayar-va">Salin</a></div>
+          <div class="vbank">a.n. Danta Yoga Studio</div>
+        </div>
+        <div class="sum">
+          <div class="row"><span>Paket Starter</span><b>Tiket Kelas &middot; 10 tiket</b></div>
+          <div class="row"><span>Metode</span><b>Virtual Account</b></div>
+          <div class="row tot"><span>Total bayar</span><b>Rp 149.000</b></div>
+        </div>
+        <div class="steps">
+          <div class="steps-t">Cara bayar</div>
+          <ol>
+            <li>Buka Livin' by Mandiri, pilih Bayar, lalu Multipayment.</li>
+            <li>Masukkan nomor Virtual Account di atas.</li>
+            <li>Periksa nominal Rp 149.000 dan nama penerima, lalu konfirmasi.</li>
+          </ol>
+        </div>
+        <div class="banner" style="margin:10px 0 0">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.5 3.2 19.5h17.6L12 4.5Z"/><path d="M12 10v3.6"/><path d="M12 16.6h.01"/></svg>
+          <span>Nominal harus sama persis. Kalau beda, tiket tidak masuk otomatis. Simpan bukti transfer sampai tiket muncul di Beranda.</span>
+        </div>
+        <a class="btn btn-loading" href="#bayar-va" aria-disabled="true" style="margin-top:10px"><span class="spin" aria-hidden="true"></span>Memproses pembayaran...</a>
+        <a class="btn-sub" href="#bayar-va">Salin Nomor Virtual Account</a>
+        <p class="pnote" style="margin-top:7px;color:var(--rose-700)">Catatan prototipe: <a href="#topup-berhasil" style="text-decoration:underline">lanjut ke status berhasil</a></p>
+      </div>
+    </div>
+    <figcaption class="cap"><b>F12</b><span class="t">Virtual Account menunggu transfer</span><span>Varian kalau pengguna memilih VA, bukan QRIS. Nomor VA bisa disalin, batas waktu jelas, dan status tetap "menunggu" sampai dana masuk.</span></figcaption>
+  </figure>
+
+  <!-- ================= F11 TOP UP BERHASIL ================= -->
+  <figure class="frame" id="topup-berhasil" data-code="topup-berhasil">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="result">
+        <div class="okbadge">CHECK</div>
+        <h2 class="res-title">Pembayaran berhasil</h2>
+        <p class="res-sub">Tiket Kelas kamu sudah bertambah.</p>
+        <div class="statusbox sb-ok">
+          <div class="sic">TICK</div>
+          <div class="stx"><b>16 tiket aktif</b><span>10 tiket baru masuk dari Paket Starter. 1 kelas = 1 tiket.</span></div>
+        </div>
+        <div class="sum" style="margin-top:12px">
+          <div class="row"><span>Paket Starter</span><b>10 tiket</b></div>
+          <div class="row"><span>Dibayar</span><b>Rp 149.000</b></div>
+          <div class="row"><span>Status</span><b style="color:var(--success)">Berhasil</b></div>
+        </div>
+        <div class="sum" style="margin-top:10px">
+          <div class="row"><span>No. pesanan</span><b>DNT-2409-0912</b></div>
+          <div class="row"><span>Waktu</span><b>09 Sep 2024, 20.14</b></div>
+          <div class="row"><span>Metode</span><b>QRIS</b></div>
+        </div>
+        <p class="pnote" style="margin-top:10px">Tiket berlaku 12 bulan sejak tanggal pembelian. Bukti pembayaran tersimpan di tab Riwayat.</p>
+        <div class="grow"></div>
+        <div class="stack">
+          <a class="btn btn-primary" href="#riwayat">Lihat Riwayat</a>
+          <a class="tlink" href="#beranda">Kembali ke Beranda</a>
+        </div>
+      </div>
+    </div>
+    <figcaption class="cap"><b>F13</b><span class="t">Pembayaran berhasil</span><span>Status berhasil terpisah dari "memproses". Bukti tersimpan di Riwayat.</span></figcaption>
+  </figure>
+
+  <!-- ================= F12 RIWAYAT ================= -->
+  <figure class="frame" id="riwayat" data-code="riwayat">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="appbar"><div><div class="ttl">Riwayat</div><div class="sub">Kelas dan top up kamu</div></div></div>
+      <div class="body">
+        <div class="seg"><a class="on" href="#riwayat">Kelas Diikuti</a><a href="#riwayat">Top Up</a></div>
+        <div class="card" style="padding:12px 13px">
+          <h3 style="font-size:13.5px;margin-bottom:4px">Weekend Fun Flow Danta Yoga</h3>
+          <div class="meta">CAL 09 September 2024, 20.00</div>
+          <div class="meta">USER Gus Mifhat</div>
+          <div class="cardfoot" style="border-top:0;padding-top:10px;justify-content:flex-start;gap:8px">
+            <a class="btn btn-ghost btn-sm" href="#kelas">Pesan Lagi dgn Coach Ini</a>
+          </div>
+          <details class="receipt">
+            <summary>DOC Lihat bukti pembayaran QRIS</summary>
+            <div class="rin">Contoh bukti · Total Rp 149.000 · Status Lunas · 09 Sep 2024.</div>
+          </details>
+        </div>
+        <div class="card" style="padding:12px 13px">
+          <h3 style="font-size:13.5px;margin-bottom:4px">Weekend Fun Flow Danta Yoga</h3>
+          <div class="meta">CAL 26 Agustus 2024, 20.00</div>
+          <div class="meta">USER Gus Mifhat</div>
+          <div class="cardfoot" style="border-top:0;padding-top:10px;justify-content:flex-start;gap:8px">
+            <a class="btn btn-ghost btn-sm" href="#kelas">Pesan Lagi dgn Coach Ini</a>
+          </div>
+        </div>
+      </div>
+      <div class="tabbar-slot" data-active="riwayat"></div>
+    </div>
+    <figcaption class="cap"><b>F14</b><span class="t">Riwayat</span><span>Tab sendiri dengan filter "Kelas Diikuti"/"Top Up", pesan ulang coach, dan bukti QRIS.</span></figcaption>
+  </figure>
+
+  <!-- ================= F13 PROFIL ================= -->
+  <figure class="frame" id="profil" data-code="profil">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="appbar"><div><div class="ttl">Profil</div><div class="sub">Akun dan pengaturan</div></div></div>
+      <div class="body">
+        <div class="pf-ava">R</div>
+        <h2 class="pf-name">Rifky Muhammad Prayudhi</h2>
+        <div class="pf-phone">+62 8121 0714 3220</div>
+        <section class="hero" style="padding:13px 15px 15px;margin-bottom:14px">
+          <span class="hero-eyebrow">Tiket Kelas kamu:</span>
+          <div class="count" style="font-size:22px;margin:2px 0 8px">6 tiket aktif</div>
+          <div class="line" style="font-size:11.5px">1 kelas = 1 tiket · sistem paket</div>
+          <a class="btn-hero" href="#topup-paket" style="margin-top:11px">Top Up</a>
+        </section>
+        <div class="menu">
+          <a class="mi" href="#jadwal-saya">ICAL Jadwal Saya ARW</a>
+          <a class="mi" href="#riwayat">ICLK Riwayat Transaksi ARW</a>
+          <a class="mi" href="#topup-paket">ICTK Top Up Tiket Kelas ARW</a>
+          <a class="mi" href="#apa-itu-tiket">ICQ Pusat Bantuan ARW</a>
+        </div>
+      </div>
+      <div class="tabbar-slot" data-active="profil"></div>
+    </div>
+    <figcaption class="cap"><b>F15</b><span class="t">Profil</span><span>Tab kelima tetap hidup. Semua menu menuju layar nyata di alur ini.</span></figcaption>
+  </figure>
+
+  <!-- ================= F14 APA ITU TIKET (SHEET) ================= -->
+  <figure class="frame" id="apa-itu-tiket" data-code="apa-itu-tiket">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="body pad" style="filter:blur(1px)">
+        <div class="brand">LOTUS<span class="bn">danta <em>yoga studio</em></span></div>
+        <h1 class="greet">Halo, Rifky</h1>
+        <section class="hero">
+          <span class="hero-eyebrow">Tiket Kelas kamu:</span>
+          <div class="count">6 tiket aktif</div>
+          <div class="line">1 kelas = 1 tiket, bisa ikut 6 kelas</div>
+        </section>
+        <h2 class="sect">Kelas untuk kamu</h2>
+        <div class="card"><div class="thumb" style="height:150px"></div></div>
+      </div>
+      <div class="scrim" style="align-items:end;padding:0"></div>
+      <div class="sheet">
+        <div class="grab"></div>
+        <h3>Apa itu Tiket Kelas?</h3>
+        <p class="lede">Tiket Kelas adalah jatah kelas yang kamu punya. 1 kelas = 1 tiket.</p>
+        <div class="srow"><span class="num">1</span><span class="srt"><b>Aturan tiket.</b> Punya 6 tiket berarti bisa ikut 6 kelas. Tiket dihitung terpakai saat kelas dimulai.</span></div>
+        <div class="srow"><span class="num">2</span><span class="srt"><b>Aturan sisa tempat.</b> "Sisa tempat: 16 orang" adalah kursi kosong di kelas, bukan tiket kamu.</span></div>
+        <div class="srow"><span class="num">3</span><span class="srt"><b>Aturan batal.</b> Batal maks. H-2 pukul 11.00, tiket otomatis kembali.</span></div>
+        <a class="btn btn-primary" href="#beranda" style="margin-top:4px">Mengerti</a>
+      </div>
+    </div>
+    <figcaption class="cap"><b>F16</b><span class="t">Bottom sheet "Apa itu Tiket Kelas?"</span><span>Penjelasan berlapis lewat ikon ?. Tiga aturan: tiket, sisa tempat, batal.</span></figcaption>
+  </figure>
+
+  <!-- ================= F15 COACH MARK ================= -->
+  <figure class="frame" id="coachmark" data-code="coachmark">
+    <div class="phone">
+      <div class="sb"></div>
+      <div class="body pad">
+        <div class="brand">LOTUS<span class="bn">danta <em>yoga studio</em></span></div>
+        <h1 class="greet">Halo, Rifky</h1>
+        <section class="hero">
+          <span class="hero-eyebrow">Tiket Kelas kamu:</span>
+          <a class="hero-help" href="#apa-itu-tiket" aria-label="Apa itu Tiket Kelas?">?</a>
+          <div class="count">6 tiket aktif</div>
+          <div class="line">1 kelas = 1 tiket, bisa ikut 6 kelas</div>
+          <div class="sub">Sistem paket tanpa langganan bulanan</div>
+          <a class="btn-hero" href="#topup-paket">Top Up</a>
+        </section>
+        <h2 class="sect">Kelas untuk kamu</h2>
+        <a class="card" href="#detail-kelas">
+          <div class="thumb">ART<span class="ph">[FOTO STUDIO ASLI]</span><span class="chip chip-white tl">Yoga Matras</span><span class="chip chip-rose br">Sisa tempat: 16 orang</span></div>
+          <div class="card-b">
+            <h3>Weekend Fun Flow Danta Yoga</h3>
+            <div class="meta">CAL 09 September 2024, 20.00</div>
+            <div class="meta">USER Gus Mifhat</div>
+          </div>
+        </a>
+      </div>
+      <div class="tip">
+        <p>Sisa Tiket Kelas kamu selalu ada di sini.</p>
+        <a class="btn btn-primary btn-sm" href="#beranda" style="display:block;text-align:center">Mengerti</a>
+      </div>
+      <div class="tabbar-slot" data-active="beranda"></div>
+    </div>
+    <figcaption class="cap"><b>F17</b><span class="t">Coach mark</span><span>Muncul sekali di kunjungan pertama, menunjuk kartu hero. Tombol "Mengerti" menutupnya.</span></figcaption>
+  </figure>
+
+</main>
+
+<script>
+(function(){
+  var SVG = {
+    home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6 10.6V20h12v-9.4"/><path d="M10 20v-5.2h4V20"/></svg>',
+    kelas:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>',
+    jadwal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 9.5h16"/><path d="M8 3v4"/><path d="M16 3v4"/></svg>',
+    riwayat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4.3l2.9 1.9"/></svg>',
+    profil:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.6 3.1-6.2 7-6.2s7 2.6 7 6.2"/></svg>'
+  };
+  var TABS=[['beranda','Beranda','home'],['kelas','Kelas','kelas'],['jadwal-saya','Jadwal','jadwal'],['riwayat','Riwayat','riwayat'],['profil','Profil','profil']];
+  function tabbar(active){
+    return '<nav class="tabbar" aria-label="Navigasi utama">'+TABS.map(function(t){
+      var on=t[0]===active;
+      return '<a class="tab'+(on?' active':'')+'" href="#'+t[0]+'"'+(on?' aria-current="page"':'')+'>'+SVG[t[2]]+'<span>'+t[1]+'</span></a>';
+    }).join('')+'</nav>';
+  }
+  document.querySelectorAll('.tabbar-slot').forEach(function(el){
+    var tmp=document.createElement('div'); tmp.innerHTML=tabbar(el.dataset.active); el.replaceWith(tmp.firstChild);
+  });
+  var SB='<div class="statusbar"><span>9:41</span><span class="si">'
+    +'<svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor" aria-hidden="true"><rect x="0" y="7.5" width="3" height="4.5" rx="1"/><rect x="4.5" y="5" width="3" height="7" rx="1"/><rect x="9" y="2.5" width="3" height="9.5" rx="1"/><rect x="13.5" y="0" width="3" height="12" rx="1"/></svg>'
+    +'<svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M1 4.2a10 10 0 0 1 14 0"/><path d="M3.6 6.9a6.4 6.4 0 0 1 8.8 0"/><path d="M6.2 9.5a2.8 2.8 0 0 1 3.6 0"/></svg>'
+    +'<svg width="25" height="12" viewBox="0 0 25 12" fill="none" aria-hidden="true"><rect x="0.6" y="0.6" width="20" height="10.8" rx="3" stroke="currentColor"/><rect x="2.4" y="2.4" width="14" height="7.2" rx="1.6" fill="currentColor"/><path d="M23 4v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+    +'</span></div>';
+  document.querySelectorAll('.sb').forEach(function(el){ var t=document.createElement('div'); t.innerHTML=SB; el.replaceWith(t.firstChild); });
+
+  // QR
+  document.querySelectorAll('[data-qr]').forEach(function(el){
+    var N=25, s=987654321, keys=new Set();
+    function rnd(){ s=(s*1103515245+12345)&0x7fffffff; return s/0x7fffffff; }
+    function finder(r,c){ for(var i=0;i<7;i++)for(var j=0;j<7;j++){ var edge=(i===0||i===6||j===0||j===6), core=(i>=2&&i<=4&&j>=2&&j<=4); if(edge||core) keys.add((r+i)+','+(c+j)); } }
+    function inFinder(r,c){ return (r<8&&c<8)||(r<8&&c>=N-8)||(r>=N-8&&c<8); }
+    for(var r=0;r<N;r++)for(var c=0;c<N;c++){ if(inFinder(r,c))continue; if(rnd()>0.52) keys.add(r+','+c); }
+    finder(0,0); finder(0,N-7); finder(N-7,0);
+    var html='';
+    for(var rr=0;rr<N;rr++)for(var cc=0;cc<N;cc++){ html+='<i class="'+(keys.has(rr+','+cc)?'on':'')+'"></i>'; }
+    el.innerHTML=html;
+  });
+
+  // icon placeholders inside text tokens
+  var ICON={
+    LOTUS:'<svg class="lotus" viewBox="0 0 32 26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 2c-2.4 3-3.6 5.6-3.6 8.2 0 2.4 1.6 4.2 3.6 4.2s3.6-1.8 3.6-4.2C19.6 7.6 18.4 5 16 2Z"/><path d="M16 14.4c-3.2 0-6-1.9-7.6-4.7 2.1-1 4.6-.9 6.5.5"/><path d="M16 14.4c3.2 0 6-1.9 7.6-4.7-2.1-1-4.6-.9-6.5.5"/><path d="M6.4 11.5C5 13.2 4.4 15 4.8 16.5c2.1.3 4.2-.7 5.6-2.4"/><path d="M25.6 11.5c1.4 1.7 2 3.5 1.6 5-2.1.3-4.2-.7-5.6-2.4"/><path d="M9 20c2 1.7 4.4 2.6 7 2.6s5-.9 7-2.6"/></svg>',
+    ART:'<svg class="art" viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 52V31a38 38 0 0 1 76 0v21"/><path d="M16 52h88"/><path d="M60 18v34"/><path d="M38 52V37a22 22 0 0 1 44 0v15"/><path d="M30 52h8M82 52h8"/></svg>',
+    BCK:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
+    CAL:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 9.5h16"/><path d="M8 3v4M16 3v4"/></svg>',
+    CLK:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4.3l2.9 1.9"/></svg>',
+    USER:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.6 3.1-6.2 7-6.2s7 2.6 7 6.2"/></svg>',
+    PIN:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>',
+    CHECK:'<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg>',
+    CALCK:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 9.5h16"/><path d="M8 3v4M16 3v4"/><path d="M9 14.5l2 2 4-4"/></svg>',
+    TICK:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V6h16v3a2.5 2.5 0 0 0 0 6v3H4v-3a2.5 2.5 0 0 0 0-6Z"/><path d="M13 6v12" stroke-dasharray="2 2.4"/></svg>',
+    DOC:'<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/></svg>',
+    SRCH:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>',
+    CHEV:'<svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',
+    ARW:'<svg class="arw" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>',
+    ICAL:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 9.5h16"/><path d="M8 3v4M16 3v4"/></svg>',
+    ICLK:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4.3l2.9 1.9"/></svg>',
+    ICTK:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V6h16v3a2.5 2.5 0 0 0 0 6v3H4v-3a2.5 2.5 0 0 0 0-6Z"/><path d="M13 6v12" stroke-dasharray="2 2.4"/></svg>',
+    ICQ:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.4c-.8.4-1 1-1 1.7"/><path d="M12 17h.01"/></svg>'
+  };
+  document.body.innerHTML = document.body.innerHTML.replace(/LOTUS|ART|BCK|CALCK|CHECK|TICK|DOC|SRCH|CHEV|ARW|ICAL|ICLK|ICTK|ICQ|CAL|CLK|USER|PIN/g, function(m){ return ICON[m]||m; });
+
+  var only=new URLSearchParams(location.search).get('only');
+  if(only){
+    document.body.classList.add('single');
+    document.querySelectorAll('.frame').forEach(function(f){ if(f.dataset.code!==only) f.remove(); });
+  }
+})();
+</script>
+</body>
+</html>

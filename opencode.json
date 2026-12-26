@@ -7,6 +7,10 @@
         "headers": {
           "Authorization": "Bearer figd_JqCvGeE0MI2oP-bVwt1VZsMzKUa278u40mCt23m4"
         }
+      },
+      "maze": {
+        "type": "remote",
+        "url": "https://connect.maze.co/mcp"
       }
     }
   }
