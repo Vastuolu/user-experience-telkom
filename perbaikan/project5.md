@@ -40,7 +40,7 @@ Berdasarkan alasan pemilihan tersebut, kami memperbaiki halaman Homepage dengan 
 
 **Target Peningkatan yang Diharapkan (mis. kenaikan skor SUS item tertentu, atau indikator lainnya):**
 
-Dari permasalahan tersebut, kami berharap bisa memperbaiki kebutuhan Stimulation sehingga merasa nyaman ketika menggunakan aplikasi serta meningkatkan kemudahan bernavigasi untuk melihat beranda, jadwal kelas, melakukan pemesanan kelas, riwayat transaksi, dan profile.
+Dari permasalahan tersebut, kami berharap bisa memenuhi kebutuhan Autonomy dan Competence sehingga pengguna merasa nyaman ketika menggunakan aplikasi serta meningkatkan kemudahan bernavigasi untuk melihat beranda, jadwal kelas, melakukan pemesanan kelas, riwayat transaksi, dan profile.
 
 #### Opportunity 2
 
@@ -94,14 +94,14 @@ Perbaikan diharapkan bisa meningkatkan skor "Inovatif Design" dan memperkecil ga
 
 *Kaitkan design opportunities diatas dengan Predisposition dan Insight Statement. Sampaikan dalam bentuk PRInCiPleS diagram: Predisposition → Insight → Opportunity.*
 
-![PRInCiPleS Diagram](gambar/principles-diagram.png)
+![PRInCiPleS Diagram](../gambar/principles-diagram.png)
 
 | **Predisposition** | **Insight** | **Opportunity** |
 | --- | --- | --- |
-| PD2. Istilah "kuota" yang ambigu dan menu yang terlalu banyak di bagian atas membuat pengguna sulit menemukan informasi kuota dan bernavigasi, sehingga redesain perlu memperjelas terminologi dan menyederhanakan struktur navigasi. | **I1.** Karena 87,5% partisipan mengartikan "kuota" sebagai batas peserta kelas, kemungkinan pengguna otomatis memetakan kata "kuota" ke makna yang paling familiar dari konteks lain (kapasitas peserta) lantaran antarmuka tidak menyediakan konteks penjelas yang meluruskan maknanya, sebab hal ini terkait dengan do-goal "mengecek sisa kuota" dan be-goal "percaya diri mengatur kuota", serta kebutuhan Competence (memahami informasi dengan benar tanpa salah tafsir). | O2. Istilah jatah kelas yang jelas, sehingga pengguna memahami sisa pertemuannya tanpa perlu dijelaskan orang lain. |
+| PD2. Istilah "kuota" yang ambigu dan menu yang terlalu banyak di bagian atas membuat pengguna sulit menemukan informasi kuota dan bernavigasi, sehingga redesain perlu memperjelas terminologi dan menyederhanakan struktur navigasi. | **I1.** Karena 87,5% partisipan mengartikan "kuota" sebagai batas peserta kelas, kemungkinan pengguna otomatis memetakan kata "kuota" ke makna yang paling familiar dari konteks lain (kapasitas peserta) lantaran antarmuka tidak menyediakan konteks penjelas yang meluruskan maknanya, sebab hal ini terkait dengan do-goal "mengecek sisa kuota" dan be-goal "percaya diri mengatur kuota", serta kebutuhan Competence (memahami informasi dengan benar tanpa salah tafsir). | O2. Istilah jatah kelas yang jelas, sehingga pengguna memahami Tiket Kelas miliknya tanpa perlu dijelaskan orang lain. |
 |  | **I2.** Karena P1 baru memahami arti "kuota" setelah diberi penjelasan verbal oleh fasilitator, kemungkinan antarmuka mengandalkan recall atas istilah internal dan bukan recognition lewat penamaan yang akrab, sehingga pemahaman tidak dapat dicapai secara mandiri, sebab hal ini terkait dengan be-goal "merasa tenang dan percaya diri" dan kebutuhan Competence (tidak merasa bodoh saat memakai aplikasi). |  |
-|  | **I3.** Karena pengguna lama maupun pengguna melek digital (P3, P5, P6) ikut salah mengartikan, kemungkinan istilah itu sendiri tidak self-explanatory, terlepas dari seberapa berpengalaman penggunanya, sebab hal ini terkait dengan do-goal "mengecek sisa kuota" dan kebutuhan Competence (istilah seharusnya dapat dipahami siapa pun, termasuk pengguna baru). |  |
-|  | **I4.** Karena task melihat kuota mencatat misclick 32,8% dan durasi 43,8 detik meski akhirnya berhasil, kemungkinan pengguna menemukan informasi kuota lewat coba-coba di beberapa tempat dan bukan melalui jalur yang mudah diprediksi, sebab hal ini terkait dengan do-goal "mengecek sisa kuota", motor-goal "mengetuk menu navigasi", serta kebutuhan Autonomy (kendali atas jalur pencarian) dan Competence (efisiensi). | O1. Satu jalur navigasi yang bisa ditebak, sehingga sisa pertemuan dan riwayat transaksi ditemukan tanpa menjelajah seluruh aplikasi. |
+|  | **I3.** Karena pengguna lama maupun pengguna melek digital (P3, P4, P5, P6, P7, P8) ikut salah mengartikan, kemungkinan istilah itu sendiri tidak self-explanatory, terlepas dari seberapa berpengalaman penggunanya, sebab hal ini terkait dengan do-goal "mengecek sisa kuota" dan kebutuhan Competence (istilah seharusnya dapat dipahami siapa pun, termasuk pengguna baru). |  |
+|  | **I4.** Karena task melihat kuota mencatat misclick 32,8% dan durasi 43,8 detik meski akhirnya berhasil, kemungkinan pengguna menemukan informasi kuota lewat coba-coba di beberapa tempat dan bukan melalui jalur yang mudah diprediksi, sebab hal ini terkait dengan do-goal "mengecek sisa kuota", motor-goal "mengetuk menu navigasi", serta kebutuhan Autonomy (kendali atas jalur pencarian) dan Competence (efisiensi). | O1. Satu jalur navigasi yang bisa ditebak, sehingga Tiket Kelas dan riwayat transaksi ditemukan tanpa menjelajah seluruh aplikasi. |
 |  | **I5.** Karena P2 mengeluhkan navigasi atas yang repot sementara P3 menyoroti fitur top-up yang muncul di dua lokasi (Profil dan tombol bawah), kemungkinan pengguna membawa mental model navigasi dari aplikasi lain (bottom navigation) dan mengharapkan satu jalur tunggal yang konsisten, sebab hal ini terkait dengan motor-goal "mengetuk menu navigasi" dan be-goal "percaya diri mengatur kuota dan pembayaran", serta kebutuhan Autonomy (pilihan jalur yang jelas) dan Competence (navigasi tanpa usaha berlebih). |  |
 | PD3. Tampilan visual yang lebih menarik, konsisten, dan responsif akan membuat pengalaman memesan kelas lebih menyenangkan dan mendorong pengguna kembali menggunakan Danta Yoga. | **I1.** Karena skor "Inovatif Design" paling rendah (4,0/7) di antara semua dimensi, kemungkinan tampilan dinilai tidak menawarkan kebaruan visual sehingga gagal membangun keterikatan emosional dengan pengguna, sebab hal ini terkait dengan be-goal "merasa senang dan ingin kembali memakai aplikasi" dan kebutuhan Stimulation (rangsangan/kebaruan) yang belum terpenuhi. | O3. Pengalaman visual yang berkesan tanpa meninggalkan pink, sehingga aplikasi terasa hidup, nyaman, dan terpercaya. |
 |  | **I3.** Karena P1 menyebut "terlalu polos" dan "kurang berwarna" sementara P2 menyebut "terlalu banyak teks", kemungkinan pengguna merasakan kekurangan isyarat visual (ilustrasi, hierarki tipografi, kontras) sehingga halaman terasa berat dan monoton untuk dipindai, sebab hal ini terkait dengan be-goal "merasa nyaman saat memakai" dan kebutuhan Physical Thriving (kenyamanan visual) serta Stimulation. |  |
@@ -110,36 +110,30 @@ Perbaikan diharapkan bisa meningkatkan skor "Inovatif Design" dan memperkecil ga
 
 Catatan:
 
-* **PD1** (fungsi inti sudah baik) tidak menjadi opportunity, melainkan batasan: alur inti tidak diubah dan SUS tidak boleh turun di bawah 77,5.
+* **PD1** (fungsi inti sudah baik) tidak menjadi opportunity, melainkan batasan: alur inti tidak diubah dan SUS tidak boleh turun di bawah 77,8.
 * Nomor insight mengikuti Project 04. I2 dipakai di O2 (pemahaman istilah hanya tercapai setelah dijelaskan); I4 terkait dua problem space dan dipetakan ke O1 karena menyangkut jalur pencarian.
 
 ### Tomorrow's Narrative & Design Principles per Opportunity
-
-Contoh Design Principles:
-
-![](data:image/png;base64...)
 
 #### Opportunity 1
 
 **Tomorrow’s Narrative:**
 
-Saat pengguna ingin melihat riwayat transaksi atau mengecek sisa pertemuan, mereka menemukannya lewat satu jalur navigasi yang jelas dan mudah ditebak, misalnya di navigasi bawah seperti aplikasi lain yang sudah akrab, tanpa menu ganda dan tanpa membuka beberapa halaman dulu. Dalam satu atau dua ketukan mereka sudah sampai di informasi yang dicari, lalu menyelesaikan aktivitasnya tanpa menjelajah seluruh aplikasi.
-
-Saat pengguna bertemu istilah atau fitur yang belum familiar, aplikasi langsung memberi petunjuk singkat di tempat yang sama. Kartu "Sisa Pertemuan", misalnya, menjelaskan dalam satu kalimat bahwa setiap kelas yang diikuti memakai 1 pertemuan, sedangkan jumlah tempat tersisa di sebuah kelas ditulis terpisah ("Sisa tempat: 16 orang"). Setiap kali mendaftar atau membatalkan kelas, aplikasi memberi umpan balik yang jelas ("1 pertemuan terpakai, sisa 7"). Pengguna baru pun memahami aplikasi sedikit demi sedikit tanpa bertanya ke admin atau bergantung pada orang lain, dan merasa percaya diri mengelola pertemuannya.
+Saat pengguna ingin melihat riwayat transaksi atau mengecek Tiket Kelas, mereka menemukannya lewat satu jalur navigasi yang jelas dan mudah ditebak, misalnya di navigasi bawah seperti aplikasi lain yang sudah akrab, tanpa menu ganda dan tanpa membuka beberapa halaman dulu. Dalam satu atau dua ketukan mereka sudah sampai di informasi yang dicari, lalu menyelesaikan aktivitasnya tanpa menjelajah seluruh aplikasi.
 
 **Design Principle:**
 
-**DP1.1 Satu istilah, satu makna.** Aplikasi Danta Yoga harus menawarkan istilah jatah kelas yang langsung dipahami siapa pun tanpa penjelasan lisan, ditulis konsisten di seluruh layar dan dipisahkan jelas dari kapasitas peserta kelas, sehingga pengguna merasa mampu membaca informasinya sendiri. (kebutuhan Competence)
+**DP1.1 Satu jalur yang bisa ditebak.** Aplikasi Danta Yoga harus menawarkan satu jalur navigasi utama yang konsisten dan bisa diprediksi dari halaman mana pun, tanpa menu ganda dan tanpa membuka beberapa halaman dulu, sehingga pengguna menyelesaikan aktivitasnya tanpa menjelajah seluruh aplikasi. (kebutuhan Autonomy dan Competence)
 
-**DP1.2 Satu tempat yang bisa ditebak.** Aplikasi Danta Yoga harus menawarkan satu lokasi sisa pertemuan yang dapat diprediksi dan mudah dijangkau dari navigasi utama sesuai pola aplikasi yang sudah akrab, tanpa jalur ganda, serta menampilkannya kembali saat pengguna mendaftar, membatalkan, atau top-up, sehingga pengguna tidak perlu menjelajah dan tetap merasa memegang kendali. (kebutuhan Autonomy dan Competence)
+**DP1.2 Satu tempat yang bisa ditebak.** Aplikasi Danta Yoga harus menawarkan satu lokasi informasi Tiket Kelas yang dapat diprediksi dan mudah dijangkau dari navigasi utama sesuai pola aplikasi yang sudah akrab, tanpa jalur ganda, serta menampilkannya kembali saat pengguna mendaftar, membatalkan, atau top-up, sehingga pengguna tidak perlu menjelajah dan tetap merasa memegang kendali. (kebutuhan Autonomy dan Competence)
 
 #### Opportunity 2
 
 **Tomorrow’s Narrative:**
 
-Saat pengguna baru pertama kali membuka Danta Yoga, aplikasi tidak langsung menjejali mereka dengan panduan panjang. Sambil memakai aplikasi, mereka diperkenalkan pada satu hal setiap kali hal itu relevan. pertama bahwa satu kelas yang diikuti memakai satu pertemuan, lalu bahwa "sisa tempat" di kartu kelas berbeda dari "sisa pertemuan" milik mereka sendiri, dan bahwa top-up hanya menambah jatah pertemuan, bukan menambah kursi di kelas. Setiap petunjuk singkat bisa ditutup atau dilewati, tidak muncul lagi setelah dibaca, dan tidak menghalangi langkah berikutnya.
+Saat pengguna baru pertama kali membuka Danta Yoga, aplikasi tidak langsung menjejali mereka dengan panduan panjang. Sambil memakai aplikasi, mereka diperkenalkan pada satu hal setiap kali hal itu relevan. Pertama bahwa satu kelas yang diikuti memakai satu Tiket Kelas, lalu bahwa "Sisa tempat" di kartu kelas berbeda dari "Tiket Kelas" milik mereka sendiri, dan bahwa top-up hanya menambah Tiket Kelas, bukan menambah kursi di kelas. Setiap petunjuk singkat bisa ditutup atau dilewati, tidak muncul lagi setelah dibaca, dan tidak menghalangi langkah berikutnya.
 
-Ketika pengguna menemukan istilah yang belum jelas di halaman lain, penjelasannya ada tepat di samping istilah itu, tanda tanya kecil di sebelah "Sisa Pertemuan: 6" membuka dua baris penjelasan beserta contoh angka, sedangkan di Pusat Bantuan aturan pembatalan dan pendaftaran dijelaskan dengan kalimat pendek dan contoh. Isi Pusat Bantuan dan Notifikasi memakai kata yang sama seperti di seluruh aplikasi, sehingga jawaban tidak berubah saat dicari di tempat berbeda. Setelah beberapa kali memakai aplikasi, petunjuk itu berhenti muncul dengan sendirinya. Pengguna baru pun tidak perlu menebak arti istilah yang dibacanya, dan bisa menyelesaikan pendaftaran pertamanya sendiri tanpa bertanya ke admin.
+Ketika pengguna menemukan istilah yang belum jelas di halaman lain, penjelasannya ada tepat di samping istilah itu, tanda tanya kecil di sebelah "Tiket Kelas: 6" membuka dua baris penjelasan beserta contoh angka, sedangkan di Pusat Bantuan aturan pembatalan dan pendaftaran dijelaskan dengan kalimat pendek dan contoh. Isi Pusat Bantuan dan Notifikasi memakai kata yang sama seperti di seluruh aplikasi, sehingga jawaban tidak berubah saat dicari di tempat berbeda. Setelah beberapa kali memakai aplikasi, petunjuk itu berhenti muncul dengan sendirinya. Pengguna baru pun tidak perlu menebak arti istilah yang dibacanya, dan bisa menyelesaikan pendaftaran pertamanya sendiri tanpa bertanya ke admin.
 
 **Design Principle:**
 
@@ -157,28 +151,30 @@ Setelah berhasil mendaftar kelas atau membayar top-up, muncul animasi singkat ya
 
 **Design Principle:**
 
-**DP2.1 Pink yang hidup.** Aplikasi Danta Yoga harus menawarkan tampilan yang tetap berwarna pink khas brand tetapi lebih hidup lewat variasi tone, kontras, ilustrasi, dan gerak ringan pada momen penting misalnya setelah berhasil mendaftar kelas, sehingga pengalaman terasa segar dan berkesan, bukan sekadar berfungsi. (kebutuhan Stimulation)
+**DP3.1 Pink yang hidup.** Aplikasi Danta Yoga harus menawarkan tampilan yang tetap berwarna pink khas brand tetapi lebih hidup lewat variasi tone, kontras, ilustrasi, dan gerak ringan pada momen penting misalnya setelah berhasil mendaftar kelas, sehingga pengalaman terasa segar dan berkesan, bukan sekadar berfungsi. (kebutuhan Stimulation)
 
-**DP2.2 Sekali pandang, terpercaya.** Aplikasi Danta Yoga harus menawarkan hierarki tipografi dan tata letak yang jelas dengan teks seperlunya, informasi panjang diringkas atau dilipat, sehingga halaman nyaman dipindai dan tampil rapi serta meyakinkan, terutama saat pengguna bertransaksi. (Physical Thriving)
+**DP3.2 Sekali pandang, terpercaya.** Aplikasi Danta Yoga harus menawarkan hierarki tipografi dan tata letak yang jelas dengan teks seperlunya, informasi panjang diringkas atau dilipat, sehingga halaman nyaman dipindai dan tampil rapi serta meyakinkan, terutama saat pengguna bertransaksi. (Physical Thriving)
 
 ### Design Critique terhadap Desain Lama
 
 | Bagian Desain Lama (layar/elemen) | Design Principle yang Relevan | Catatan Kritik (bagaimana desain lama melanggar/belum memenuhi prinsip) |
 | --- | --- | --- |
-| Halaman Profil: kartu "Kuota: 0 Pertemuan" dan tombol Topup | DP1.1 Satu istilah, satu makna | Dua istilah ("Kuota" dan "Pertemuan") bersanding tanpa penjelasan, sehingga pengguna harus menebak maknanya. Di pengujian, 87,5% partisipan mengartikan "kuota" sebagai batas jumlah peserta, dan P1 baru paham setelah dijelaskan fasilitator. |
-| Daftar Kelas: kartu kelas ("1 Kuota", "Sisa untuk 16 orang", "Kelas sudah penuh") | DP1.1 Satu istilah, satu makna | Kata "kuota" dipakai untuk jatah yang terpakai per kelas, sementara kapasitas peserta ditulis dengan kata lain di kartu yang sama tanpa pembeda visual. Dua makna bertemu di satu tempat, sehingga pemetaan "kuota = kapasitas peserta" mudah terjadi. |
-| Pilih Paket (top-up): "Top-up kuota untuk 10 sesi" | DP1.1 Satu istilah, satu makna | Hal yang sama disebut "kuota" di kartu kelas, "pertemuan" di Profil, dan "sesi" di paket. Tiga istilah untuk satu hal membuat pengguna tidak yakin bahwa semuanya merujuk ke jatah yang sama. |
-| Letak informasi sisa pertemuan dan top-up (Beranda, Profil, navigasi) | DP1.2 Satu tempat yang bisa ditebak | Sisa pertemuan hanya terlihat di Profil dan tidak muncul di Beranda, sedangkan top-up ada di Profil sekaligus di tombol bawah (P3 menilainya redundant). Task melihat kuota mencatat misclick 32,8% dan durasi 43,8 detik meski berhasil 100%, dan P2 menyebut navigasi atas repot, sehingga pengguna menemukan informasi lewat coba-coba. |
-| Alur Batalkan Kelas: tombol Batalkan dan dialog konfirmasi | DP1.2 Satu tempat yang bisa ditebak | Dialog konfirmasi hanya menanyakan yakin atau tidak. Aturan pembatalan (maksimal H-2 pukul 11.00, pertemuan dikembalikan) hanya ada di halaman Pusat Bantuan, bukan di titik keputusan, sehingga pengguna tidak melihat dampak ke sisa pertemuannya saat membatalkan. |
-| Beranda: banner promo, teks, dan galeri | DP2.1 Pink yang hidup | Banner promo bernuansa merah-hitam tidak selaras dengan palet pink brand, teks "Lorem ipsum" masih tampil, dan tidak ada ilustrasi atau variasi tone sebagai pendukung. Ini sejalan dengan komentar P1 ("terlalu polos", "kurang berwarna"), P4 ("terlalu membosankan"), P8 ("terlalu simpel"), dan skor Inovatif 4,0/7. |
-| Halaman Syarat & Ketentuan, Pusat Bantuan, dan Detail Kelas (daftar ketentuan) | DP2.2 Sekali pandang, terpercaya | Sepuluh butir ketentuan ditampilkan sebagai teks penuh tanpa ringkasan atau hierarki, dan di Detail Kelas tombol "Daftar" menutupi bagian bawah daftar. Halaman sulit dipindai, sesuai komentar P2 ("terlalu banyak teks"). |
+| Halaman Profil: kartu "Kuota: 0 Pertemuan" dan tombol Topup | DP2.2 Penjelasan selalu satu ketukan dari istilahnya | Dua istilah ("Kuota" dan "Pertemuan") bersanding tanpa penjelasan, sehingga pengguna harus menebak maknanya. Di pengujian, 87,5% partisipan mengartikan "kuota" sebagai batas jumlah peserta, dan P1 baru paham setelah dijelaskan fasilitator. |
+| Daftar Kelas: kartu kelas ("1 Kuota", "Sisa untuk 16 orang", "Kelas sudah penuh") | DP2.2 Penjelasan selalu satu ketukan dari istilahnya | Kata "kuota" dipakai untuk jatah yang terpakai per kelas, sementara kapasitas peserta ditulis dengan kata lain di kartu yang sama tanpa pembeda visual. Dua makna bertemu di satu tempat, sehingga pemetaan "kuota = kapasitas peserta" mudah terjadi. |
+| Pilih Paket (top-up): "Top-up kuota untuk 10 sesi" | DP2.2 Penjelasan selalu satu ketukan dari istilahnya | Hal yang sama disebut "kuota" di kartu kelas, "pertemuan" di Profil, dan "sesi" di paket. Tiga istilah untuk satu hal membuat pengguna tidak yakin bahwa semuanya merujuk ke jatah yang sama. |
+| Alur pertama kali membuka aplikasi: tidak ada pengenalan bertahap istilah dan alur | DP2.1 Belajar sambil jalan | Pengguna baru harus menebak arti "kuota" dan istilah lain sendirian; tidak ada petunjuk singkat yang muncul tepat saat pertama relevan dan dapat ditutup atau dilewati. |
+| Penjelasan istilah dan aturan batal hanya ada di Pusat Bantuan, jauh dari titik keputusan | DP2.2 Penjelasan selalu satu ketukan dari istilahnya | Tidak ada penjelasan singkat di samping istilah "kuota" dan aturan batal H-2 pukul 11.00 tidak muncul saat pengguna mendaftar atau membatalkan. |
+| Letak informasi Tiket Kelas dan top-up (Beranda, Profil, navigasi) | DP1.2 Satu tempat yang bisa ditebak | Tiket Kelas hanya terlihat di Profil dan tidak muncul di Beranda, sedangkan top-up ada di Profil sekaligus di tombol bawah (P3 menilainya redundant). Task melihat kuota mencatat misclick 32,8% dan durasi 43,8 detik meski berhasil 100%, dan P2 menyebut navigasi atas repot, sehingga pengguna menemukan informasi lewat coba-coba. |
+| Alur Batalkan Kelas: tombol Batalkan dan dialog konfirmasi | DP1.2 Satu tempat yang bisa ditebak | Dialog konfirmasi hanya menanyakan yakin atau tidak. Aturan pembatalan (maksimal H-2 pukul 11.00, tiket dikembalikan) hanya ada di halaman Pusat Bantuan, bukan di titik keputusan, sehingga pengguna tidak melihat dampak ke sisa Tiket Kelasnya saat membatalkan. |
+| Beranda: banner promo, teks, dan galeri | DP3.1 Pink yang hidup | Banner promo bernuansa merah-hitam tidak selaras dengan palet pink brand, teks "Lorem ipsum" masih tampil, dan tidak ada ilustrasi atau variasi tone sebagai pendukung. Ini sejalan dengan komentar P1 ("terlalu polos", "kurang berwarna"), P4 ("terlalu membosankan"), P8 ("terlalu simpel"), dan skor Inovatif 4,0/7. |
+| Halaman Syarat & Ketentuan, Pusat Bantuan, dan Detail Kelas (daftar ketentuan) | DP3.2 Sekali pandang, terpercaya | Sepuluh butir ketentuan ditampilkan sebagai teks penuh tanpa ringkasan atau hierarki, dan di Detail Kelas tombol "Daftar" menutupi bagian bawah daftar. Halaman sulit dipindai, sesuai komentar P2 ("terlalu banyak teks"). |
 
 ### Aktivitas/Kontribusi Masing-masing Anggota
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | NIM | Nama | Kontribusi | Persentase Kontribusi (%) |
-| 103022400003 | Rifky Muhammad Prayudhi | Value/Be-Goals menyeluruh dan review seluruh bagian | 25 |
+| 103022400003 | Rifky Muhammad Prayudhi | Value/Be-Goals menyeluruh, Opportunity 1 dan Design Principle DP1.1-DP1.2, review seluruh bagian | 25 |
 | 103022400073 | Muhamad Naufal Nabillansyah | Fakta/latar belakang dan target peningkatan Opportunity 1 dan 2, pembaruan angka ke 8 partisipan | 25 |
 | 103022400114 | Joanne Agnesia Nempung | PRInCiPleS diagram dan tabel, Design Principle DP2.1-DP2.2 | 25 |
-| 103022430015 | Aruna Jannu Rezasyah | Opportunity 3, Tomorrow's Narrative dan Design Principle DP1.1-DP1.2, Design Critique | 25 |
+| 103022430015 | Aruna Jannu Rezasyah | Opportunity 3, Tomorrow's Narrative dan Design Principle DP3.1-DP3.2, Design Critique | 25 |

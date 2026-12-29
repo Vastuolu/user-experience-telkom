@@ -9,10 +9,10 @@
 Hasil Maze menunjukkan fungsi inti sudah berjalan baik (rata-rata 4,84/5, success rate 100%). Karena itu riset ini mencari penyebab di balik bagian yang masih lemah, dan membuktikan apakah tiga predisposition statement tim benar.
 
 1. **Tujuan dan situasi pemakaian.** Apa yang ingin dilakukan tiap segmen saat membuka aplikasi (daftar kelas, cek kuota, top-up, lihat atau batalkan jadwal), dan dalam kondisi apa (di sela aktivitas, lewat ponsel). Ini menghasilkan be-goal, do-goal, dan motor-goal tiap persona.
-2. **Pemaknaan istilah “kuota”.** Apakah pengguna benar mengira “kuota” berarti batas peserta kelas, bukan jatah pertemuan miliknya, dan bagaimana mereka menyebutnya dengan kata sendiri. Ini sekaligus menguji Predisposition 2 dan menjelaskan skor 4,6/5 pada T1.
-3. **Navigasi dan hambatan.** Menu mana yang pertama diketuk, di mana pengguna ragu, apakah menu atas dirasa terlalu banyak, apakah posisi login/sign up menyulitkan pengguna baru (T0), mengapa T5 (Jadwal Saya) hanya 4,7/5, dan kapan tombol profil terasa nge-lag. Ini juga menjelaskan *misclick rate* 47,1% dan waktu penyelesaian yang lama pada task melihat kuota.
+2. **Pemaknaan istilah “kuota”.** Apakah pengguna benar mengira “kuota” berarti batas peserta kelas, bukan jatah pertemuan miliknya, dan bagaimana mereka menyebutnya dengan kata sendiri. Ini sekaligus menguji Predisposition 2 dan menjelaskan skor 4,7/5 pada T1.
+3. **Navigasi dan hambatan.** Menu mana yang pertama diketuk, di mana pengguna ragu, apakah menu atas dirasa terlalu banyak, apakah posisi login/sign up menyulitkan pengguna baru (klaim ini bersandar pada baseline dan komentar responden karena T0 tidak dijalankan), mengapa T5 (Jadwal Saya) hanya 4,7/5, dan kapan tombol profil terasa nge-lag. Ini juga menjelaskan *misclick rate* 47,1% dan waktu penyelesaian yang lama pada task melihat kuota.
 4. **Kesan terhadap tampilan.** Bagaimana pengguna merasakan warna, tata letak, tipografi, dan kenyamanan tampilan di dalam palet pink brand, dan apakah tampilan yang lebih menarik dan konsisten membuat mereka ingin kembali.
-5. **Perbandingan dengan baseline.** Apakah skor *opinion scale, success rate*, waktu, dan jumlah kesalahan per task (T0-T6) sejalan dengan Maze, serta berapa skor SUS-nya terhadap patokan 68.
+5. **Perbandingan dengan baseline.** Apakah skor *opinion scale, success rate*, waktu, dan jumlah kesalahan per task (T1-T6) sejalan dengan Maze, serta berapa skor SUS-nya terhadap patokan 68. T0 (membuka aplikasi dan masuk/mendaftar akun) tidak pernah dijalankan; klaim tentang posisi login/sign up mengacu pada baseline dan komentar responden.
 
 **Catatan (Redesain):**
 
@@ -61,7 +61,7 @@ Selanjutnya, Cardello (2014) menjelaskan bahwa kesulitan menemukan fitur dapat b
 
 **Catatan (Redesain):** *Apakah metodologi ini juga mencakup usability walkthrough/heuristic evaluation terhadap prototipe Figma lama? Jika ya, jelaskan task/skenario yang diujikan pada desain lama.*
 
-Topik riset ini didasarkan pada tiga predisposition dari Project 01. Predisposition pertama (PD1) adalah dugaan bahwa pengguna rutin masih mengalami hambatan kecil saat mencari fitur yang sering digunakan, seperti Jadwal Saya, riwayat transaksi, dan kuota. Predisposition kedua (PD2) adalah dugaan bahwa pengguna baru mengalami kebingungan dalam memahami istilah “kuota” serta menemukan navigasi awal dan menu login/sign up. Predisposition ketiga (PD3) adalah dugaan bahwa tampilan visual aplikasi masih kurang menarik dan berkesan meskipun fungsi utamanya sudah berjalan dengan baik.
+Topik riset ini didasarkan pada tiga predisposition dari Project 01. Predisposition pertama (PD1) adalah dugaan bahwa fungsi inti Danta Yoga (daftar kelas, top-up, dan pembatalan) sudah mudah digunakan, sehingga redesain difokuskan pada peningkatan kualitas pengalaman, bukan mengubah alur utama. Predisposition kedua (PD2) adalah dugaan bahwa istilah "kuota" ambigu dan menu di bagian atas terlalu banyak, sehingga pengguna, terutama pengguna baru, sulit menemukan informasi kuota dan bernavigasi. Predisposition ketiga (PD3) adalah dugaan bahwa tampilan visual yang lebih menarik, konsisten, dan responsif akan membuat pengalaman memesan kelas lebih menyenangkan dan mendorong pengguna kembali menggunakan Danta Yoga.
 
 Ketiga predisposition tersebut selaras dengan empat problem framing pada Project 02, yaitu :
 
@@ -73,23 +73,36 @@ Ketiga predisposition tersebut selaras dengan empat problem framing pada Project
 
 (4) meningkatkan daya tarik visual melalui pengolahan warna, kontras, tipografi, ilustrasi, dan micro-interaction dengan tetap mempertahankan identitas warna pink Danta Yoga.
 
-Sebagai konteks, evaluasi Maze pada Project 01 menunjukkan rata-rata opinion scale sebesar 4,84/5 dan success rate 100%. Namun, halaman kuota memperoleh skor 4,6/5 dan halaman Jadwal Saya memperoleh skor 4,7/5. Komentar pengguna juga menunjukkan bahwa istilah “kuota” membingungkan, menu bagian atas terlalu banyak, warna kurang menarik, dan tombol Profil terasa lambat. Skor SUS untuk desain lama belum tersedia karena evaluasi Project 01 menggunakan Maze opinion scale, bukan SUS. Oleh karena itu, riset pada Project 03 dilakukan untuk menguji kembali predisposition tersebut melalui wawancara, usability walkthrough dengan metode think-aloud, serta kuesioner setelah sesi. Hasilnya akan digunakan untuk menentukan prioritas perbaikan desain Elevate berdasarkan kebutuhan dan pengalaman pengguna.
+Sebagai konteks, evaluasi Maze pada Project 01 menunjukkan rata-rata opinion scale sebesar 4,84/5 dan success rate 100%. Namun, halaman kuota memperoleh skor 4,7/5 dan halaman Jadwal Saya memperoleh skor 4,7/5. Komentar pengguna juga menunjukkan bahwa istilah “kuota” membingungkan, menu bagian atas terlalu banyak, warna kurang menarik, dan tombol Profil terasa lambat. Skor SUS untuk desain lama belum tersedia karena evaluasi Project 01 menggunakan Maze opinion scale, bukan SUS. Oleh karena itu, riset pada Project 03 dilakukan untuk menguji kembali predisposition tersebut melalui wawancara, usability walkthrough dengan metode think-aloud, serta kuesioner setelah sesi. Hasilnya akan digunakan untuk menentukan prioritas perbaikan desain Elevate berdasarkan kebutuhan dan pengalaman pengguna.
 
 #### Partisipan
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | No. | Kode/Inisial Partisipan | Profil Singkat | Relevansi dengan Fokus/ Predisposition |
-| 1 | P1 | Mahasiswa (18-23 tahun), belum pernah memakai aplikasi Danta Yoga | Pengguna baru yang melek digital, paling peka terhadap istilah "kuota" dan penataan menu (PD2, PF1, PF2) |
-| 2 | P2 | Ibu rumah tangga (30-50 tahun), belum pernah memakai aplikasi Danta Yoga | Mengecek apakah kebingungan istilah dan navigasi juga muncul pada pengguna baru lain dari segmen utama (PD2, PF1, PF2) |
-| 3 | P3 | Ibu rumah tangga (30-50 tahun), sudah pernah memakai Danta Yoga | Mewakili pemakaian berulang: mencari jadwal, riwayat, dan kuota (PD1, PF3) |
-| 4 | P4 | Mahasiswa (18-23 tahun), belum pernah memakai aplikasi Danta Yoga | Melek digital dan terbiasa dompet digital, membandingkan dengan aplikasi lain dari sudut pandang pengguna baru (PD2, PD3, PF2, PF4) |
-| 5 | P5 | Mahasiswa (18-23 tahun), sudah pernah memakai Danta Yoga | Membandingkan dengan pengalaman sebelumnya, relevan untuk akses jadwal dan kesan tampilan (PD3, PF3, PF4) |
-| 6 | P6 | Mahasiswa (18-23 tahun), sudah pernah memakai Danta Yoga | Menuntut proses yang efisien dan responsif, relevan untuk tombol profil dan alur berulang (PD1, PD3, PF3) |
-| 7 | P7 | Mahasiswa (18-23 tahun), belum pernah memakai aplikasi Danta Yoga | Mengusulkan menu dipindah ke bawah, relevan untuk struktur navigasi dan titik masuk (PD2, PF2, PF3) |
-| 8 | P8 | Mahasiswa (18-23 tahun), belum pernah memakai aplikasi Danta Yoga | Menilai tampilan "terlalu simpel", relevan untuk kesan visual dan kejelasan alur (PD3, PF4) |
+| 1 | P1 | Mahasiswa (18-23 tahun) | Melek digital, paling peka terhadap istilah "kuota" dan penataan menu (PD2, PF1, PF2) |
+| 2 | P2 | Ibu rumah tangga (30-50 tahun) | Mengecek apakah kebingungan istilah dan navigasi juga muncul pada segmen utama lain (PD2, PF1, PF2) |
+| 3 | P3 | Ibu rumah tangga (30-50 tahun) | Mewakili segmen ibu rumah tangga untuk mencari jadwal, riwayat, dan kuota (PD1, PF3) |
+| 4 | P4 | Mahasiswa (18-23 tahun) | Melek digital dan terbiasa dompet digital, membandingkan dengan aplikasi lain (PD2, PD3, PF2, PF4) |
+| 5 | P5 | Mahasiswa (18-23 tahun) | Relevan untuk akses jadwal dan kesan tampilan (PD3, PF3, PF4) |
+| 6 | P6 | Mahasiswa (18-23 tahun) | Menuntut proses yang efisien dan responsif, relevan untuk tombol profil dan alur berulang (PD1, PD3, PF3) |
+| 7 | P7 | Mahasiswa (18-23 tahun) | Mengusulkan menu dipindah ke bawah, relevan untuk struktur navigasi dan titik masuk (PD2, PF2, PF3) |
+| 8 | P8 | Mahasiswa (18-23 tahun) | Menilai tampilan "terlalu simpel", relevan untuk kesan visual dan kejelasan alur (PD3, PF4) |
 
-Semua partisipan adalah pengguna nyata atau calon pengguna Danta Yoga, bukan responden acak. Komposisi aktualnya 6 mahasiswa (P1, P4, P5, P6, P7, P8) dan 2 ibu rumah tangga (P2, P3). Ini berbeda dari rencana Project 02 yang memuat 3 ibu rumah tangga, 3 mahasiswa, dan 2 remaja 16-18 tahun: tidak ada satu pun partisipan remaja, sehingga klaim tentang segmen 16-18 tahun tidak dapat dibuat dari riset ini. Pengalaman memakai aplikasi lebih dulu (pengguna baru versus pengguna lama) juga tidak ditanyakan secara langsung, sehingga pembagian itu tidak kami anggap sebagai temuan. Yang dapat kami pastikan, hambatan pada pemahaman istilah dan navigasi muncul pada kedua segmen yang terwakili, dua hal yang memang ditandai di baseline Maze. Persona utama, yaitu ibu rumah tangga, hanya diwakili 2 dari 8 orang, dan ini menjadi keterbatasan yang diakui.
+Semua partisipan adalah pengguna nyata atau calon pengguna Danta Yoga, bukan responden acak. Komposisi aktualnya 6 mahasiswa (P1, P4, P5, P6, P7, P8) dan 2 ibu rumah tangga (P2, P3). Ini berbeda dari rencana Project 02 yang memuat 3 ibu rumah tangga, 3 mahasiswa, dan 2 remaja 16-18 tahun: tidak ada satu pun partisipan remaja, sehingga klaim tentang segmen 16-18 tahun tidak dapat dibuat dari riset ini. Status pernah/belum pernah memakai aplikasi juga tidak ditanyakan secara langsung, sehingga pembagian itu tidak kami anggap sebagai temuan. Yang dapat kami pastikan, hambatan pada pemahaman istilah dan navigasi muncul pada kedua segmen yang terwakili, dua hal yang memang ditandai di baseline Maze. Persona utama, yaitu ibu rumah tangga, hanya diwakili 2 dari 8 orang, dan ini menjadi keterbatasan yang diakui.
+
+**Catatan keterbatasan (D12):** Pola acquiescence ditemukan pada P5, yang cenderung memberi jawaban setuju pada item semantik diferensial; P7 dan P8 sudah dicek dan menjawab konsisten, sehingga P5 tetap satu-satunya kasus yang diungkap sebagai keterbatasan. Pada baseline, status pengguna baru versus lama juga tidak diukur.
+
+**Pemetaan kode task laporan ke Task Maze (D6):**
+
+| Kode laporan | Task (Project 03/11/12) | Task Maze (Project 03) | Kode di pengujianAwal.md |
+| --- | --- | --- | --- |
+| T1 | Cek Jadwal yang Sudah Dibooking | Task 1 | T5 Jadwal yang dibooking |
+| T2 | Daftar Kelas | Task 2 | T4 Daftar kelas |
+| T3 | Riwayat Transaksi | Task 3 | T3 Riwayat transaksi |
+| T4 | Top-up / Beli Tiket Kelas | Task 4 | T2 Top-up |
+| T5 | Lihat Tiket Kelas (dahulu "Lihat kuota") | Task 5 | T1 Melihat kuota kelas |
+| T6 | Batalkan Kelas | Task 6 | T6 Batalkan kelas |
 
 #### Pelaksanaan Research
 
@@ -196,9 +209,11 @@ Transkrip wawancara dan think-aloud tersedia untuk 7 dari 8 partisipan, yaitu P1
 
 <https://drive.google.com/file/d/1-EL4ZduGkkjsbNnoxpVHGMqeliiP9h7A/view?usp=drive_link>
 
-![](data:image/png;base64...)
+![Bukti visual 1](../gambar/project3_image1.png)
 
-**Tautan/lampiran bukti secondary research (ringkasan literatur):**
+**Bukti secondary research (ringkasan literatur):**
+
+Ringkasan literatur yang dipakai: Dykes (2026) menyoroti microcopy informasional yang jelas untuk membantu pengguna memahami informasi; Cardello (2014) membahas kesulitan menemukan fitur karena struktur informasi dan desain navigasi; Lavie dan Tractinsky (2004) mengkaji dimensi *classical aesthetics* dan *expressiv aesthetics* pada persepsi estetika visual. Referensi pendukung lain tercantum pada tabel Referensi Literatur di bawah.
 
 #### Kutipan Partisipan
 
@@ -236,9 +251,10 @@ Transkrip wawancara dan think-aloud tersedia untuk 7 dari 8 partisipan, yaitu P1
 
 #### Bukti Visual
 
-![](data:image/png;base64...)![](data:image/png;base64...)
+![Bukti visual 2](../gambar/project3_image2.png)
+![Bukti visual 3](../gambar/project3_image3.png)
 
-![](data:image/png;base64...)
+![Bukti visual 4](../gambar/project3_image4.png)
 
 #### Referensi Literatur
 
@@ -249,6 +265,9 @@ Transkrip wawancara dan think-aloud tersedia untuk 7 dari 8 partisipan, yaitu P1
 | 3 | Kurosu, M. & Kashimura, K. (1995). Apparent Usability vs. Inherent Usability | CHI '95 Conference | Hubungan tampilan visual dengan persepsi usability mendukung temuan P3 ("Look smart, look kayak bisa dipercaya") |
 | 4 | Hassenzahl, M. (2004). The Interplay of Beauty, Goodness, and Usability in Interactive Products | Human-Computer Interaction | Konsep pragmatic vs hedonic quality mendukung gap yang ditemukan di semantic differential |
 | 5 | Budiu, R. (2014). Memory Recognition and Recall in User Interfaces | Nielsen Norman Group | Relevansi istilah yang familiar (recognition over recall) mendukung rekomendasi penggantian "kuota" ke istilah yang lebih dikenal |
+| 6 | Dykes, B. (2026). The 3 C's of Informational Microcopy | Nielsen Norman Group | Microcopy yang jelas dan relevan membantu pengguna memahami informasi serta menentukan tindakan yang tepat |
+| 7 | Cardello, J. (2014). Low Findability and Discoverability: Four Testing Methods to Identify the Causes | Nielsen Norman Group | Kesulitan menemukan fitur berkaitan dengan struktur informasi maupun desain navigasi |
+| 8 | Lavie, T. & Tractinsky, N. (2004). Assessing dimensions of perceived visual aesthetics of web sites | International Journal of Human-Computer Studies | Dua dimensi estetika visual (*classical* dan *expressiv aesthetics*) untuk menilai tampilan Danta Yoga |
 
 #### Perbandingan dengan temuan riset dengan skor SUS sebelumnya
 
@@ -258,7 +277,7 @@ Project 01 belum memakai SUS, jadi skor SUS rata-rata 77,8 dari riset ini menjad
 
 2. **Opinion scale task-level**
 
-Rata-rata opinion scale riset ini (4,67/5) sedikit lebih rendah dari baseline Project 01 (4,84/5), perbedaan -0,17 poin. Penurunan ini terutama disebabkan oleh Task Mendaftar Kelas (4,25 vs 5,0 baseline) yang dipengaruhi masalah prototype. Bila task tersebut dikecualikan, rata-rata menjadi 4,75/5, jauh lebih dekat ke baseline.
+Rata-rata opinion scale riset ini (4,67/5) sedikit lebih rendah dari baseline Project 01 (4,84/5), perbedaan -0,17 poin. Penurunan ini terutama disebabkan oleh Task Mendaftar Kelas (4,3; nilai mentah 4,25, vs 5,0 baseline) yang dipengaruhi masalah prototype. Bila task tersebut dikecualikan, rata-rata menjadi 4,75/5, jauh lebih dekat ke baseline.
 
 3. **Konfirmasi masalah yang sama**
 

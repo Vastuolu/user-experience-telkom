@@ -2,7 +2,7 @@
 
 Panduan kerja untuk agen AI yang membantu proyek ini. Baca dulu sebelum mengubah dokumen apa pun.
 
-**Terakhir diperbarui:** 21 Desember 2026 (Project 11 selesai diisi: Prototype Interaktif 13 baris Hero-Flow/Fitur Kunci beserta tautan Figma, Perbandingan Fitur Kunci desain lama vs prototipe baru, Checklist Kesiapan Prototype tercentang, Test Plan lengkap dengan tautan Maze dan dua Google Form, kontribusi 25% tiap anggota. Sisa: kolom Screenshot/Link di md masih `_(menyusul)_` karena gambar ada di docx, lembar panduan sesi banding desain menyusul, dan Project 10 masih menyisakan pembedaan kontribusi Joanne/Aruna serta microcopy gambar hero flow).
+**Terakhir diperbarui:** 29 Desember 2026 (Project 12 di `project12.md` terbaru: 8 partisipan segar P01-P08, SUS 86,9, success 100%, opinion 4,90, comprehension check, Sesi Banding Desain, outline 14 slide, kontribusi 4 anggota 25% tiap orang, tautan Canva slide deck, video pitch Google Drive, rekap Google Sheets, dan 4 gambar bukti visual yang masih berupa placeholder base64. Catatan: `project12.md` saat ini masih hasil ekspor docx dengan encoding cp1252, `?` pengganti `≥`, tabel berheader kosong, penomoran `1.` berulang, nomor partisipan 5 dobel, dan bagian awal menyebut 13 fitur padahal F01-F14 = 14 fitur. Sisa Project 12: rapikan `project12.md`, ganti placeholder base64 bukti visual, unggah PDF slide deck final, dan sinkronkan docx. Project 11 masih menyisakan kolom Screenshot/Link di md dan lembar panduan sesi banding desain. Project 10 masih menyisakan pembedaan kontribusi Joanne/Aruna serta microcopy gambar hero flow. Penomoran task Project 12 sudah diselaraskan dengan baseline Project 03/Project 11; urutan eksekusi Maze tetap dicatat lewat tabel pemetaan di `project12.md`).
 **Urutan berlaku:** kalau isi file ini bertentangan dengan `catatan-perbaikan-project1-5.md` (27 Oktober 2026), **file ini yang menang**. Dokumen catatan itu menyimpan riwayat audit, bukan keputusan terkini.
 
 ## Overview
@@ -26,8 +26,8 @@ NIM yang benar: Naufal **103022400073**, Aruna **103022430015**. `project1.md` d
 ## Aturan Kerja
 
 1. **`.md` adalah sumber kebenaran.** File `.docx` di `source/` hanya arsip. Jangan mengedit docx lalu menganggap md sudah berubah.
-2. **Jangan mengarang angka.** Semua persentase, skor, dan durasi harus bisa dilacak ke `pengujianAwal.md`, `temuan/*.csv`, atau `temuan/*.txt`. Kalau tidak ada sumbernya, tulis sebagai keterbatasan, bukan sebagai temuan.
-3. **Partisipan: data 8 (P1-P8), tetapi tanpa segmen remaja.** P7-P8 sudah diwawancarai dan masuk kuesioner (21/10/2026), sehingga seluruh persentase memakai pembagi 8. **Perhatikan:** P7-P8 ternyata **Mahasiswa**, bukan Remaja seperti rencana Project 02. Komposisi aktual: 6 mahasiswa + 2 ibu rumah tangga + **0 remaja**. Jangan membuat klaim apa pun tentang segmen 16-18 tahun. Untuk concept test, partisipan direkrut segar (bukan P1-P8) karena P1-P8 sudah dikontaminasi penjelasan arti "kuota".
+2. **Jangan mengarang angka.** Semua persentase, skor, dan durasi harus bisa dilacak ke `pengujianAwal.md`, `temuan/Project 12/*.csv`, `temuan/Project 12/*.txt`, atau file mentah lain di `temuan/`. Kalau tidak ada sumbernya, tulis sebagai keterbatasan, bukan sebagai temuan.
+3. **Partisipan: data 8 (P1-P8), tetapi tanpa segmen remaja.** P7-P8 sudah diwawancarai dan masuk kuesioner (21/10/2026), sehingga seluruh persentase memakai pembagi 8. **Perhatikan:** P7-P8 ternyata **Mahasiswa**, bukan Remaja seperti rencana Project 02. Komposisi aktual: 6 mahasiswa + 2 ibu rumah tangga + **0 remaja**. Jangan membuat klaim apa pun tentang segmen 16-18 tahun. Concept test (P001-P008) dan prototype testing Project 12 (P01-P08) memakai partisipan segar, bukan P1-P8, karena P1-P8 sudah dikontaminasi penjelasan arti "kuota".
 4. **Temuan emergent pembatalan: bukan opportunity, tapi boleh jadi kritik.** Jangan jadikan PD4, Problem Space baru, atau JTBD. Boleh muncul di Design Critique sebagai kritik desain lama, karena DP1.2 memang mencakup momen pembatalan (keputusan 4 Nov 2026). Jangan menaikkannya menjadi peluang baru tanpa rapat tim.
 5. **Istilah final pengganti "kuota" = "Tiket Kelas" (D23).** Diputuskan di Project 08 dari hasil concept test: "Sisa Pertemuan" dan "Tiket Kelas" sama-sama dipahami 7 dari 8 responden, lalu dipilih lewat suara preferensi 3-0. "Sisa Pertemuan" sekarang berstatus kandidat historis, bukan istilah kerja. Kalau istilah ini berubah lagi, ganti di **empat tempat**: kartu `project5.md` (O2 + DP2.2), label diagram, microcopy prototipe/Figma, dan daftar istilah tunggal. "Kuota" hanya boleh muncul saat mengutip desain lama, kutipan partisipan, atau JTBD verbatim dari Project 04.
 6. **Angka desimal:** dokumen lama mencampur titik dan koma. Saat menulis baru, pakai koma (`83,3%`, `4,7`). Saat mengutip verbatim dari Project 04, pertahankan apa adanya.
@@ -75,6 +75,7 @@ Status **Final** = jangan dibuka lagi. **Berjalan** = masih dikerjakan. **Perlu 
 | **D28** | **Satu daftar istilah** untuk semua mockup | Berjalan | Semua layar memakai "Tiket Kelas" dan "Sisa tempat: X orang". Label lama "KUOTA KELAS KAMU", "ticket aktif", dan "Sisa slot" masih ada di frame Figma dan harus dibersihkan |
 | **D29** | **Scope final prototipe** (Project 10): 14 fitur F01-F14 masuk, 5 fitur ideal tidak | Final (Project 10) | Hero-Flow memakai **Full App Flow (Happy Path)**. F01-F14 lanjut ke Project 11-12 dengan urutan prioritas (navigasi -> alur daftar & konfirmasi -> riwayat -> transaksi); alur inti tetap (PD1) dan SUS >= 77,8. Fitur ideal (data real-time API, panel admin, reschedule/chat, split payment, push notification) gugur karena B2, B3, T1, T3 |
 | **D30** | **Test Plan Project 11**: moderated usability testing lewat Maze + Google Form, ditambah Sesi Banding Desain setelah skor utama | Final (Project 11) | 8 partisipan segar (2 x 4 anggota, komposisi 6 mahasiswa + 2 IRT), 6 task T1-T6 urutan baseline, Google Form memuat SUS, semantic differential, comprehension check, pertanyaan terbuka, dan bagian Sesi Banding Desain. Alat ukur utama SUS, UEQ tidak dipakai agar apple-to-apple dengan baseline 77,8. Sesi Banding Desain (10-15 menit) bersifat komparatif eksploratif dan tidak mengubah skor utama |
+| **D31** | **Hasil Project 12** dilaporkan apa adanya dengan 8 partisipan segar P01-P08 | Final (Project 12) | SUS 86,9 (Excellent), success 100%, opinion 4,90. Namun P08 memperoleh SUS 65 (Poor), T3 dan T2 misclick memburuk, T5 mencakup onboarding/login sehingga tidak sebanding dengan baseline, dan comprehension belum mencapai 85%. Klausa "tanpa partisipan di bawah 68" belum terpenuhi. Penomoran task memakai skema baseline Project 03/Project 11; urutan eksekusi Maze Project 12 berbeda (Maze Task 1 = T5), dipetakan di `project12.md` |
 
 ### Catatan D7
 
@@ -87,6 +88,12 @@ Urutan yang memakai "Sisa Pertemuan": kartu di `project5.md`, tabel PRInCiPleS, 
 ### Catatan D23
 
 Dasar pemilihan: "Sisa Pertemuan" dan "Tiket Kelas" sama-sama dipahami 7 dari 8 responden (87,5% benar, 0 salah arti kapasitas), dan satu-satunya yang meleset pada keduanya hanya P003, sehingga pemahamannya setara. Karena itu keputusan memakai suara preferensi sebagai pemecah seri: "Tiket Kelas" 3 suara (P002, P004, P008) berbanding 0 suara untuk "Sisa Pertemuan". Kandidat paling disukai, "Kuota Booking Kelas" dengan 5 suara, gugur karena pemahamannya hanya 4 dari 8 dan memicu makna kapasitas kelas. Batasan B1 Project 09 memperkuat pilihan ini.
+
+### Catatan D31
+
+Project 12 dijalankan 25-26 Desember 2026 dengan 8 partisipan segar P01-P08 (6 mahasiswa 18-23 tahun, 2 IRT 30-50 tahun, 0 remaja). Sebanyak 4 pernah memakai aplikasi lama (P03, P05, P06, P07) dan 4 belum (P01, P02, P04, P08). Kode dari Google Form dinormalkan ke P01-P08, yaitu P3->P03, P4->P04, P005->P05, P006->P06, P7->P07, dan P8->P08. Penomoran task di laporan mengikuti baseline Project 03/Project 11 (T1 Cek Jadwal, T2 Daftar Kelas, T3 Riwayat, T4 Top-up, T5 Lihat Tiket Kelas, T6 Batalkan). Urutan eksekusi Maze Project 12 berbeda: Maze Task 1 = T5, Maze Task 2 = T4, Maze Task 3 = T3, Maze Task 4 = T2, Maze Task 5 = T1, Maze Task 6 = T6.
+
+Beberapa batasan wajib diingat saat mengutip angka Project 12. T5 (Maze Task 1) mencakup Launch Screen, Onboarding, dan Login sehingga 25/25 misclick serta durasi 33,2 dtk tidak sebanding dengan baseline. Log perangkat mencatat 3 Windows desktop (P01, P02, P07), 3 Android (P03, P06, P08), dan 2 iPad (P04, P05), di luar target ponsel 360-390 px. P03 menyebut kendala iPad di formulir, sedangkan Maze mencatat Android. Comprehension adalah penilaian analis atas jawaban verbatim. Sesi Banding Desain hanya data komparatif eksploratif dan tidak mengubah skor utama.
 
 ---
 
@@ -105,6 +112,7 @@ Dasar pemilihan: "Sisa Pertemuan" dan "Tiket Kelas" sama-sama dipahami 7 dari 8 
 
 Rata-rata tertimbang n = 47 menjadi **4,84/5**. Kalau T1 dipakai 4,6, hasilnya 4,82, jadi 4,6 salah.
 Sumber: `pengujianAwal.md` Tabel 3.2 (kecuali T6 = 4,9 per D4; tabel menulis 4,8).
+Catatan penomoran: T1-T6 di tabel ini mengikuti `pengujianAwal.md` (T1 Melihat kuota, T2 Top-up, T3 Riwayat, T4 Daftar kelas, T5 Jadwal yang dibooking, T6 Batalkan kelas). Baseline Project 03, Project 11, dan Project 12 memakai urutan berbeda: T1 Cek Jadwal, T2 Daftar Kelas, T3 Riwayat, T4 Top-up, T5 Lihat Tiket Kelas, T6 Batalkan Kelas.
 
 ### Pengujian baru (Maze, 8 partisipan)
 
@@ -162,6 +170,40 @@ Sumber: `temuan/Concept Test - Danta Yoga Studio (Jawaban) - Form Responses 1.cs
 
 **Temuan yang membalik ekspektasi:** replikasi soal "kuota" lama tidak mengulang temuan 87,5% salah arti. Pada sampel ini 7 dari 8 justru benar. Dicatat sebagai keterbatasan, karena sampel dan konteksnya berbeda dari sesi Maze.
 
+### Prototype testing Project 12 (Maze dan Google Form, 8 partisipan segar P01-P08)
+
+Sumber: `temuan/Project 12/`. Pengujian berlangsung 25-26 Desember 2026. Pembanding utama adalah baseline Project 03 n=8 (opinion 4,67/5, SUS 77,8), bukan angka Project 01.
+
+**SUS.** P01 87,5 - P02 100,0 - P03 85,0 - P04 100,0 - P05 87,5 - P06 82,5 - P07 87,5 - P08 65,0. Rata-rata **86,9** (Excellent), naik 9,1 poin dari 77,8. Sebanyak **7 dari 8** partisipan Excellent (>=80,3), tetapi **P08 65,0** masih Poor (<68) sehingga syarat guardrail "tanpa partisipan di bawah 68" belum terpenuhi.
+
+Penomoran task di tabel ini mengikuti baseline Project 03/Project 11; urutan eksekusi Maze Project 12 berbeda dan pemetaan lengkapnya ada di `project12.md`.
+
+| Task | Success | Opinion | Misclick gabungan | Durasi |
+|---|---|---|---|---|
+| T1 Cek Jadwal yang Sudah Dibooking | 100% | 5,00 | 13,3% (2/15) | 17,8 dtk |
+| T2 Daftar Kelas | 100% | 4,88 | 46,7% (28/60) | 32,7 dtk |
+| T3 Riwayat Transaksi | 100% | 4,88 | 50,6% (42/83) | 56,8 dtk |
+| T4 Top-up/Beli Tiket Kelas | 100% | 5,00 | 23,4% (18/77) | 41,2 dtk |
+| T5 Lihat Tiket Kelas | 100% | 4,88 | 37,3% (25/67) | 33,2 dtk |
+| T6 Batalkan Kelas | 100% | 4,75 | 28,6% (12/42) | 19,4 dtk |
+
+Rata-rata opinion scale **4,90/5**. Semua task berhasil 8/8, dengan 0 drop-off dan 0 give-up.
+
+**Yang memburuk, jangan disembunyikan:**
+- **T3 Riwayat memburuk tajam.** Misclick 24,1% menjadi **50,6%** dan durasi 30,1 menjadi **56,8 dtk**, meski success 100%.
+- **T2 Daftar Kelas membaik pada success (87,5% menjadi 100%) tetapi misclick naik 31,3% menjadi 46,7%** dan durasi 25,7 menjadi 32,7 dtk.
+- **T5 Lihat Tiket Kelas tidak sebanding langsung.** Seluruh 25/25 misclick terjadi sebelum Beranda dan 0 di Beranda, sehingga target <15% dan <15 dtk belum dapat dinilai.
+- T1 durasi naik dari 12,3 menjadi 17,8 dtk meski misclick turun 18,5% menjadi 13,3%.
+- Misclick T6 naik tipis 24,7% menjadi 28,6% karena P06 (11 dari 12 misclick), meski durasi turun 42,0 menjadi 19,4 dtk.
+
+**Yang membaik:** misclick T4 turun 35,5% menjadi **23,4%**, misclick T1 turun 18,5% menjadi 13,3%, dan seluruh task bebas dead-end.
+
+**Comprehension dan semantic differential.** "Tiket Kelas" 4/8 (50%) tepat dengan 0/8 salah arti kapasitas. "Sisa tempat: X orang" 6/8 (75%) tepat. Nasib tiket setelah batal 4/8 (50%) tepat. Aturan batal H-2 tidak diukur sebagai butir terpisah. Target 85% belum tercapai. Semantic differential menunjukkan pragmatik 6,12-6,62, hedonik 5,62-6,50, Inovatif Design 5,62, dan Ketertarikan 6,50. Skala tambahan menunjukkan yakin batal berhasil 4,50/5, tenang dan yakin 4,63/5, serta nyaman membaca teks 4,75/5.
+
+**Sesi Banding Desain.** Sebanyak 39/40 pilihan layar memilih prototipe baru (Beranda, Detail Kelas, Riwayat Transaksi, dan Top Up 8/8, Jadwal Saya 7/8 dengan P02 menjawab "Sama saja").
+
+**Label sisa yang masih muncul.** Label "Sisa tempat: 16 kursi" masih terekam sebagai elemen klik T2 (P05), dan butir opinion scale T5 masih memakai "kuota kelas". Keduanya bertentangan dengan D28.
+
 ---
 
 ## Status Project
@@ -179,6 +221,7 @@ Sumber: `temuan/Concept Test - Danta Yoga Studio (Jawaban) - Form Responses 1.cs
 | **09** Batasan Bisnis, Teknis & Desain | Selesai isi | B1-B3, T1-T3, D1-D3, 9 baris perubahan konsep, validasi selaras opportunity, tautan Figma | Kontribusi kosong, encoding cp1252, label mockup masih campur |
 | **10** Hero-Flow, Design Spec & Effort | Selesai isi | Hero-Flow Full App Flow (Happy Path), Design Specification 14 fitur (F01-F14), Perbandingan fitur ideal vs realistis, Ringkasan keputusan final + aksesibilitas | Kontribusi Joanne & Aruna sama-sama tertulis "Design Specification & Effort"; gambar hero flow belum disamakan microcopy-nya (D28) |
 | **11** Prototype Interaktif & Test Plan | Selesai isi | Prototype Interaktif 13 baris Hero-Flow/Fitur Kunci + tautan Figma node 1465-885, Perbandingan Fitur Kunci 13 baris, Checklist Kesiapan Prototype tercentang, Test Plan (Focus & Scope, Metode & Alat Ukur, Rencana Partisipan, Strategi Pengujian, Lingkungan Pengujian, tautan Maze + Google Form Usability Test & Sesi Banding), kontribusi 25% tiap anggota | Kolom Screenshot/Link Desain Lama dan Prototype Baru di md masih `_(menyusul)_` (25 gambar ada di docx), lembar panduan sesi banding desain menyusul |
+| **12** Prototype Test Report & Pitch Deck Presentation | Selesai isi, rapikan md | Laporan pengujian prototipe 8 partisipan segar P01-P08 (6 mahasiswa, 2 IRT, 0 remaja), Maze T1-T6, SUS, semantic differential, skala tambahan, comprehension verbatim, Sesi Banding Desain 39/40 pilih layar baru, Relevansi Temuan (3 baris), rekomendasi (4 baris), Draft Strategies, outline 14 slide, tautan Figma/Maze/Google Sheets/Canva slide deck/video Drive, kontribusi 4 anggota 25% | `project12.md` hasil ekspor docx: encoding cp1252, `?` pengganti `≥`, tabel berheader kosong, penomoran `1.` berulang, nomor partisipan 5 dobel, bagian awal menyebut 13 fitur (F01-F14 = 14), kode TM belum ada, bukti visual masih placeholder base64, PDF slide deck final belum ada di repo |
 
 ### Ringkasan isi tiap project
 
@@ -212,6 +255,8 @@ PD1 (fungsi inti sudah baik) **bukan** opportunity, melainkan guardrail: alur in
 
 **Project 11 - Prototype Interaktif & Test Plan.** Selesai isi. Prototype Interaktif memuat tabel 13 baris Hero-Flow Step / Fitur Kunci (Beranda & Kartu Hero Tiket Kelas sampai Bottom Sheet Konfirmasi Pembayaran & Unduh QR) dengan status Baru/Dimodifikasi/Dipertahankan dan alasan implementasi yang merujuk effort serta batasan B1-B3, T1-T3, D1-D3, dan guardrail PD1. Tautan Figma prototipe memakai node 1465-885. Perbandingan Fitur Kunci berisi 13 baris layar lama vs prototipe baru (kolom Screenshot/Link masih `_(menyusul)_`, gambar ada di docx). Checklist Kesiapan Prototype sudah tercentang semua. Test Plan memakai moderated usability testing via Maze dan Google Form: 8 partisipan segar (2 x 4 anggota, komposisi 6 mahasiswa + 2 IRT), task T1-T6 urutan baseline, alat ukur SUS (acuan baseline 77,8), semantic differential, comprehension check, pertanyaan terbuka, ditambah Sesi Banding Desain 10-15 menit setelah skor utama sebagai data komparatif eksploratif. Tautan Maze, Google Form Usability Test, dan Google Form Sesi Banding sudah tercantum. Kontribusi 25% tiap anggota: Rifky (Prototype Interaktif), Naufal (Test Plan), Aruna (Perbandingan Fitur Kunci), Joanne (Perubahan Utama dan Checklist).
 
+**Project 12 - Prototype Test Report & Pitch Deck Presentation.** Selesai isi. Laporan memuat hasil pengujian 8 partisipan segar P01-P08 pada 25-26 Desember 2026 dengan Maze T1-T6, Google Form SUS, semantic differential, tiga skala tambahan, comprehension check verbatim, pertanyaan terbuka, dan Sesi Banding Desain. Hasil utama: SUS 86,9 (Excellent, naik dari 77,8), success 100% di semua task tanpa dead-end, opinion 4,90 (naik dari 4,67), dan 39/40 pilihan layar memilih prototipe baru. Temuan yang memburuk: T3 misclick 50,6% dan durasi 56,8 dtk, T2 misclick 46,7% meski success 100%, P08 SUS 65 (Poor), T5 tidak sebanding karena mencakup onboarding/login, serta comprehension "Tiket Kelas" 4/8, "Sisa tempat" 6/8, dan nasib tiket 4/8. Bagian Pitch & Deck memuat Draft Strategies (Social Value, Technology, Enterprise) dan outline 14 slide. Tautan Figma, Maze, rekap Google Sheets (Usability Testing dan Sesi Banding), Canva slide deck, video pitch Google Drive, dan data mentah sudah tercantum; bukti visual berupa 4 gambar masih ditempel sebagai placeholder `data:image/png;base64...`. Kontribusi 25% tiap anggota: Rifky (Draft Pitch Deck), Naufal (hasil pengukuran, perbandingan, dan hasil ukuran tambahan), Aruna (Prototype Test Report dan Prosedur Pengujian), Joanne (Relevansi Temuan dan rekomendasi). Sisa: rapikan `project12.md` hasil ekspor docx, ganti placeholder bukti visual, unggah PDF slide deck final, dan sinkronkan docx.
+
 ---
 
 ## Partisipan
@@ -235,7 +280,9 @@ PD1 (fungsi inti sudah baik) **bukan** opportunity, melainkan guardrail: alur in
 
 **Concept test memakai partisipan segar** (kode P001-P008), bukan P1-P8. Alasan: P1-P8 sudah dikontaminasi penjelasan arti "kuota" di sesi sebelumnya. Pelaksanaan: 8 responden mengumpulkan jawaban, terdiri dari 6 mahasiswa dan 2 ibu rumah tangga (P002 dan P003). **Kuota remaja 16-18 tahun tidak terisi (0 responden)**, sehingga segmen itu tidak diklaim terwakili. Target 12-16 responden juga tidak tercapai.
 
-**Status pengguna baru vs lama tidak diukur** (tidak ada pertanyaannya di kuesioner). Jangan mengklaim pembagian itu sebagai temuan.
+**Prototype testing Project 12 memakai 8 partisipan segar** (kode P01-P08) pada 25-26 Desember 2026. Komposisi: 6 mahasiswa 18-23 tahun (P01, P03, P05, P06, P07, P08) dan 2 ibu rumah tangga 30-50 tahun (P02, P04), dengan 0 remaja. Sebanyak 4 pernah memakai aplikasi versi lama (P03, P05, P06, P07) dan 4 belum (P01, P02, P04, P08). Perangkat yang tercatat di Maze: 3 Windows desktop (P01, P02, P07), 3 Android (P03, P06, P08), dan 2 iPad (P04, P05). Transkrip tersedia untuk P01, P04, P05, P06, P07, dan P08. P02 dan P03 tidak memiliki transkrip. Kode dari Google Form dinormalkan ke P01-P08 (P3->P03, P4->P04, P005->P05, P006->P06, P7->P07, P8->P08).
+
+**Status pengguna baru vs lama tidak diukur pada pengujian baseline P1-P8** (tidak ada pertanyaannya di kuesioner). Jangan mengklaim pembagian itu sebagai temuan baseline. Untuk Project 12, pembagiannya sudah tercatat seperti pada paragraf di atas.
 
 **Peringatan D19:** transkrip P4, P7, P8 masih memuat **nama asli** responden, dan kolom Partisipan di `Hasil Kuisioner.csv` masih berbentuk "P1(Naufal)" dst. Anonimkan sebelum dokumen dikumpulkan.
 
@@ -288,7 +335,7 @@ Jangan dianggap sudah beres. Daftar lengkap ada di `catatan-perbaikan-project1-5
 | 27 | `project2.md`, `project3.md` | Penomoran list "1." berulang | Ganti jadi 1., 2., 3. |
 | 28 | Root | Belum ada `README.md` | Buat daftar file + status |
 | 29 | Root | Draft bercampur deliverable | Pindahkan ke `draft/` |
-### Project 07-11 (baru, Desember 2026)
+### Project 07-12 (baru, Desember 2026)
 
 | # | Lokasi | Masalah | Tindakan |
 |---|---|---|---|
@@ -304,6 +351,14 @@ Jangan dianggap sudah beres. Daftar lengkap ada di `catatan-perbaikan-project1-5
 | 40 | Frame Figma (halaman Bayar) | Label bank salah tulis: BNI tertulis "Bank Rakyat Indonesia" (temuan B2 Project 09) | Ganti menjadi "BNI" saja, lalu cek ulang seluruh daftar bank di kanal Virtual Account |
 | 41 | `project11.md` | Kolom Screenshot/Link Desain Lama dan Screenshot/Link Prototype Baru pada tabel Perbandingan Fitur Kunci masih `_(menyusul)_`, padahal docx Project 11 sudah memuat 25 gambar | Ekstrak gambar dari `source/Project 11 - Kulit Ayam Slebew.docx` ke `mockup/` lalu tautkan di md |
 | 42 | `project11.md` | Lembar panduan wawancara Sesi Banding Desain masih berstatus menyusul, padahal Maze dan dua Google Form sudah tertaut | Susun lembar panduan wawancara atau tautkan dokumennya |
+| 44 | `project12.md` | Bukti visual partisipan, lingkungan, dan sesi masih berupa placeholder `data:image/png;base64...` (4 gambar ada di `source/Project 12 - Kulit Ayam Slebew.docx`) | Ekstrak gambar dari docx ke `mockup/` atau unggah tautan, lalu ganti placeholder |
+| 45 | `project12.md` | Tautan slide deck baru berupa link Canva dan video pitch berupa folder Google Drive; berkas PDF slide deck final belum ada di repo | Unggah PDF slide deck final dan pastikan tautan video dapat diakses |
+| 46 | `project12.md` | Hasil ekspor docx belum rapi: encoding cp1252, `?` pengganti `≥`, tabel berheader kosong, penomoran `1.` berulang, dan nomor partisipan 1,2,3,5,5,6,7,8 | Rapikan atau ekspor ulang ke UTF-8, lalu samakan dengan docx |
+| 47 | Instrumen dan Figma Project 12 | Label "Sisa tempat: 16 kursi" masih muncul sebagai elemen klik T2 (P05) dan butir opinion scale T5 masih memakai "kuota kelas" | Ganti ke "Sisa tempat: X orang" dan "Tiket Kelas" sesuai D28 |
+| 48 | Data perangkat P03 | Formulir P03 menyebut kendala di iPad, sedangkan log Maze mencatat Android | Verifikasi ulang perangkat P03 sebelum mengutip temuan responsif tablet |
+| 49 | `project12.md` | Bagian awal menyebut "13 fitur prioritas", padahal Project 10/11 menetapkan 14 fitur F01-F14 (bagian Technology juga menulis 14 fitur) | Ganti menjadi 14 fitur prioritas F01-F14 |
+| 50 | `project12.md` | Kode TM-01 sampai TM-09 belum ada di versi terbaru; tabel Relevansi Temuan berisi 3 baris dan tabel Rekomendasi 4 baris tanpa kolom Kode Temuan | Terapkan ulang kode TM di Relevansi Temuan dan kolom Kode Temuan di Rekomendasi bila format itu masih dipakai |
+| 51 | `project12.md` | Beberapa salah ketik dan glitch ekspor docx: "Missclick", "P08(65) masih dibawah 68", "1. **Metrik...**" lalu "1. **Pencapaian...**" berulang | Perbaiki ejaan dan penomoran saat merapikan `project12.md` |
 
 ---
 
@@ -321,8 +376,9 @@ Jangan dianggap sudah beres. Daftar lengkap ada di `catatan-perbaikan-project1-5
 | File / Folder | Isi |
 |---|---|
 | `pengujianAwal.md` | Laporan UAT Week 13 (baseline Maze) |
-| `project1.md` - `project11.md` | Deliverable Project 01-11 |
+| `project1.md` - `project12.md` | Deliverable Project 01-12 |
 | `project11.md` | Project 11: Prototype Interaktif, Perbandingan Fitur Kunci, Checklist Kesiapan Prototype, Test Plan, dan kontribusi |
+| `project12.md` | Project 12: Prototype Test Report, perbandingan baseline, comprehension check, Sesi Banding Desain, rekomendasi, Draft Strategies, outline 14 slide, tautan Figma/Maze/Google Sheets/Canva slide deck/video Drive, 4 gambar bukti visual (placeholder base64), dan kontribusi 25% tiap anggota |
 | `mockup/Group/` | Foto grouping layar redesign untuk mengisi Perubahan Utama Project 11 (`Auth`, `Beli Tiket Kelas`, `Daftar Kelas Yoga`, `Essential`, `Launch Screen & On Boarding`) |
 | `mockup/hero-flow/` | 17 screenshot alur prototipe baru (Beranda sampai pembayaran) |
 | `mockup/redesign/` | Tangkapan layar State After Project 08 (PR01-PR04) |
@@ -346,7 +402,8 @@ Jangan dianggap sudah beres. Daftar lengkap ada di `catatan-perbaikan-project1-5
 | `simulasi-gform.html` | Mockup Google Form (referensi tampilan, bukan form final) |
 | `simulasi-sesi.html` | Visualisasi 5 adegan sesi |
 | `temuan/` | CSV Maze & kuesioner (n=8), 7 transkrip (P1 x2, P3-P8) |
-| `source/` | File `.docx` asli |
+| `temuan/Project 12/` | Data mentah Project 12: CSV Maze Task 1-6, CSV opinion scale, CSV Google Form Usability Test dan Sesi Banding Desain, pemetaan ID Maze, serta transkrip P01, P04, P05, P06, P07, dan P08 |
+| `source/` | File `.docx` asli, termasuk `Project 12 - Kulit Ayam Slebew.docx` (sumber ekspor `project12.md` terbaru; memuat 4 gambar bukti visual, tautan Canva slide deck, dan tautan video Drive) |
 | **`Gform/Code.gs`** | Skrip generator Google Form (8 bagian, 54 butir form) |
 | **`Gform/PANDUAN.md`** | Panduan menjalankan skrip Code.gs |
 | **`Gform/PEMETAAN-GAMBAR.md`** | 21 kunci gambar stimulus ke file di `stimulus/` |
@@ -384,4 +441,5 @@ Dua prinsip per opportunity. Judul memakai frasa pendek berbahasa Indonesia.
 7. **Project 03**: perbaiki gambar, referensi, tabel mapping T1-T6, dan catatan keterbatasan (D12, D17).
 8. **Project 01-02**: angka 4,6 ke 4,7, NIM, jadwal P6. **Project 04**: I2 ke PS1, PS4 ke JTBD #5.
 9. **Anonimkan nama responden** (D19) di `temuan/P4.txt`, `temuan/P7.txt`, `temuan/P8.txt`, dan `Hasil Kuisioner.csv`.
-10. **Project 12**: jalankan usability testing v2 memakai Test Plan Project 11 (Maze T1-T6, Google Form SUS/semantic differential/comprehension, Sesi Banding Desain) dengan 8 partisipan segar, lalu bandingkan dengan baseline 4,67/5, SUS 77,8, dan target Project 08.
+10. **Project 12**: rapikan `project12.md` hasil ekspor docx (UTF-8, `?` ke `≥`, tabel berheader kosong, penomoran `1.` berulang, "13 fitur" ke 14 fitur F01-F14, nomor partisipan P01-P08, kode TM bila masih dipakai), ganti 4 placeholder base64 bukti visual dengan gambar atau tautan, unggah PDF slide deck final (link Canva dan video Drive sudah tercantum), lalu sinkronkan `source/Project 12 - Kulit Ayam Slebew.docx`.
+11. **Tindak lanjut temuan Project 12**: perbaiki efisiensi T3 Riwayat dan T2 Daftar Kelas, evaluasi T5 dengan memisahkan onboarding dari Beranda, perkuat comprehension istilah dan konsekuensi pembatalan, tindak lanjuti P08 (SUS 65), uji ulang pada perangkat tablet dan ponsel target, verifikasi perangkat P03, serta bersihkan label "Sisa tempat: 16 kursi" dan "kuota kelas".

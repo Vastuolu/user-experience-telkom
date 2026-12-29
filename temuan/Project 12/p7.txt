@@ -1,0 +1,179 @@
+(Transcribed by TurboScribe. Go Unlimited to remove this message.)
+
+Oke, jadi seperti biasa ya geng, jadi seperti yang sebelumnya. Di sini paling kita bakal coba wawancara lagi. Mekanisme nya sama kayak sebelumnya.
+
+Nanti ada mains yang harus guidaisi sama Giform lah. Untuk usability testing sama eksplorasi aja sih sebenernya. Ya kurang lebih overall masih sama kayak sebelumnya gitu ya.
+
+Nah, paling biar cepat, biar nggak menyebar waktu guide-nya lebih lama. Kita bakal coba mulai dulu dari mains dulu gitu ya. Untuk link-nya aku share di chat ya, di meeting chat.
+
+Oke. Jadi bedanya apa sih sama yang sebelumnya gitu ya. Karena kan ini kedua kalinya kan ya kita wawancara seperti ini.
+
+Nah, jadi kalau yang sebelumnya itu kan masih tahap awal ya. Jadi dari desain yang memang mungkin belum sempurna, itu kan kemarin udah banyak beberapa, kurang lebih ada beberapa saran yang masuk gitu ya. Entah itu dari guida atau dari responden lain.
+
+Nah, di mains yang sekarang ini kita coba bikin yang versi lebih diperbaikinya gitu. Ya syukur-syukur nggak ada vulnerability lagi gitu ya di mains yang sekarang. Kayak gitu.
+
+Oke. Ya mungkin... Kenapa? Di screen sharing? Iya betul di screen sharing kayak biasa. Tapi sebenernya dari mainsnya juga udah support kok kalau mau lewat yang mainsnya.
+
+Tapi biar lebih aman mungkin double screen aja gitu. Jadi biar make sure. Ini aman kan ya tidak ganggu waktunya.
+
+Aman ya ampun. Aman-aman oke. Sepertinya ganggu gitu.
+
+Ini kan guida-guidanya sibuk juga kan. Udah, udah. Santai aja, santai.
+
+Oke, thank you. Aku senang membantu. Continue? Ya ini langsung continue aja.
+
+Kurang lebih sama kan ya. Ini penjelasannya kurang lebih sama. Apa itu dantai yoga? Nah mungkin... Kali yang gak ada notice juga mungkin ini ada perbedaan.
+
+Ada perubahan gitu ya sama desain yang lama gitu ya. Masih inget desain yang lama nggak? Masih lagi. Ini lucu lagi warnanya.
+
+Lucu ya? Namanya ini mirip sama temak rumahku. Kelihatan nggak sih? Oh iya, oh iya. Secara kebetulan sama gitu ya.
+
+Ya jadi untuk yang sekarang mungkin kita ada sedikit perubahan juga lah. Beberapa. Ini berdasarkan yang kemarin aja.
+
+Karena kemarin tuh ada masukan yang tampilannya kurang menarik kan ya. Nah pokoknya di yang sekarang ini kita coba improve lagi gitu tampilannya. Supaya lebih menarik.
+
+Ini kayak biasa mungkin buat langsung di continue. Nah ini di bagian hatikat kelas. Jadi... Buat ngeliat jumlah tiketnya Gaida tuh berapa gitu.
+
+Nggak apa-apa di continue aja. Ini emang... Mesti tuh emang agak lama sih dia boardingnya. Cuman secerita aku jelasin kalau yang lihat tiket kelas ini dia lebih ke arah dari awal gitu ya.
+
+Jadi dari awal ngebuka aplikasi. Makanya kita nampilin kayak onboarding gitu. Kece banget kan dia ilustrasinya.
+
+Ini beberapa kelebihan yang ada di data yoga lah. Kita notice di awal. Karena sebelumnya nggak ada kan ya.
+
+Ini boleh langsung masuk aja. Nah jadi nanti di bagian depan itu udah kelihatan ya. Tadi ada jumlah tiket kelas itu ada berapa gitu.
+
+Nah ini untuk yang bagian top up sama kayak kemarin. Jadi buat nambah jumlah tiketnya gitu. Tiket kelasnya.
+
+Tapi ini kayaknya lebih berat dari yang kemarin ya. Yang kemarin kayak gampang entah apa jaringan aku. Internet aku.
+
+Kalau Maze tuh biasanya tergantung jaringan sih. Karena dia cuma ngerender doang yang ada di figmanya gitu. Jadi emang tergantung sinyal sih biasanya.
+
+Untuk bagian beli tiket kelasnya. Mungkin bisa dicek. Ini ada beberapa tiketnya.
+
+Ini udah sedikit ditambahin juga lah desainnya. Pocket tracker ya. Eh bisa beli yang lain nggak? Boleh boleh yang mana aja.
+
+Oke disini untuk pembayarannya bebas mau pake apa. Pake Qlist boleh, mau pake bank juga bisa sih. Kalau mau coba undo QRnya juga dia ada.
+
+Nanti ada noticenya gitu. Bahwa QRnya udah keunduh. Ini kan simulasi doang sebenernya.
+
+Jadi anggaplah QRnya keunduh gitu. Lucu deh ininya. Oh kalau sekali beli itu dia 10 tiket.
+
+Kebetulan yang kita simulasikan seperti itu buat sekarang. Ini kalau misalnya pembayaran belum diterima. Tapi kalau udah nanti dia ada proses pembayaran.
+
+Baru pembayaran berhasil. Jadi memang sistemnya top up ya. Instead of beli satu kelas gitu.
+
+Iya betul. Di proses bisnisnya sih kemarin emang dia sistemnya kita beli tiketnya. Nanti tiket inilah yang digunakan untuk daftar kelasnya nanti.
+
+Dengan mengecek apakah itu akan dilakukan. Mengecek apakah. Rewayat transaksinya.
+
+Kan tadi kita udah sempat beli tiketnya. Nah sekarang dia itu disuruh buat liat rewayatnya. Ada nggak tadi pembayarannya masuk atau nggak gitu.
+
+Oke. Cuman ini asumsinya bukan kayak ini ya. Bukan kayak aplikasi padungnya.
+
+Jadi emang simulasi doang datanya juga. Yang penting goalsnya tertentu hilang. Lucu loh. 
+
+Aku suka warnanya. Burgundy. Burgundy ya.
+
+Iya juga ya. Maafkan ya jaringannya emang rada-rada. Ini kita nyantai aja kok sambil dilihat-lihat juga.
+
+Kira-kira udah enak dulu aplikasinya. Desainnya udah mudah digunakan atau nggak gitu. Ini daftar kelas.
+
+Ini bisa dilihat dulu detailnya baru nanti. Jadi sistemnya kita lihat dulu kelasnya. Daftar kelas ada apa aja.
+
+Lihat itu baru ke pembayarannya. Atau daftar kelasnya. Nah disini ada informasi kalau misalkan ketika kita daftar kelas.
+
+Kita ada jumlah tiket yang pakenya itu ada berapa. Disini juga ada ya sisa tiketnya berapa. Iya.
+
+Nah ini kalau misalkan dia udah berhasil daftar kelas bakal ada informasinya lah. Kalau kelasnya tuh udah di daftarin. Continue.
+
+Check jadwal. Check jadwal. Ini kan tadi kita udah daftar nih kelasnya.
+
+Nah sekarang kita lihat lagi jadwalnya. Kadang-kadang orang-orang suka lupa ya. Kita kemarin ininya kelasnya hari apa ya.
+
+Nah makanya ada bagian jadwal gitu. Oh ternyata di tanggal sekian tuh kita ada pembelian kelas untuk tanggal kapan. Flownya enak ya langsung sekali klik langsung kelihatan jadwalnya.
+
+Iya betul. Batalkan kelas. Kalau batalkan itu ada refund ini nggak? Ada refund tiketnya.
+
+Kebetulan sih kalau di dantai yoga tuh dia kalau dari website aslinya tuh nggak ada gitu. Jadi memang kita nggak merubah proses bisnisnya sih. Kita tetap ngikutin proses bisnis yang ada di tempat aslinya.
+
+Iya kebetulan kalau dantai yoga ini sebenarnya dia ini ya berdasarkan yang aslinya gitu. Jadi ada filmnya sebenarnya di Bandung kalau nggak ida tau. Oke.
+
+Jadi flow bisnisnya enak sih. Kalau dari yang kemarin kira-kira apa yang masih kurang Gaida? Atau apa yang udah bagus apa yang masih kurang gitu? Menurut Gaida sendiri deh. Minus-minusnya.
+
+Udah sih kata aku karena kan kalau kemarin kerasa apa ya first impression yang langsung ke notice tuh eh ini kayaknya bisa lebih ini lagi deh UI nya gitu kan. Sekarang kan udah dibenerin dan secara UI tadi kan ilustrasinya eye-catching, terus ikonnya juga apa namanya kebaca informasi-informasi di dalamnya juga oke. Jadi aku rasa menurut aku sih cukup ya ditambah flow bisnisnya pun nggak yang ngerepotin harus ke menu apa dulu baru kesini kesana kesini.
+
+Itu the point gitu flownya. Dari aku sih cukup keren. Tapi oke ya udah gak ada yang lagi.
+
+Nah sekarang paling kita bakal lanjut ke tahap kedua. Kalau Gaida buka maze lagi coba dibuka lagi maze-nya. Kita ada usability testing tuh.
+
+Nah ini nanti dua form ini boleh sambil Gaida isi juga gitu ya. Dibikin di tab baru aja terus coba diisi gitu. Oh itu ada spas itu.
+
+Ada tipo di bagian depan. Nah ini usability testingnya ya mungkin boleh diisi lah. Kalau ada yang mau ditanyain boleh.
+
+Misalnya ini maksudnya apa, ini maksudnya apa gitu. Ini apa sih kodenya? Untuk Gaida itu P7. Pernah apa belum pernah jatuhnya? Jatuhnya pernah berarti.
+
+Enggak, saya merasa tidak semuanya digunakan ya. Bantuan Pak Kanggut. Saya merasa tidak terlalu baik ya.
+
+Saya merasa ada terlalu banyak petik-petik. Kebanyakan orang ya. Sangat menakutkan.
+
+Enggak. Saya merasa iya. Saya pandang saja banyak.
+
+Perulitan sederhana. Kejelasan. Tokis.
+
+Tertarikan. Kesan. Ini emang lumayan banyak sih G-Problem.
+
+Biasa ya. Warung-warung begini. Ya, begitulah.
+
+Tes mana? Enggak ada kok. Ini akan membatas tersebut semuanya. Tiga.
+
+Empat. Tiga lagi. Oke.
+
+Satu lagi ya? Satu. Oke, sudah ya. Nah, sisa yang... Ya, yang terakhir. 
+
+Yang ketiga. Ya. Nah, ini kurang lebih kita ngebandingin sama yang sebelumnya saja sih sebenarnya.
+
+Dari kan... Ya, yang Leda tahu sebelumnya kan emang banyak yang diubahkan ya. Dari yang sebelumnya. Itu kelihatanlah di layar Belanda saja sudah... Sudah beda banget.
+
+Sudah beda banget gitu. Ini kalau yang desain baru emang jadi agak lebih banyak sih. Karena emang tadi ya, ada ketika... Jadi ada tambahan informasi lah.
+
+Ketika numpunya gimana, ketika undo gambar, segala macem gitu. Oke. Oke.
+
+Sip, sudah selesai ya tiga-tiga ini ya. Ya. Nah, dari Gaida sendiri mungkin ada catatan gitu sama yang sekarang.
+
+Yang lainnya kan tadi, dari Gaida sendiri kan ada beberapa catatan ya di awal. Kayak misalkan kalau yang sekarang desainnya lebih menarik misalkan. Atau lebih mudah dipakai.
+
+Selain itu ada lagi nggak? Kalau dari Gaida gitu. Dari aku nggak ada sih. Lebih ke UI-nya kerasa banyak.
+
+Karena kalau misalnya yang kemarin tuh agak bikin agak mikir gitu loh. Oke, karena kayak kerasanya nggak predictable gitu kalau yang tadi. Karena udah secara UI udah lebih rapi.
+
+Menurut aku jadi gampang ditebak abis ini harus obatin apa. Abis ini harus lihat icon apa. Harus lihat informasi apa.
+
+Dan secara informasi karena ada lebih banyak icon yang di sekarang tuh. Jadinya lebih visual aja sih informasinya. Lebih kayak, oh iya ini jadwalnya disini, jamnya disini.
+
+Kalau yang kemarin kan mostly ada sih ya icon. Cuma textnya kerasanya lebih banyak gitu. Kalau di mata aku ya gimana nih jelasinnya.
+
+Kerasa lihat text gitu. Kalau yang sekarang tuh kayak, oh ada icon-iconnya. Jadi memang memudahkan untuk dibaca.
+
+Memudahkan untuk, oh nextnya kemana gitu. Gitu sih. Oke.
+
+Nah, mungkin di yang sebelumnya kan Gayda sempat notice ya. Kalau misalkan, karena kita ini kan targetnya mulai dari remaja sampai ibu-ibu ya. Nah, kemarin kan Gayda sempat notice tuh.
+
+Oh kayaknya ini kalau dipakai mamah kamu misalkan. Kayaknya kurang-kurang friendly nih. Atau misalkan susah dipakai.
+
+Nah kalau yang sekarang kira-kira gimana menurut Gayda? Menurut aku yang sekarang akan lebih mudah. Karena itu tadi pertama predictable ya. Jadi dia pun aku rasa kalau misalnya mamah aku ya gitu.
+
+Kayaknya dia bakalan lebih ganteng deh untuk check out-check outnya. Karena kayak, apa namanya. Kalau yang kemarin tuh kerasanya lebih rumit karena itu tadi terlalu tekstok gitu.
+
+Jadi kalau misalnya, ya apalagi kan orang tua mah kadang kalau misalnya ngeliat aplikasinya. Males sih gitu bacanya. Ini kan dibantu sama icon kalau yang bad-bad.
+
+Jadi bakalan lebih mudah yang sekarang menurut aku. Oke. Ini aku sambil catat juga ya catatan tadi.
+
+Oke. Paling kalau dari itu, kalau dari aku sebenarnya cukup yang tadi aja. Jadi udah maze.
+
+Ya kurang lebih sama kayak kemarin. Cuma mungkin yang sekarang lebih simple. Terutama gift forfeit kalau yang kemarin kan panjang banget ya.
+
+Jadi sekarang ini kita bikin lebih simple lah to the point. Gitu oke. Paling dari aku sekian.
+
+Kita stop recording dulu ntar.
+
+(Transcribed by TurboScribe. Go Unlimited to remove this message.)
