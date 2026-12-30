@@ -30,8 +30,8 @@
   },
   "segmented": [
     {
-      "file": "group-auth/layar-01.png",
-      "judul": "Auth layar 1",
+      "file": "masuk-dulu-yuk.png",
+      "judul": "Halaman masuk Masuk Dulu, Yuk!",
       "source": "mockup/Group\\Auth.png",
       "source_bbox_px": [
         124,
@@ -49,8 +49,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-auth/layar-02.png",
-      "judul": "Auth layar 2",
+      "file": "buat-akunmu.png",
+      "judul": "Halaman pendaftaran Buat Akunmu!",
       "source": "mockup/Group\\Auth.png",
       "source_bbox_px": [
         564,
@@ -68,8 +68,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-auth/layar-03.png",
-      "judul": "Auth layar 3",
+      "file": "lupa-password-kirim-otp.png",
+      "judul": "Halaman Lupa Password dengan kirim kode OTP",
       "source": "mockup/Group\\Auth.png",
       "source_bbox_px": [
         1004,
@@ -87,8 +87,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-auth/layar-04.png",
-      "judul": "Auth layar 4",
+      "file": "verifikasi-kode-otp.png",
+      "judul": "Halaman Verifikasi Masukkan Kode OTP",
       "source": "mockup/Group\\Auth.png",
       "source_bbox_px": [
         1444,
@@ -106,8 +106,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-auth/layar-05.png",
-      "judul": "Auth layar 5",
+      "file": "buat-password-baru.png",
+      "judul": "Halaman Reset Password Buat Password Baru",
       "source": "mockup/Group\\Auth.png",
       "source_bbox_px": [
         1884,
@@ -125,8 +125,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-auth/layar-06.png",
-      "judul": "Auth layar 6",
+      "file": "ubah-password.png",
+      "judul": "Halaman Ubah Password dengan kirim kode OTP",
       "source": "mockup/Group\\Auth.png",
       "source_bbox_px": [
         1004,
@@ -163,8 +163,8 @@
       "dipakai_di": "Slide 13"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-02.png",
-      "judul": "Beli Tiket Kelas layar 2",
+      "file": "kode-qr-berhasil-diunduh.png",
+      "judul": "Halaman Bayar dengan sheet Kode QR Berhasil Diunduh",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         606,
@@ -182,8 +182,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-03.png",
-      "judul": "Beli Tiket Kelas layar 3",
+      "file": "pembayaran-belum-diterima-sheet.png",
+      "judul": "Halaman Bayar dengan sheet Pembayaran Belum Diterima dan sisa waktu pembayaran",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         1088,
@@ -220,8 +220,8 @@
       "dipakai_di": "Slide 9"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-05.png",
-      "judul": "Beli Tiket Kelas layar 5",
+      "file": "pembayaran-belum-diterima-cek-lagi.png",
+      "judul": "Halaman Pembayaran Belum Diterima dengan tombol Cek Lagi dan Kembali ke Pembayaran",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         2517,
@@ -239,8 +239,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-06.png",
-      "judul": "Beli Tiket Kelas layar 6",
+      "file": "memproses-pembayaran-sheet.png",
+      "judul": "Bottom sheet Memproses Pembayaran dengan indikator putar",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         2068,
@@ -258,8 +258,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-07.png",
-      "judul": "Beli Tiket Kelas layar 7",
+      "file": "bayar-tiket-metode-bank-mandiri.png",
+      "judul": "Halaman Bayar Tiketmu dengan metode Bank Mandiri terpilih",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         124,
@@ -277,8 +277,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-08.png",
-      "judul": "Beli Tiket Kelas layar 8",
+      "file": "bayar-tiket-metode-bank-rakyat-indonesia.png",
+      "judul": "Halaman Bayar Tiketmu dengan metode Bank Rakyat Indonesia terpilih",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         606,
@@ -296,8 +296,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-09.png",
-      "judul": "Beli Tiket Kelas layar 9",
+      "file": "bayar-tiket-metode-bank-negara-indonesia.png",
+      "judul": "Halaman Bayar Tiketmu dengan metode Bank Negara Indonesia terpilih",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         1088,
@@ -315,8 +315,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-10.png",
-      "judul": "Beli Tiket Kelas layar 10",
+      "file": "bayar-tiket-metode-bank-central-asia.png",
+      "judul": "Halaman Bayar Tiketmu dengan metode Bank Central Asia terpilih",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         1570,
@@ -334,8 +334,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-11.png",
-      "judul": "Beli Tiket Kelas layar 11",
+      "file": "bayar-tiket-metode-qris.png",
+      "judul": "Halaman Bayar Tiketmu dengan metode QRIS terpilih",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         2052,
@@ -353,8 +353,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-12.png",
-      "judul": "Beli Tiket Kelas layar 12",
+      "file": "bayar-mandiri-virtual-account.png",
+      "judul": "Halaman Bayar Mandiri Virtual Account dengan nomor VA dan rincian transaksi",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         124,
@@ -372,8 +372,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-13.png",
-      "judul": "Beli Tiket Kelas layar 13",
+      "file": "bayar-bri-virtual-account.png",
+      "judul": "Halaman Bayar BRI Virtual Account dengan nomor VA dan rincian transaksi",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         606,
@@ -391,8 +391,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-14.png",
-      "judul": "Beli Tiket Kelas layar 14",
+      "file": "bayar-bni-virtual-account.png",
+      "judul": "Halaman Bayar BNI Virtual Account dengan nomor VA dan rincian transaksi",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         1088,
@@ -410,8 +410,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-15.png",
-      "judul": "Beli Tiket Kelas layar 15",
+      "file": "bayar-bca-virtual-account.png",
+      "judul": "Halaman Bayar BCA Virtual Account dengan nomor VA dan rincian transaksi",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         1570,
@@ -429,8 +429,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-16.png",
-      "judul": "Beli Tiket Kelas layar 16",
+      "file": "bayar-qris-kode-qr.png",
+      "judul": "Halaman Bayar QRIS dengan kode QR dan tombol Unduh QR serta Cek Status",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         2052,
@@ -448,8 +448,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-17.png",
-      "judul": "Beli Tiket Kelas layar 17",
+      "file": "pembayaran-berhasil-daftarkan-kelas.png",
+      "judul": "Halaman Pembayaran Berhasil dengan tombol Daftarkan Kelas dan Lihat Riwayat Pembelian",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         124,
@@ -467,8 +467,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-18.png",
-      "judul": "Beli Tiket Kelas layar 18",
+      "file": "pembayaran-berhasil-varian-1.png",
+      "judul": "Halaman Pembayaran Berhasil varian 1",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         626,
@@ -486,8 +486,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-19.png",
-      "judul": "Beli Tiket Kelas layar 19",
+      "file": "pembayaran-berhasil-varian-2.png",
+      "judul": "Halaman Pembayaran Berhasil varian 2",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         1088,
@@ -505,8 +505,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-20.png",
-      "judul": "Beli Tiket Kelas layar 20",
+      "file": "pembayaran-berhasil-varian-3.png",
+      "judul": "Halaman Pembayaran Berhasil varian 3",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         1570,
@@ -524,8 +524,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-beli-tiket-kelas/layar-21.png",
-      "judul": "Beli Tiket Kelas layar 21",
+      "file": "pembayaran-berhasil-varian-4.png",
+      "judul": "Halaman Pembayaran Berhasil varian 4",
       "source": "mockup/Group\\Beli Tiket Kelas.png",
       "source_bbox_px": [
         2052,
@@ -543,8 +543,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-daftar-kelas-yoga/layar-01.png",
-      "judul": "Daftar Kelas Yoga layar 1",
+      "file": "daftar-kelas-cari-kelasmu.png",
+      "judul": "Daftar Kelas Cari Kelasmu dengan filter jenis yoga dan tanggal",
       "source": "mockup/Group\\Daftar Kelas Yoga.png",
       "source_bbox_px": [
         124,
@@ -600,8 +600,8 @@
       "dipakai_di": "Slide 9"
     },
     {
-      "file": "group-daftar-kelas-yoga/layar-04.png",
-      "judul": "Daftar Kelas Yoga layar 4",
+      "file": "detail-kelas-hatha-yoga-batalkan-kelas.png",
+      "judul": "Detail Kelas Hatha Yoga dengan 1 Tiket dan tombol Batalkan Kelas",
       "source": "mockup/Group\\Daftar Kelas Yoga.png",
       "source_bbox_px": [
         1438,
@@ -619,8 +619,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-daftar-kelas-yoga/layar-05.png",
-      "judul": "Daftar Kelas Yoga layar 5",
+      "file": "detail-kelas-hatha-yoga-tiket-habis.png",
+      "judul": "Detail Kelas Hatha Yoga dengan tombol Penuh saat Tiket Kelas habis",
       "source": "mockup/Group\\Daftar Kelas Yoga.png",
       "source_bbox_px": [
         560,
@@ -676,8 +676,8 @@
       "dipakai_di": "Slide 1, 10, 13"
     },
     {
-      "file": "group-essential/layar-03.png",
-      "judul": "Essential layar 3",
+      "file": "riwayat-transaksi-pending.png",
+      "judul": "Riwayat Transaksi tab Pending dengan pembayaran menunggu",
       "source": "mockup/Group\\Essential.png",
       "source_bbox_px": [
         1239,
@@ -714,8 +714,8 @@
       "dipakai_di": "Slide 10, 13"
     },
     {
-      "file": "group-essential/layar-05.png",
-      "judul": "Essential layar 5",
+      "file": "profil-pengguna-15-tiket.png",
+      "judul": "Halaman Profil dengan 15 Tiket Kelas",
       "source": "mockup/Group\\Essential.png",
       "source_bbox_px": [
         2262,
@@ -733,8 +733,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-essential/layar-06.png",
-      "judul": "Essential layar 6",
+      "file": "edit-profil.png",
+      "judul": "Halaman Edit Profil",
       "source": "mockup/Group\\Essential.png",
       "source_bbox_px": [
         2702,
@@ -752,8 +752,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-essential/layar-07.png",
-      "judul": "Essential layar 7",
+      "file": "syarat-dan-ketentuan.png",
+      "judul": "Halaman Syarat dan Ketentuan",
       "source": "mockup/Group\\Essential.png",
       "source_bbox_px": [
         3164,
@@ -790,8 +790,8 @@
       "dipakai_di": "Slide 9"
     },
     {
-      "file": "group-essential/layar-09.png",
-      "judul": "Essential layar 9",
+      "file": "hubungi-kami.png",
+      "judul": "Halaman Hubungi Kami dengan kontak dan lokasi studio",
       "source": "mockup/Group\\Essential.png",
       "source_bbox_px": [
         4044,
@@ -828,8 +828,8 @@
       "dipakai_di": "Slide 13"
     },
     {
-      "file": "group-essential/layar-11.png",
-      "judul": "Essential layar 11",
+      "file": "beranda-belum-punya-tiket-kelas.png",
+      "judul": "Beranda dengan ajakan memiliki Tiket Kelas",
       "source": "mockup/Group\\Essential.png",
       "source_bbox_px": [
         124,
@@ -847,8 +847,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-essential/layar-12.png",
-      "judul": "Essential layar 12",
+      "file": "notifikasi-pengingat-dan-pembayaran.png",
+      "judul": "Halaman Notifikasi dengan pengingat kelas dan status pembayaran",
       "source": "mockup/Group\\Essential.png",
       "source_bbox_px": [
         621,
@@ -866,8 +866,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-essential/layar-13.png",
-      "judul": "Essential layar 13",
+      "file": "pembayaran-berhasil-unduh-bukti.png",
+      "judul": "Halaman Pembayaran Berhasil dengan tombol Unduh Bukti dan Kembali ke Riwayat",
       "source": "mockup/Group\\Essential.png",
       "source_bbox_px": [
         1679,
@@ -885,8 +885,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-essential/layar-14.png",
-      "judul": "Essential layar 14",
+      "file": "bottom-sheet-konfirmasi-batalkan-kelas.png",
+      "judul": "Bottom sheet konfirmasi pembatalan kelas Weekend Fun Flow",
       "source": "mockup/Group\\Essential.png",
       "source_bbox_px": [
         4486,
@@ -904,8 +904,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-essential/layar-15.png",
-      "judul": "Essential layar 15",
+      "file": "riwayat-kelas-kosong.png",
+      "judul": "Riwayat Transaksi tab Kelas Didaftar keadaan kosong",
       "source": "mockup/Group\\Essential.png",
       "source_bbox_px": [
         1239,
@@ -923,8 +923,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-essential/layar-16.png",
-      "judul": "Essential layar 16",
+      "file": "bottom-sheet-bukti-pembayaran-diunduh.png",
+      "judul": "Bottom sheet Bukti Pembayaran Diunduh",
       "source": "mockup/Group\\Essential.png",
       "source_bbox_px": [
         2119,
@@ -942,8 +942,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-essential/layar-17.png",
-      "judul": "Essential layar 17",
+      "file": "bottom-sheet-kelas-dibatalkan.png",
+      "judul": "Bottom sheet Kelas Weekend Fun Flow Dibatalkan dengan 16 Tiket Kelas",
       "source": "mockup/Group\\Essential.png",
       "source_bbox_px": [
         4486,
@@ -961,8 +961,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-essential/layar-18.png",
-      "judul": "Essential layar 18",
+      "file": "riwayat-tiket-kosong.png",
+      "judul": "Riwayat Transaksi tab Pembelian Tiket keadaan kosong",
       "source": "mockup/Group\\Essential.png",
       "source_bbox_px": [
         1679,
@@ -1018,8 +1018,8 @@
       "dipakai_di": "Slide 9"
     },
     {
-      "file": "group-launch-on-boarding/layar-01.png",
-      "judul": "Launch Screen & On Boarding layar 1",
+      "file": "launch-screen-logo-danta.png",
+      "judul": "Launch Screen dengan logo Danta Yoga Studio",
       "source": "mockup/Group\\Launch Screen & On Boarding.png",
       "source_bbox_px": [
         124,
@@ -1037,8 +1037,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-launch-on-boarding/layar-02.png",
-      "judul": "Launch Screen & On Boarding layar 2",
+      "file": "onboarding-cari-kelas-favoritmu.png",
+      "judul": "Onboarding Cari Kelas Favoritmu",
       "source": "mockup/Group\\Launch Screen & On Boarding.png",
       "source_bbox_px": [
         574,
@@ -1056,8 +1056,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-launch-on-boarding/layar-03.png",
-      "judul": "Launch Screen & On Boarding layar 3",
+      "file": "onboarding-bayar-praktis.png",
+      "judul": "Onboarding Bayar Praktis",
       "source": "mockup/Group\\Launch Screen & On Boarding.png",
       "source_bbox_px": [
         1014,
@@ -1075,8 +1075,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-launch-on-boarding/layar-04.png",
-      "judul": "Launch Screen & On Boarding layar 4",
+      "file": "onboarding-mulai-dengan-kami.png",
+      "judul": "Onboarding Mulai Dengan Kami",
       "source": "mockup/Group\\Launch Screen & On Boarding.png",
       "source_bbox_px": [
         1454,
@@ -1094,8 +1094,8 @@
       "dipakai_di": "Arsip pemisahan lengkap"
     },
     {
-      "file": "group-launch-on-boarding/layar-05.png",
-      "judul": "Launch Screen & On Boarding layar 5",
+      "file": "welcome-masuk-daftar-akun-baru.png",
+      "judul": "Halaman selamat datang dengan tombol Masuk dan Daftar Akun Baru",
       "source": "mockup/Group\\Launch Screen & On Boarding.png",
       "source_bbox_px": [
         1904,
