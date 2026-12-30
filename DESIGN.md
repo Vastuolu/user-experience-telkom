@@ -104,14 +104,9 @@ Semua gambar raster berasal dari aset laporan dan prototipe milik tim. Tidak ada
 
 | Berkas | Sumber | Dipakai di |
 |---|---|---|
-| `mockup/segmented/group-essential/beranda-enam-tiket-kelas.png` | Potongan `mockup/Group/Essential.png`, bbox 566, 91, 968, 967 | Slide 01 |
-| `mockup/segmented/state-after-project-08/pr02-*.png` | Potongan `mockup/redesign/State After - Project 08 (PR01-PR04).png` | Slide 09 |
-| `mockup/segmented/state-after-project-08/pr03-*.png` | Potongan `mockup/redesign/State After - Project 08 (PR01-PR04).png` | Slide 09 |
-| `mockup/hero-flow/01-beranda.png` | Screenshot prototipe hi-fi Project 11-12 | Slide 10, 13 |
-| `mockup/hero-flow/03-detail-kelas.png` | Screenshot prototipe hi-fi Project 11-12 | Slide 10, 13 |
-| `mockup/hero-flow/14-riwayat.png` | Screenshot prototipe hi-fi Project 11-12 | Slide 10, 13 |
-| `mockup/hero-flow/06-jadwal-saya.png` | Screenshot prototipe hi-fi Project 11-12 | Slide 13 |
-| `mockup/hero-flow/09-topup-paket.png` | Screenshot prototipe hi-fi Project 11-12 | Slide 13 |
+| `mockup/segmented/group-essential/*.png` | Potongan `mockup/Group/Essential.png` | Slide 01, 09, 10, 13 |
+| `mockup/segmented/group-daftar-kelas-yoga/*.png` | Potongan `mockup/Group/Daftar Kelas Yoga.png` | Slide 09, 10, 13 |
+| `mockup/segmented/group-beli-tiket-kelas/*.png` | Potongan `mockup/Group/Beli Tiket Kelas.png` | Slide 09, 13 |
 | `mockup/design-explanation-report/image2.png` | Diagram PRInCiPleS laporan | Slide 08 |
 | `mockup/design-explanation-report/image21.png` | Tangkapan layar Beranda desain lama | Slide 10 |
 | `mockup/design-explanation-report/image27.png` | Tangkapan layar Detail Kelas desain lama | Slide 10 |

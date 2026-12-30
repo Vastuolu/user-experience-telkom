@@ -614,28 +614,33 @@ add_text(s, 128, 576, 984, 170, [
       R(" polkadot dihapus, blush #FBF0F4, hero deep rose #9E2A55, kontras minimal 4,5:1."),
       size=10, color=BODY, line=1.38)
 ])
-SEG08 = os.path.join(MOCK, "segmented", "state-after-project-08")
+from PIL import Image
+SEG = os.path.join(MOCK, "segmented")
 trio_groups = [
     (180, [
-        ("pr02-coachmark-tiket-kelas.png", "Coachmark"),
-        ("pr02-bottom-sheet-apa-itu-tiket-kelas.png", "Bottom sheet"),
-        ("pr02-pusat-bantuan-aturan-tiket.png", "Pusat Bantuan"),
+        ("group-essential/beranda-coachmark-sisa-tiket.png", "Coachmark", 310),
+        ("group-essential/bottom-sheet-apa-itu-tiket-kelas.png", "Bottom sheet", 180),
+        ("group-essential/pusat-bantuan-aturan-tiket.png", "Pusat Bantuan", 310),
     ], "PR02 Tiket Kelas Dijelaskan Berlapis: coachmark, bottom sheet, dan Pusat Bantuan."),
     (572, [
-        ("pr03-jadwal-saya-empty-state.png", "Empty state"),
-        ("pr03-bayar-qris-memproses.png", "Bayar memproses"),
-        ("pr03-kelas-berhasil-didaftarkan.png", "Berhasil daftar"),
+        ("group-essential/jadwal-saya-kosong.png", "Empty state", 310),
+        ("group-beli-tiket-kelas/memproses-pembayaran.png", "Bayar memproses", 310),
+        ("group-daftar-kelas-yoga/kelas-berhasil-didaftarkan.png", "Berhasil daftar", 310),
     ], "PR03 Pink Bertingkat Bersih: empty state Jadwal Saya, pembayaran memproses, dan layar Kelas Berhasil Didaftarkan."),
 ]
 for gy, items, gcap in trio_groups:
-    iw = 310 * 360.0 / 800.0
     gap = 18
-    x0 = 1505 - (3 * iw + 2 * gap) / 2.0
-    for i, (fn, cap) in enumerate(items):
-        px = x0 + i * (iw + gap)
-        s.shapes.add_picture(os.path.join(SEG08, fn), I(px), I(gy), I(iw), I(310))
+    sizes = []
+    for fn, cap, h in items:
+        w, ph = Image.open(os.path.join(SEG, fn)).size
+        sizes.append((h * w / ph, h))
+    total_w = sum(w for w, h in sizes) + gap * 2
+    px = 1505 - total_w / 2.0
+    for i, ((fn, cap, h), (iw, ih)) in enumerate(zip(items, sizes)):
+        s.shapes.add_picture(os.path.join(SEG, fn), I(px), I(gy + 310 - ih), I(iw), I(ih))
         add_text(s, px - 20, gy + 314, iw + 40, 24,
                  [P(R(cap, size=8.5, bold=True, color=BODY), align=PP_ALIGN.CENTER)])
+        px += iw + gap
     add_text(s, 1190, gy + 344, 630, 34,
              [P(R(gcap, size=9, color=MUTED), align=PP_ALIGN.CENTER, line=1.2)])
 footer(s, 9, "Results")
@@ -646,9 +651,9 @@ footer(s, 9, "Results")
 s = new_slide()
 title(s, [("Prototipe baru: alur inti tetap, ", False), ("lima perubahan terlihat", True)])
 pairs = [
-    ("Beranda", "design-explanation-report/image21.png", "hero-flow/01-beranda.png"),
-    ("Detail Kelas", "design-explanation-report/image27.png", "hero-flow/03-detail-kelas.png"),
-    ("Riwayat", "design-explanation-report/image34.png", "hero-flow/14-riwayat.png"),
+    ("Beranda", "design-explanation-report/image21.png", "segmented/group-essential/beranda-enam-tiket-kelas.png"),
+    ("Detail Kelas", "design-explanation-report/image27.png", "segmented/group-daftar-kelas-yoga/detail-kelas-hatha-yoga.png"),
+    ("Riwayat", "design-explanation-report/image34.png", "segmented/group-essential/riwayat-pembelian-tiket.png"),
 ]
 from PIL import Image
 for i, (label, oldp, newp) in enumerate(pairs):
@@ -827,11 +832,11 @@ add_text(s, 100, 832, 360, 100, [
         size=9, color=BODY), line=1.35)
 ])
 banding_shots = [
-    ("hero-flow/01-beranda.png", "Beranda"),
-    ("hero-flow/03-detail-kelas.png", "Detail Kelas"),
-    ("hero-flow/14-riwayat.png", "Riwayat"),
-    ("hero-flow/06-jadwal-saya.png", "Jadwal Saya"),
-    ("hero-flow/09-topup-paket.png", "Top Up"),
+    ("segmented/group-essential/beranda-enam-tiket-kelas.png", "Beranda"),
+    ("segmented/group-daftar-kelas-yoga/detail-kelas-hatha-yoga.png", "Detail Kelas"),
+    ("segmented/group-essential/riwayat-pembelian-tiket.png", "Riwayat"),
+    ("segmented/group-essential/jadwal-saya-terisi.png", "Jadwal Saya"),
+    ("segmented/group-beli-tiket-kelas/beli-tiket-kelas-paket.png", "Top Up"),
 ]
 for i, (rel, cap) in enumerate(banding_shots):
     ix = 500 + i * (72 + 30)
