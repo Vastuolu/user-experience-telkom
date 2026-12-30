@@ -1,0 +1,138 @@
+{
+  "catatan": "Potongan layar prototipe Danta Yoga Studio yang dipakai deck presentasi. Koordinat bbox mengacu pada berkas sumber di field source. Alpha dipertahankan.",
+  "segmented": [
+    {
+      "file": "group-essential/beranda-enam-tiket-kelas.png",
+      "judul": "Beranda prototipe hi-fi dengan kartu 6 Tiket Kelas",
+      "source": "mockup/Group/Essential.png",
+      "source_bbox_px": [
+        566,
+        91,
+        968,
+        967
+      ],
+      "bbox_format": "[x0, y0, x1, y1] piksel dari pojok kiri atas sumber",
+      "size_px": [
+        402,
+        876
+      ],
+      "mode": "RGBA",
+      "sha256": "c77c3c45326b16dba31a0c5d2f131a2ba54c902e6b43f8b910048e8e0dd05e68",
+      "dipakai_di": "Layar sampul (slide 1) HTML dan PPTX"
+    },
+    {
+      "file": "state-after-project-08/pr02-coachmark-tiket-kelas.png",
+      "judul": "Coachmark Sisa Tiket Kelas kamu selalu ada di sini di Beranda",
+      "source": "mockup/redesign/State After - Project 08 (PR01-PR04).png",
+      "source_bbox_px": [
+        1340,
+        1080,
+        1700,
+        1880
+      ],
+      "bbox_format": "[x0, y0, x1, y1] piksel dari pojok kiri atas sumber",
+      "size_px": [
+        360,
+        800
+      ],
+      "mode": "RGBA",
+      "sha256": "79e5d34b0845cd5172d05ab11b7e1e23148bc5bbccf31ee07ebf9bc235670278",
+      "dipakai_di": "Slide 9 HTML dan PPTX, kelompok PR02"
+    },
+    {
+      "file": "state-after-project-08/pr02-bottom-sheet-apa-itu-tiket-kelas.png",
+      "judul": "Bottom sheet Apa itu Tiket Kelas",
+      "source": "mockup/redesign/State After - Project 08 (PR01-PR04).png",
+      "source_bbox_px": [
+        920,
+        1080,
+        1280,
+        1880
+      ],
+      "bbox_format": "[x0, y0, x1, y1] piksel dari pojok kiri atas sumber",
+      "size_px": [
+        360,
+        800
+      ],
+      "mode": "RGBA",
+      "sha256": "ab3b9d9abf3d4f5c3b98c376e0037b9b1135f25139cdda85093e0b10a950fe17",
+      "dipakai_di": "Slide 9 HTML dan PPTX, kelompok PR02"
+    },
+    {
+      "file": "state-after-project-08/pr02-pusat-bantuan-aturan-tiket.png",
+      "judul": "Pusat Bantuan dengan Aturan Tiket, Aturan Sisa Tempat, dan Aturan Batal",
+      "source": "mockup/redesign/State After - Project 08 (PR01-PR04).png",
+      "source_bbox_px": [
+        1760,
+        1080,
+        2120,
+        1880
+      ],
+      "bbox_format": "[x0, y0, x1, y1] piksel dari pojok kiri atas sumber",
+      "size_px": [
+        360,
+        800
+      ],
+      "mode": "RGBA",
+      "sha256": "a5d125608dcd10ede2392dc599373eee3eb9ce8970940d3a3a1c63d32803a322",
+      "dipakai_di": "Slide 9 HTML dan PPTX, kelompok PR02"
+    },
+    {
+      "file": "state-after-project-08/pr03-jadwal-saya-empty-state.png",
+      "judul": "Jadwal Saya keadaan kosong dengan ilustrasi garis",
+      "source": "mockup/redesign/State After - Project 08 (PR01-PR04).png",
+      "source_bbox_px": [
+        905,
+        2235,
+        1265,
+        3035
+      ],
+      "bbox_format": "[x0, y0, x1, y1] piksel dari pojok kiri atas sumber",
+      "size_px": [
+        360,
+        800
+      ],
+      "mode": "RGBA",
+      "sha256": "2da796517d45f5206f17dffedcfb9df6a1c8b50dcf92d610f922f211bf13e5aa",
+      "dipakai_di": "Slide 9 HTML dan PPTX, kelompok PR03"
+    },
+    {
+      "file": "state-after-project-08/pr03-bayar-qris-memproses.png",
+      "judul": "Halaman Bayar dengan QRIS dan status Memproses pembayaran",
+      "source": "mockup/redesign/State After - Project 08 (PR01-PR04).png",
+      "source_bbox_px": [
+        1325,
+        2235,
+        1685,
+        3035
+      ],
+      "bbox_format": "[x0, y0, x1, y1] piksel dari pojok kiri atas sumber",
+      "size_px": [
+        360,
+        800
+      ],
+      "mode": "RGBA",
+      "sha256": "e2b8af22e6c288b6ab29458e64935e609894c5a3e1a0c2c11fada68c164e1757",
+      "dipakai_di": "Slide 9 HTML dan PPTX, kelompok PR03"
+    },
+    {
+      "file": "state-after-project-08/pr03-kelas-berhasil-didaftarkan.png",
+      "judul": "Layar Kelas Berhasil Didaftarkan dengan Lihat Jadwal Saya",
+      "source": "mockup/redesign/State After - Project 08 (PR01-PR04).png",
+      "source_bbox_px": [
+        1760,
+        2235,
+        2120,
+        3035
+      ],
+      "bbox_format": "[x0, y0, x1, y1] piksel dari pojok kiri atas sumber",
+      "size_px": [
+        360,
+        800
+      ],
+      "mode": "RGBA",
+      "sha256": "5a74554216ccb727507e2120289e7400d36fddc955c5f076cc7c31ef9812bbf8",
+      "dipakai_di": "Slide 9 HTML dan PPTX, kelompok PR03"
+    }
+  ]
+}

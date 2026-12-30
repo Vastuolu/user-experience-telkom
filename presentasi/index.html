@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Explanation Report - Danta Yoga Studio</title>
+<style>
+:root{
+  --blush:#FBF0F4;
+  --blush-soft:#F4DCE5;
+  --rose:#9E2A55;
+  --rose-dark:#7A1E41;
+  --ink:#2A1A20;
+  --body:#4A3039;
+  --muted:#7A5A66;
+  --line:rgba(42,26,32,0.16);
+  --white:#FFFFFF;
+  --display:Georgia,"Times New Roman",serif;
+  --sans:Lato,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{height:100%;background:#1B1014;font-family:var(--sans);color:var(--ink);}
+body{overflow:hidden;}
+.stage{position:absolute;top:0;left:0;width:1920px;height:1080px;transform-origin:top left;}
+.slide{
+  width:1920px;height:1080px;background:var(--blush);color:var(--ink);
+  padding:74px 100px 92px;position:relative;display:none;flex-direction:column;overflow:hidden;
+}
+.slide.active{display:flex;}
+body.capture{overflow:hidden;background:var(--blush);}
+body.capture .stage{position:static;transform:none!important;}
+body.capture .slide.active:not(.cover){display:flex;}
+
+.slide-footer{
+  position:absolute;left:100px;right:100px;bottom:38px;display:flex;justify-content:space-between;align-items:center;
+  font-size:18px;color:var(--muted);letter-spacing:0.01em;
+}
+.slide-footer .brand{font-weight:700;color:var(--body);}
+.slide-footer .meta{display:flex;gap:22px;align-items:center;}
+.slide-footer .sec{color:var(--rose);font-weight:700;}
+.slide-footer .num{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink);}
+
+h1.title{font-family:var(--display);font-weight:700;font-size:54px;line-height:1.1;letter-spacing:-0.015em;max-width:1620px;margin-bottom:34px;text-wrap:balance;}
+h1.title em{font-style:italic;color:var(--rose);}
+.lead{font-size:27px;line-height:1.42;color:var(--body);max-width:1480px;}
+.small{font-size:20px;line-height:1.38;color:var(--muted);}
+.body-area{flex:1;min-height:0;}
+.stack{display:flex;flex-direction:column;gap:26px;}
+.row{display:flex;gap:28px;}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;}
+.grid-60-40{display:grid;grid-template-columns:1.45fr 1fr;gap:60px;align-items:start;}
+.grid-40-60{display:grid;grid-template-columns:1fr 1.45fr;gap:60px;align-items:start;}
+
+/* tables */
+table.data{width:100%;border-collapse:collapse;font-size:21px;line-height:1.28;}
+table.data th{text-align:left;font-size:18px;font-weight:700;color:var(--body);padding:10px 14px;border-bottom:2px solid var(--ink);white-space:nowrap;}
+table.data td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;}
+table.data tr.hl td{background:var(--blush-soft);font-weight:700;}
+table.data td.num,table.data th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+table.data.compact{font-size:20px;}
+table.data.compact td{padding:9px 12px;}
+table.data.compact th{padding:8px 12px;font-size:17px;}
+.caption{font-size:18px;color:var(--muted);margin-top:10px;}
+
+/* panels and figures */
+.panel{background:var(--white);border-radius:24px;padding:34px 36px;}
+.panel-rose{background:var(--rose);color:#fff;border-radius:24px;padding:36px 40px;}
+.panel-rose h2,.panel-rose h3{font-family:var(--display);font-weight:700;}
+.panel-rose .muted-light{color:#F6DDE7;}
+.fig-inline{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;}
+.fig-label{font-size:20px;color:var(--body);font-weight:700;}
+.fig-value{font-size:44px;font-weight:900;color:var(--rose);font-variant-numeric:tabular-nums;letter-spacing:-0.01em;}
+.fig-value .from{color:var(--muted);font-weight:700;font-size:32px;}
+.fig-value .to{color:var(--rose);}
+.arrow{font-weight:700;color:var(--body);}
+
+.list{display:flex;flex-direction:column;gap:18px;}
+.list-item{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;}
+.list-item .mark{font-weight:900;color:var(--rose);font-size:22px;font-variant-numeric:tabular-nums;line-height:1.3;}
+.list-item h3{font-size:24px;line-height:1.25;margin-bottom:4px;}
+.list-item p{font-size:21px;line-height:1.36;color:var(--body);}
+
+.quote{font-family:var(--display);font-size:31px;line-height:1.35;color:var(--ink);}
+.quote em{color:var(--rose);}
+
+/* cover */
+.cover{padding:0;display:none;grid-template-columns:1.22fr 0.78fr;height:100%;}
+.slide.cover.active{display:grid;}
+.cover-left{padding:88px 70px 78px 100px;display:flex;flex-direction:column;justify-content:space-between;}
+.cover-left h1{font-family:var(--display);font-size:104px;line-height:0.98;letter-spacing:-0.025em;font-weight:700;margin:0 0 30px;}
+.cover-left .sub{font-size:37px;line-height:1.3;color:var(--body);max-width:900px;margin-bottom:26px;}
+.cover-left .course{font-size:22px;line-height:1.45;color:var(--muted);}
+.cover-team{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px;margin-top:34px;}
+.cover-team .member{font-size:21px;line-height:1.3;color:var(--ink);font-weight:700;}
+.cover-team .nim{font-size:19px;color:var(--muted);font-weight:400;}
+.cover-right{background:var(--rose);padding:52px 56px 46px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;color:#fff;}
+.cover-right .group{font-family:var(--display);font-size:34px;line-height:1.15;text-align:center;font-weight:700;}
+.cover-right .group span{display:block;font-family:var(--sans);font-size:19px;font-weight:400;color:#F6DDE7;margin-top:8px;letter-spacing:0.01em;}
+.cover-phone{height:740px;width:auto;border-radius:30px;box-shadow:0 26px 60px rgba(42,10,24,0.35);background:#fff;}
+.cover-right .caption{color:#F6DDE7;font-size:19px;text-align:center;}
+
+/* section-specific helpers */
+.stage-flow{display:grid;grid-template-columns:repeat(6,1fr);gap:26px;}
+.stage-item{border-top:3px solid var(--ink);padding-top:18px;display:flex;flex-direction:column;gap:10px;}
+.stage-item .proj{font-size:18px;font-weight:700;color:var(--rose);}
+.stage-item h3{font-family:var(--display);font-size:31px;line-height:1.1;}
+.stage-item p{font-size:20px;line-height:1.34;color:var(--body);}
+
+.timeline{display:flex;flex-direction:column;}
+.timeline .step{display:grid;grid-template-columns:84px 1fr;gap:22px;padding:14px 0;border-bottom:1px solid var(--line);}
+.timeline .step:last-child{border-bottom:none;}
+.timeline .dur{font-weight:900;font-size:28px;color:var(--rose);font-variant-numeric:tabular-nums;line-height:1.15;}
+.timeline .step h3{font-size:23px;line-height:1.25;margin-bottom:3px;}
+.timeline .step p{font-size:20px;line-height:1.34;color:var(--body);}
+
+.two-col-steps{display:grid;grid-template-columns:1fr 1fr;gap:56px;}
+.proc{border-top:3px solid var(--ink);padding-top:20px;}
+.proc h2{font-family:var(--display);font-size:36px;margin-bottom:6px;}
+.proc .sub{font-size:19px;color:var(--rose);font-weight:700;margin-bottom:18px;}
+.proc ol{list-style:none;display:flex;flex-direction:column;gap:14px;}
+.proc li{display:grid;grid-template-columns:36px 1fr;gap:12px;font-size:21px;line-height:1.34;color:var(--body);}
+.proc li .n{font-weight:900;color:var(--rose);font-variant-numeric:tabular-nums;}
+
+.shot-frame{background:#fff;border-radius:20px;padding:12px;box-shadow:0 18px 42px rgba(42,26,32,0.13);display:flex;align-items:center;justify-content:center;}
+.shot-frame img{display:block;max-width:100%;max-height:100%;border-radius:12px;}
+.beforeafter{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;}
+.pair{display:flex;flex-direction:column;gap:10px;}
+.pair .pair-title{font-size:21px;font-weight:700;}
+.pair .phones{display:flex;gap:14px;align-items:flex-end;justify-content:center;}
+.pair .old{height:430px;width:auto;border-radius:12px;box-shadow:0 10px 24px rgba(42,26,32,0.12);}
+.pair .new{height:520px;width:auto;border-radius:16px;box-shadow:0 16px 34px rgba(42,26,32,0.16);}
+.pair .labels{display:flex;justify-content:center;gap:26px;font-size:17px;color:var(--muted);font-weight:700;}
+.trio{display:flex;align-items:flex-end;justify-content:center;gap:18px;}
+.trio figure{text-align:center;}
+.trio img{height:310px;width:auto;display:block;border-radius:14px;box-shadow:0 10px 24px rgba(42,26,32,0.16);margin:0 auto 8px;background:#fff;}
+.trio figcaption{font-size:17px;font-weight:700;color:var(--body);}
+
+.callout{background:var(--blush-soft);border-radius:20px;padding:24px 28px;}
+.callout strong{color:var(--rose-dark);}
+.big-quote{font-family:var(--display);font-size:44px;line-height:1.2;color:var(--ink);}
+.big-quote em{color:var(--rose);}
+
+.pill-row{display:flex;flex-wrap:wrap;gap:12px;}
+.pill{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:19px;font-weight:700;color:var(--ink);}
+.pill.rose{background:var(--rose);border-color:var(--rose);color:#fff;}
+
+.target-table td:last-child{font-weight:700;}
+.ok{color:#1F6B45;}
+.warn{color:var(--rose);}
+.na{color:var(--muted);}
+
+.honest{background:var(--white);border-radius:22px;padding:28px 32px;}
+.honest h3{font-size:22px;margin-bottom:10px;color:var(--rose-dark);}
+.honest ul{margin-left:22px;display:flex;flex-direction:column;gap:8px;font-size:20px;line-height:1.34;color:var(--body);}
+
+/* vertical balance for data-heavy slides */
+#s13 table.data.compact{font-size:23px;}
+#s13 table.data.compact th{padding:12px 14px;font-size:19px;}
+#s13 table.data.compact td{padding:12px 14px;}
+#s13 .panel{padding:28px 30px;}
+#s13 .panel-rose table.data.compact td{padding:14px 12px;}
+#s13 .banding-row{display:flex;align-items:center;gap:36px;border-top:1px solid var(--line);padding-top:14px;margin-top:8px;}
+#s13 .banding-copy{width:360px;flex:none;}
+#s13 .banding-copy strong{display:block;font-size:20px;color:var(--rose);margin-bottom:4px;}
+#s13 .banding-copy span{display:block;font-size:18px;line-height:1.35;color:var(--body);}
+#s13 .banding-shots{display:flex;gap:26px;align-items:flex-end;}
+#s13 .banding-shots figure{text-align:center;}
+#s13 .banding-shots img{height:142px;width:auto;display:block;border-radius:12px;box-shadow:0 6px 18px rgba(42,10,24,0.16);margin:0 auto 8px;}
+#s13 .banding-shots figcaption{font-size:16px;font-weight:700;color:var(--body);}
+#s14 .list-item p{font-size:24px;line-height:1.4;}
+#s14 table.data.compact{font-size:22px;}
+#s14 table.data.compact td{padding:15px 12px;}
+#s15 .panel-rose{min-height:700px;}
+#s16 table.data.compact{font-size:24px;}
+#s16 table.data.compact td{padding:24px 14px;}
+#s16 table.data.compact th{font-size:20px;}
+#s16 .honest ul{font-size:23px;gap:15px;}
+#s17 .lead{font-size:30px;line-height:1.45;}
+#s17 table.data.compact{font-size:24px;}
+#s17 table.data.compact td{padding:20px 12px;}
+
+.controls{position:fixed;right:18px;bottom:14px;display:flex;gap:8px;z-index:10;}
+.controls button{font:inherit;font-size:14px;padding:8px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.25);background:rgba(27,16,20,0.7);color:#fff;cursor:pointer;}
+body.capture .controls{display:none;}
+@media print{body{overflow:visible;background:#fff;}.stage{position:static;transform:none!important;}.slide{display:flex!important;page-break-after:always;}.controls{display:none;}}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+
+<!-- 1 COVER -->
+<section class="slide cover active" id="s1">
+  <div class="cover-left">
+    <div>
+      <h1>Design<br>Explanation<br>Report</h1>
+      <p class="sub">Redesain pengalaman pengguna aplikasi pemesanan kelas Danta Yoga Studio Bandung</p>
+      <p class="course">Pengalaman Pengguna - SE-48-01<br>S1 Rekayasa Perangkat Lunak, Universitas Telkom<br>Bandung, 29 Desember 2026</p>
+      <div class="cover-team">
+        <div class="member">Rifky Muhammad Prayudhi<br><span class="nim">103022400003</span></div>
+        <div class="member">Muhamad Naufal Nabillansyah<br><span class="nim">103022400073</span></div>
+        <div class="member">Aruna Jannu Rezasyah<br><span class="nim">103022430015</span></div>
+        <div class="member">Joanne Agnesia Nempung<br><span class="nim">103022400114</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="cover-right">
+    <div class="group">Kelompok Kulit Ayam Slebew<span>Design Explanation Report</span></div>
+    <img class="cover-phone" src="../mockup/segmented/group-essential/beranda-enam-tiket-kelas.png" alt="Layar Beranda prototipe hi-fi Danta Yoga Studio">
+    <div class="caption">Prototipe hi-fi Project 12: Beranda dengan kartu Tiket Kelas</div>
+  </div>
+</section>
+
+<!-- 2 BACKGROUND -->
+<section class="slide" id="s2">
+  <h1 class="title">Fungsi inti sudah mudah, <em>pengalamannya belum nyaman</em></h1>
+  <div class="body-area grid-60-40">
+    <div>
+      <p class="lead" style="margin-bottom:22px;">Baseline Project 01: opinion scale 4,84/5 dan success rate 100% di semua task. Namun task melihat kuota menjadi titik terlemah.</p>
+      <table class="data">
+        <thead><tr><th>Task baseline Project 01</th><th class="num">Skor</th><th class="num">Misclick</th><th class="num">Durasi</th></tr></thead>
+        <tbody>
+          <tr class="hl"><td>Melihat kuota kelas</td><td class="num">4,7</td><td class="num">47,1%</td><td class="num">98,7 dtk</td></tr>
+          <tr><td>Top-up</td><td class="num">5,0</td><td class="num">32,4%</td><td class="num">52,7 dtk</td></tr>
+          <tr><td>Riwayat transaksi</td><td class="num">4,8</td><td class="num">25,6%</td><td class="num">56,6 dtk</td></tr>
+          <tr><td>Daftar kelas</td><td class="num">5,0</td><td class="num">21,4%</td><td class="num">47,6 dtk</td></tr>
+          <tr><td>Jadwal yang dibooking</td><td class="num">4,7</td><td class="num">34,2%</td><td class="num">35,8 dtk</td></tr>
+          <tr><td>Batalkan kelas</td><td class="num">4,9</td><td class="num">15,9%</td><td class="num">56,2 dtk</td></tr>
+        </tbody>
+      </table>
+      <p class="caption">Tabel 2.1 Skor, misclick, dan durasi baseline Project 01</p>
+    </div>
+    <div class="stack">
+      <div class="panel">
+        <div class="fig-inline"><span class="fig-label">Task terlemah: melihat kuota</span></div>
+        <p style="font-size:38px;font-weight:900;color:var(--rose);margin:6px 0 2px;font-variant-numeric:tabular-nums;">47,1% misclick, 98,7 dtk</p>
+        <p class="small">Skor 4,7/5. Pengguna menemukan informasi kuota lewat coba-coba.</p>
+      </div>
+      <div class="list">
+        <div class="list-item"><span class="mark">01</span><div><h3>Istilah kuota membingungkan</h3><p>Pengguna mengira kuota adalah batas peserta kelas, padahal jatah pertemuan miliknya.</p></div></div>
+        <div class="list-item"><span class="mark">02</span><div><h3>Navigasi atas terlalu ramai</h3><p>Menu atas terlalu banyak, posisi login kurang lazim, top-up muncul ganda di Profil dan tombol bawah.</p></div></div>
+        <div class="list-item"><span class="mark">03</span><div><h3>Tampilan pink kurang menarik</h3><p>Warna nyaman, tetapi kurang variasi tone, kurang konsisten, dan tombol profil terasa lambat.</p></div></div>
+      </div>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Introduction &amp; Background</span><span class="num">02 / 18</span></span></footer>
+</section>
+
+<!-- 3 ELEVATE / PREDISPOSITION -->
+<section class="slide" id="s3">
+  <h1 class="title">Arah <em>Elevate</em>: jaga alur inti, perbaiki pengalaman</h1>
+  <p class="lead" style="margin-bottom:32px;">Usability dasar sudah baik, tetapi misclick dan durasi pada task tertentu menunjukkan masalah discoverability, terminologi, dan daya tarik visual.</p>
+  <div class="body-area grid-40-60">
+    <div class="panel-rose" style="display:flex;flex-direction:column;justify-content:space-between;min-height:540px;">
+      <div>
+        <div style="font-size:20px;font-weight:700;color:#F6DDE7;margin-bottom:10px;">PD1 - Guardrail</div>
+        <h2 style="font-size:37px;line-height:1.16;margin-bottom:16px;">Fungsi inti Danta Yoga sudah mudah digunakan.</h2>
+        <p style="font-size:22px;line-height:1.4;color:#F6DDE7;">Daftar kelas, top-up, dan pembatalan tidak dirombak. Fokus redesain ada pada kejelasan, navigasi, dan pengalaman emosional.</p>
+      </div>
+      <div style="border-top:1px solid rgba(255,255,255,0.32);padding-top:18px;">
+        <div style="font-size:18px;color:#F6DDE7;font-weight:700;">Konsekuensi</div>
+        <div style="font-family:var(--display);font-size:29px;line-height:1.2;margin-top:4px;">Alur inti dipertahankan, SUS tidak boleh turun di bawah 77,8</div>
+      </div>
+    </div>
+    <div class="stack" style="gap:24px;">
+      <div class="panel">
+        <div style="font-size:20px;font-weight:700;color:var(--rose);margin-bottom:6px;">PD2 - Terminologi dan navigasi</div>
+        <h2 style="font-family:var(--display);font-size:34px;line-height:1.18;margin-bottom:8px;">Istilah "kuota" ambigu dan menu atas terlalu banyak</h2>
+        <p style="font-size:22px;line-height:1.38;color:var(--body);">Pengguna baru sulit menemukan informasi kuota dan bernavigasi. Fokus: kejelasan istilah, petunjuk kontekstual, dan satu jalur navigasi.</p>
+      </div>
+      <div class="panel">
+        <div style="font-size:20px;font-weight:700;color:var(--rose);margin-bottom:6px;">PD3 - Visual dan kredibilitas</div>
+        <h2 style="font-family:var(--display);font-size:34px;line-height:1.18;margin-bottom:8px;">Tampilan kurang menarik, konsisten, dan responsif</h2>
+        <p style="font-size:22px;line-height:1.38;color:var(--body);">Fokus: variasi tone pink, hierarki, ilustrasi, dan gerak ringan agar pengalaman memesan kelas lebih menyenangkan dan meyakinkan.</p>
+      </div>
+      <p class="small">Bukti Project 03: pragmatic quality 5,9-6,3/7, hedonic quality 4,0-5,5/7, Inovatif Design 4,0/7, Ketertarikan 5,1/7.</p>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Introduction &amp; Background</span><span class="num">03 / 18</span></span></footer>
+</section>
+
+<!-- 4 FRAMEWORK -->
+<section class="slide" id="s4">
+  <h1 class="title"><em>PRInCiPleS</em>: setiap keputusan bisa ditelusuri</h1>
+  <p class="lead" style="margin-bottom:40px;">Kerangka perancangan pengalaman pengguna berbasis bukti. Diterapkan iteratif dari Project 01 sampai Project 12, menghubungkan asumsi awal dengan solusi akhir.</p>
+  <div class="body-area" style="display:flex;flex-direction:column;justify-content:space-between;">
+    <div class="stage-flow">
+      <div class="stage-item"><span class="proj">Project 01</span><h3>Predispositions</h3><p>Uji ulang asumsi pada prototipe lama dan tetapkan arah Elevate.</p></div>
+      <div class="stage-item"><span class="proj">Project 02-03</span><h3>Research</h3><p>Riset primer dan sekunder, baseline 8 partisipan, SUS 77,8.</p></div>
+      <div class="stage-item"><span class="proj">Project 04</span><h3>Insights</h3><p>15 insight statement, problem space, dan Jobs-to-be-Done.</p></div>
+      <div class="stage-item"><span class="proj">Project 05-09</span><h3>Concepts</h3><p>3 opportunity, 10+10 konsep, concept test, refinement, batasan.</p></div>
+      <div class="stage-item"><span class="proj">Project 10-11</span><h3>Prototypes</h3><p>Hero-Flow, 14 fitur F01-F14, prototipe hi-fi interaktif.</p></div>
+      <div class="stage-item"><span class="proj">Project 12</span><h3>Strategies</h3><p>Uji hi-fi, temuan jujur, rekomendasi, dan strategi lanjutan.</p></div>
+    </div>
+    <div class="callout" style="display:flex;justify-content:space-between;align-items:center;gap:40px;">
+      <p class="quote" style="max-width:1180px;">Setiap keputusan desain selalu dapat ditelusuri kembali ke <em>temuan pengguna nyata</em>.</p>
+      <p style="font-size:21px;line-height:1.36;color:var(--body);max-width:480px;">Data diolah menjadi insight, problem space, JTBD, dan design principle sebelum diterjemahkan menjadi konsep dan prototipe.</p>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Methods</span><span class="num">04 / 18</span></span></footer>
+</section>
+
+<!-- 5 RESEARCH PROCEDURE -->
+<section class="slide" id="s5">
+  <h1 class="title">Riset: sesi termoderasi 60 menit, <em>8 partisipan</em></h1>
+  <div class="body-area grid-60-40">
+    <div>
+      <p style="font-size:21px;font-weight:700;color:var(--rose);margin-bottom:4px;">Prosedur sesi baseline (Project 02-03)</p>
+      <div class="timeline">
+        <div class="step"><div class="dur">5'</div><div><h3>Pembukaan dan persetujuan rekaman</h3><p>Sesi individual termoderasi: Aruna memandu, Joanne mencatat, Rifky dan Naufal mengamati.</p></div></div>
+        <div class="step"><div class="dur">10'</div><div><h3>Wawancara semi-terstruktur</h3><p>Dilakukan sebelum melihat prototipe agar pemaknaan istilah "kuota kelas" murni dan tidak terkontaminasi.</p></div></div>
+        <div class="step"><div class="dur">25'</div><div><h3>Usability walkthrough think-aloud via Maze</h3><p>Skenario T1 sampai T6, ditambah T0 khusus pengguna baru. Prototipe Figma lama dibuka lewat ponsel.</p></div></div>
+        <div class="step"><div class="dur">10'</div><div><h3>Kuesioner pascasesi</h3><p>SUS 10 item, Semantic Differential pragmatik dan hedonik, serta pertanyaan terbuka.</p></div></div>
+        <div class="step"><div class="dur">5'</div><div><h3>Penutupan</h3><p>Rekaman layar dan suara ditranskripsikan ke Google Docs untuk analisis.</p></div></div>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="panel">
+        <h3 style="font-family:var(--display);font-size:31px;margin-bottom:10px;">Partisipan aktual: 8 orang</h3>
+        <table class="data compact">
+          <tbody>
+            <tr><td>Mahasiswa 18-23 tahun</td><td class="num">6</td></tr>
+            <tr><td>Ibu rumah tangga 30-50 tahun</td><td class="num">2</td></tr>
+            <tr class="hl"><td>Remaja 16-18 tahun</td><td class="num">0</td></tr>
+          </tbody>
+        </table>
+        <p class="small" style="margin-top:12px;">Rencana 3 IRT, 3 mahasiswa, 2 remaja tidak tercapai. Segmen remaja tidak diklaim terwakili.</p>
+      </div>
+      <div class="panel">
+        <h3 style="font-family:var(--display);font-size:28px;margin-bottom:8px;">Instrumen dan data</h3>
+        <p style="font-size:20px;line-height:1.4;color:var(--body);">Maze untuk success rate, misclick, durasi, dan opinion scale 1-5. Google Form untuk SUS dan Semantic Differential. Wawancara, think-aloud, dan transkrip untuk data kualitatif.</p>
+      </div>
+      <p class="small">Riset sekunder: 8 referensi, termasuk Nielsen (1994), Brooke (1996), Kurosu &amp; Kashimura (1995), Hassenzahl (2004), Budiu (2014), Dykes (2026), Cardello (2014), Lavie &amp; Tractinsky (2004).</p>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Methods</span><span class="num">05 / 18</span></span></footer>
+</section>
+
+<!-- 6 CONCEPT & PROTOTYPE PROCEDURE -->
+<section class="slide" id="s6">
+  <h1 class="title">Dari 10 konsep ke 14 fitur, lalu <em>uji hi-fi setara baseline</em></h1>
+  <div class="body-area two-col-steps">
+    <div class="proc">
+      <h2>Concept</h2>
+      <div class="sub">Project 06-09</div>
+      <ol>
+        <li><span class="n">1</span><span>Eksplorasi 10+10: 10 konsep awal, 3 terpilih (C1 Empat Tab Satu Jalur, C2 Sisa Pertemuan Dijelaskan di Tempat, C3 Pink Bertingkat), lalu 30 panel variasi.</span></li>
+        <li><span class="n">2</span><span>Concept test Project 07: survei mandiri daring (unmoderated) 54 butir, 8 responden segar P001-P008, 18 November 2026. Komposisi 6 mahasiswa, 2 IRT, 0 remaja.</span></li>
+        <li><span class="n">3</span><span>Instrumen: micro-check istilah, concept screening 4 dimensi skala 1-5, semantic differential skala 1-7, keputusan panel, pertanyaan terbuka.</span></li>
+        <li><span class="n">4</span><span>Refinement Project 08 menetapkan PR01, PR02, PR03. Batasan Project 09: B1-B3, T1-T3, D1-D3 mengikat ruang lingkup.</span></li>
+      </ol>
+    </div>
+    <div class="proc">
+      <h2>Prototype</h2>
+      <div class="sub">Project 10-12</div>
+      <ol>
+        <li><span class="n">1</span><span>Hero-Flow Full App Flow (Happy Path): Beranda, Daftar Kelas, Detail Kelas, Konfirmasi Pendaftaran Berhasil, Jadwal Saya, plus cabang top-up, riwayat, dan empty state.</span></li>
+        <li><span class="n">2</span><span>Thin-slicing 14 fitur prioritas F01-F14 dengan effort T-shirt sizing XS sampai L. Lima fitur ideal tidak masuk prototipe.</span></li>
+        <li><span class="n">3</span><span>Prototipe hi-fi Figma, layar 360-390 px, target sentuh 48 dp atau 44 pt, kontras teks minimal 4,5:1, status berlapis warna, ikon, dan teks.</span></li>
+        <li><span class="n">4</span><span>Usability testing hi-fi moderated remote sekitar 70 menit: 8 partisipan segar P01-P08 pada 25-26 Desember 2026. Enam task Maze, SUS, Semantic Differential, 3 skala tambahan, comprehension check, pertanyaan terbuka, dan Sesi Banding Desain 5 pasang layar dengan posisi kiri-kanan diacak.</span></li>
+      </ol>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Methods</span><span class="num">06 / 18</span></span></footer>
+</section>
+
+<!-- 7 RESEARCH RESULTS -->
+<section class="slide" id="s7">
+  <h1 class="title">Pragmatik sudah tinggi, <em>hedonik tertinggal</em></h1>
+  <div class="body-area grid-60-40">
+    <div>
+      <p style="font-size:21px;font-weight:700;color:var(--rose);margin-bottom:4px;">Hasil riset desain baseline (Project 03, n=8)</p>
+      <table class="data compact">
+        <thead><tr><th>Task (penomoran Project 03)</th><th class="num">Success</th><th class="num">Opini</th><th class="num">Misclick</th><th class="num">Durasi</th></tr></thead>
+        <tbody>
+          <tr><td>T1 Cek Jadwal yang Sudah Dibooking</td><td class="num">100%</td><td class="num">5,0</td><td class="num">18,5%</td><td class="num">12,3 dtk</td></tr>
+          <tr class="hl"><td>T2 Daftar Kelas</td><td class="num">87,5%</td><td class="num">4,3</td><td class="num">31,3%</td><td class="num">25,7 dtk</td></tr>
+          <tr><td>T3 Riwayat Transaksi</td><td class="num">100%</td><td class="num">4,9</td><td class="num">24,1%</td><td class="num">30,1 dtk</td></tr>
+          <tr><td>T4 Top-up atau Beli Tiket Kelas</td><td class="num">100%</td><td class="num">5,0</td><td class="num">35,5%</td><td class="num">35,6 dtk</td></tr>
+          <tr class="hl"><td>T5 Lihat Tiket Kelas (dahulu Lihat kuota)</td><td class="num">100%</td><td class="num">4,4</td><td class="num">32,8%</td><td class="num">43,8 dtk</td></tr>
+          <tr><td>T6 Batalkan Kelas</td><td class="num">100%</td><td class="num">4,5</td><td class="num">24,7%</td><td class="num">42,0 dtk</td></tr>
+        </tbody>
+      </table>
+      <p class="caption">Tabel 4.1 Metrik baseline Project 03. Rata-rata opinion 4,67/5 (4,75 tanpa T2), SUS 77,8 (Good, rentang 65,0-95,0, 3 dari 8 di bawah 68).</p>
+      <div class="callout" style="margin-top:18px;display:flex;gap:34px;align-items:baseline;">
+        <div class="fig-inline"><span class="fig-label">Pragmatik</span><span class="fig-value" style="font-size:38px;">5,9-6,3</span></div>
+        <div class="fig-inline"><span class="fig-label">Hedonik</span><span class="fig-value" style="font-size:38px;">4,0-5,5</span></div>
+        <div class="fig-inline"><span class="fig-label">Inovatif Design</span><span class="fig-value" style="font-size:38px;">4,0/7</span></div>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="panel-rose" style="padding:30px 34px;">
+        <div style="font-size:19px;font-weight:700;color:#F6DDE7;margin-bottom:6px;">Salah arti istilah</div>
+        <div style="font-family:var(--display);font-size:56px;font-weight:700;line-height:1;">7 dari 8</div>
+        <p style="font-size:22px;line-height:1.36;color:#F6DDE7;margin-top:8px;">partisipan (87,5%) mengartikan "kuota" sebagai batas jumlah peserta kelas.</p>
+      </div>
+      <div class="list">
+        <div class="list-item"><span class="mark">•</span><div><h3>5 dari 8 (62,5%) tidak tahu nasib tiket setelah batal</h3><p>Menjawab hangus atau tidak tahu, padahal aturannya dikembalikan.</p></div></div>
+        <div class="list-item"><span class="mark">•</span><div><h3>T5 berhasil 100%, tetapi lewat coba-coba</h3><p>Misclick 32,8% dan durasi 43,8 dtk. P2 mengeluhkan navigasi atas, P3 menilai top-up ganda.</p></div></div>
+        <div class="list-item"><span class="mark">•</span><div><h3>Tampilan dinilai polos dan membosankan</h3><p>P4 memberi Ketertarikan 1/7. P5 justru mengapresiasi pink sebagai warna yang adem.</p></div></div>
+      </div>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Results</span><span class="num">07 / 18</span></span></footer>
+</section>
+
+<!-- 8 PRINCIPLES DIAGRAM -->
+<section class="slide" id="s8">
+  <h1 class="title">Tiga jalur dari insight ke konsep, <em>satu guardrail</em></h1>
+  <div class="body-area grid-60-40">
+    <div>
+      <div class="shot-frame" style="height:700px;"><img src="../mockup/design-explanation-report/image2.png" alt="Diagram PRInCiPleS Danta Yoga Studio" style="max-height:676px;"></div>
+      <p class="caption">Gambar 4.1 Result PRInCiPleS Diagram</p>
+    </div>
+    <div class="stack" style="gap:18px;">
+      <div class="panel" style="padding:24px 28px;">
+        <div style="font-size:19px;font-weight:700;color:var(--rose);">PD2 - Terminologi</div>
+        <p style="font-size:21px;line-height:1.34;color:var(--body);margin-top:4px;">I1-I3: 87,5% salah tafsir kuota, paham baru setelah dijelaskan verbal, tidak self-explanatory. <strong>O2</strong> menjadi <strong>DP2.1 Belajar sambil jalan</strong> dan <strong>DP2.2 Penjelasan selalu satu ketukan dari istilahnya</strong>, melahirkan <strong>C2/PR02 Tiket Kelas Dijelaskan Berlapis</strong>.</p>
+      </div>
+      <div class="panel" style="padding:24px 28px;">
+        <div style="font-size:19px;font-weight:700;color:var(--rose);">PD2 - Navigasi</div>
+        <p style="font-size:21px;line-height:1.34;color:var(--body);margin-top:4px;">I4-I5: pencarian coba-coba (misclick 32,8%, 43,8 dtk) dan mental model bottom navigation. <strong>O1</strong> menjadi <strong>DP1.1 Satu jalur yang bisa ditebak</strong> dan <strong>DP1.2 Satu tempat yang bisa ditebak</strong>, melahirkan <strong>C1/PR01 Lima Tab Satu Jalur</strong>.</p>
+      </div>
+      <div class="panel" style="padding:24px 28px;">
+        <div style="font-size:19px;font-weight:700;color:var(--rose);">PD3 - Visual dan hedonik</div>
+        <p style="font-size:21px;line-height:1.34;color:var(--body);margin-top:4px;">I1-I5: Inovatif Design 4,0/7, P4 memberi Ketertarikan 1/7, tampilan polos dan penuh teks, gap pragmatik-hedonik, estetika sebagai isyarat kredibilitas. <strong>O3</strong> menjadi <strong>DP3.1 Pink yang hidup</strong> dan <strong>DP3.2 Sekali pandang, terpercaya</strong>, melahirkan <strong>C3/PR03 Pink Bertingkat Bersih</strong>.</p>
+      </div>
+      <div class="callout" style="padding:18px 24px;"><strong>PD1 Guardrail:</strong> alur daftar kelas, top-up, dan pembatalan tidak diubah, SUS tidak boleh turun di bawah 77,8.</div>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Results</span><span class="num">08 / 18</span></span></footer>
+</section>
+
+<!-- 9 CONCEPT TEST & REFINEMENT -->
+<section class="slide" id="s9">
+  <h1 class="title"><em>Tiket Kelas</em> dipahami 7 dari 8, lalu menang preferensi 3-0</h1>
+  <div class="body-area grid-60-40">
+    <div class="stack" style="gap:18px;">
+      <div>
+        <table class="data compact">
+          <thead><tr><th>Istilah atau kartu</th><th class="num">Benar</th><th class="num">Persentase</th><th>Catatan</th></tr></thead>
+          <tbody>
+            <tr><td>Sisa Pertemuan</td><td class="num">7/8</td><td class="num">87,5%</td><td>0 makna kapasitas</td></tr>
+            <tr class="hl"><td>Tiket Kelas</td><td class="num">7/8</td><td class="num">87,5%</td><td>0 makna kapasitas</td></tr>
+            <tr><td>Kuota Booking Kelas</td><td class="num">4/8</td><td class="num">50%</td><td>P006 membaca sebagai kapasitas</td></tr>
+            <tr><td>Sisa tempat</td><td class="num">8/8</td><td class="num">100%</td><td>Dipahami dan dibedakan</td></tr>
+          </tbody>
+        </table>
+        <p class="caption">Tabel 4.10 Hasil pemahaman istilah. Preferensi: Kuota Booking Kelas 5 suara, Tiket Kelas 3 suara, Sisa Pertemuan 0. D23 memilih Tiket Kelas karena pemahaman setara 7/8 dan menang preferensi 3-0.</p>
+      </div>
+      <div class="panel" style="padding:22px 26px;">
+        <div style="font-size:19px;font-weight:700;color:var(--rose);margin-bottom:8px;">Keputusan panel kunci dan refinement</div>
+        <div class="pill-row" style="margin-bottom:12px;">
+          <span class="pill rose">Kartu hero 8-0</span><span class="pill rose">Pil pink 8-0</span><span class="pill">Lima tab 6-1-1</span><span class="pill">State tiket nol 6/8</span><span class="pill">Polkadot dikeluhkan 6 kali</span>
+        </div>
+        <p style="font-size:20px;line-height:1.36;color:var(--body);"><strong>PR01 Lima Tab Satu Jalur:</strong> lima tab dengan Riwayat, pil pink, target sentuh 48 dp atau 44 pt. <strong>PR02 Tiket Kelas Dijelaskan Berlapis:</strong> kalimat permanen, contoh angka, pemisahan dari Sisa tempat. <strong>PR03 Pink Bertingkat Bersih:</strong> polkadot dihapus, blush #FBF0F4, hero deep rose #9E2A55, kontras minimal 4,5:1.</p>
+      </div>
+    </div>
+    <div class="stack" style="gap:18px;">
+      <div>
+        <div class="trio">
+          <figure><img src="../mockup/segmented/state-after-project-08/pr02-coachmark-tiket-kelas.png" alt="Coachmark Sisa Tiket Kelas di Beranda"><figcaption>Coachmark</figcaption></figure>
+          <figure><img src="../mockup/segmented/state-after-project-08/pr02-bottom-sheet-apa-itu-tiket-kelas.png" alt="Bottom sheet Apa itu Tiket Kelas"><figcaption>Bottom sheet</figcaption></figure>
+          <figure><img src="../mockup/segmented/state-after-project-08/pr02-pusat-bantuan-aturan-tiket.png" alt="Pusat Bantuan dengan aturan Tiket Kelas"><figcaption>Pusat Bantuan</figcaption></figure>
+        </div>
+        <p class="caption">PR02 Tiket Kelas Dijelaskan Berlapis: coachmark, bottom sheet, dan Pusat Bantuan.</p>
+      </div>
+      <div>
+        <div class="trio">
+          <figure><img src="../mockup/segmented/state-after-project-08/pr03-jadwal-saya-empty-state.png" alt="Jadwal Saya keadaan kosong"><figcaption>Empty state</figcaption></figure>
+          <figure><img src="../mockup/segmented/state-after-project-08/pr03-bayar-qris-memproses.png" alt="Halaman Bayar dengan QRIS sedang memproses"><figcaption>Bayar memproses</figcaption></figure>
+          <figure><img src="../mockup/segmented/state-after-project-08/pr03-kelas-berhasil-didaftarkan.png" alt="Layar Kelas Berhasil Didaftarkan"><figcaption>Berhasil daftar</figcaption></figure>
+        </div>
+        <p class="caption">PR03 Pink Bertingkat Bersih: empty state Jadwal Saya, pembayaran memproses, dan layar Kelas Berhasil Didaftarkan.</p>
+      </div>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Results</span><span class="num">09 / 18</span></span></footer>
+</section>
+
+<!-- 10 BEFORE AFTER PROTOTYPE -->
+<section class="slide" id="s10">
+  <h1 class="title">Prototipe baru: alur inti tetap, <em>lima perubahan terlihat</em></h1>
+  <div class="body-area grid-60-40">
+    <div>
+      <div class="beforeafter">
+        <div class="pair">
+          <div class="pair-title">Beranda</div>
+          <div class="phones">
+            <img class="old" src="../mockup/design-explanation-report/image21.png" alt="Beranda desain lama">
+            <img class="new" src="../mockup/hero-flow/01-beranda.png" alt="Beranda prototipe baru">
+          </div>
+          <div class="labels"><span>lama</span><span>baru</span></div>
+        </div>
+        <div class="pair">
+          <div class="pair-title">Detail Kelas</div>
+          <div class="phones">
+            <img class="old" src="../mockup/design-explanation-report/image27.png" alt="Detail Kelas desain lama">
+            <img class="new" src="../mockup/hero-flow/03-detail-kelas.png" alt="Detail Kelas prototipe baru">
+          </div>
+          <div class="labels"><span>lama</span><span>baru</span></div>
+        </div>
+        <div class="pair">
+          <div class="pair-title">Riwayat</div>
+          <div class="phones">
+            <img class="old" src="../mockup/design-explanation-report/image34.png" alt="Riwayat desain lama">
+            <img class="new" src="../mockup/hero-flow/14-riwayat.png" alt="Riwayat prototipe baru">
+          </div>
+          <div class="labels"><span>lama</span><span>baru</span></div>
+        </div>
+      </div>
+      <p class="caption" style="margin-top:18px;">Gambar 4.2 Hero-Flow Full App Flow: Beranda, Daftar Kelas, Detail Kelas, Konfirmasi Pendaftaran Berhasil, Jadwal Saya, ditambah cabang top-up, riwayat, dan empty state.</p>
+    </div>
+    <div class="list" style="gap:16px;">
+      <div class="list-item"><span class="mark">1</span><div><h3>Beranda dan kartu hero</h3><p>Banner Black Friday dan teks Lorem ipsum diganti kartu deep rose berisi jumlah Tiket Kelas dan tombol satu pintu Beli Tiket Kelas.</p></div></div>
+      <div class="list-item"><span class="mark">2</span><div><h3>Bottom navigation lima tab</h3><p>Drawer pojok kanan atas diganti Beranda, Kelas, Jadwal, Riwayat, Profil dengan pil pink, tanpa badge dan tanpa Top Up mengambang.</p></div></div>
+      <div class="list-item"><span class="mark">3</span><div><h3>Detail Kelas lebih siap dipindai</h3><p>Foto studio asli, akordeon Ketentuan Kelas, tombol Daftar pindah ke baris bawah bersama info sisa kelas dan Tiket Kelas.</p></div></div>
+      <div class="list-item"><span class="mark">4</span><div><h3>Konfirmasi pendaftaran penuh</h3><p>Pop-up generik diganti halaman Pendaftaran Berhasil dengan ilustrasi, kartu Sisa Tiketmu, dan tombol Lihat Jadwal Saya.</p></div></div>
+      <div class="list-item"><span class="mark">5</span><div><h3>Riwayat dan top-up dirapikan</h3><p>Daftar polos "Kuota + 6" diganti tab Kelas Diikuti dan Pembelian Tiket, filter bulan, tombol Pesan Lagi, serta bukti QRIS. Label BNI diperbaiki.</p></div></div>
+      <p class="small">14 fitur prioritas F01-F14 masuk prototipe. Lima fitur ideal tidak masuk karena batasan B2, B3, T1, dan T3.</p>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Results</span><span class="num">10 / 18</span></span></footer>
+</section>
+
+<!-- 11 EVALUATION METRICS -->
+<section class="slide" id="s11">
+  <h1 class="title">SUS naik ke <em>86,9</em>, success 100%, opinion 4,90</h1>
+  <div style="display:flex;gap:52px;align-items:baseline;margin-bottom:22px;">
+    <div class="fig-inline"><span class="fig-label">Rata-rata SUS</span><span class="fig-value"><span class="from">77,8</span> <span class="arrow">→</span> <span class="to">86,9</span></span></div>
+    <div class="fig-inline"><span class="fig-label">Opinion scale</span><span class="fig-value"><span class="from">4,67</span> <span class="arrow">→</span> <span class="to">4,90</span></span></div>
+    <div class="fig-inline"><span class="fig-label">Success rate</span><span class="fig-value" style="font-size:38px;">100% di 6 task</span></div>
+  </div>
+  <div class="body-area">
+    <table class="data compact">
+      <thead><tr><th>Task (Project 12)</th><th class="num">Success</th><th class="num">Opinion</th><th>Misclick: baseline → baru</th><th>Durasi: baseline → baru</th><th>Catatan</th></tr></thead>
+      <tbody>
+        <tr><td>T1 Cek Jadwal yang Sudah Dibooking</td><td class="num">100%</td><td class="num">5,00</td><td><strong>18,5% → 13,3%</strong></td><td>12,3 → 17,8 dtk</td><td>Misclick turun 5,2 poin, durasi naik 5,5 dtk</td></tr>
+        <tr class="hl"><td>T2 Daftar Kelas</td><td class="num">100%</td><td class="num">4,88</td><td><strong>31,3% → 46,7%</strong></td><td>25,7 → 32,7 dtk</td><td>Success naik dari 87,5%, misclick naik 15,4 poin</td></tr>
+        <tr class="hl"><td>T3 Riwayat Transaksi</td><td class="num">100%</td><td class="num">4,88</td><td><strong>24,1% → 50,6%</strong></td><td>30,1 → 56,8 dtk</td><td>Memburuk, P04 mencatat 166,36 dtk</td></tr>
+        <tr><td>T4 Top-up atau Beli Tiket Kelas</td><td class="num">100%</td><td class="num">5,00</td><td><strong>35,5% → 23,4%</strong></td><td>35,6 → 41,2 dtk</td><td>Misclick turun 12,1 poin</td></tr>
+        <tr><td>T5 Lihat Tiket Kelas</td><td class="num">100%</td><td class="num">4,88</td><td>32,8% → 37,3%</td><td>43,8 → 33,2 dtk</td><td>Tidak sebanding: mencakup onboarding dan login</td></tr>
+        <tr><td>T6 Batalkan Kelas</td><td class="num">100%</td><td class="num">4,75</td><td>24,7% → 28,6%</td><td><strong>42,0 → 19,4 dtk</strong></td><td>P06 menyumbang 11 dari 12 misclick</td></tr>
+      </tbody>
+    </table>
+    <p class="caption">Tabel 4.20 Perbandingan metrik Maze baseline dan Project 12. Semua task berhasil 8/8, 0 drop-off, 0 give-up. T5: seluruh 25 misclick terjadi sebelum Beranda.</p>
+    <div class="callout" style="margin-top:16px;display:flex;gap:30px;align-items:center;flex-wrap:wrap;">
+      <span style="font-size:20px;font-weight:700;color:var(--body);">SUS per partisipan:</span>
+      <span style="font-size:21px;font-weight:700;font-variant-numeric:tabular-nums;">P01 87,5 &nbsp; P02 100,0 &nbsp; P03 85,0 &nbsp; P04 100,0 &nbsp; P05 87,5 &nbsp; P06 82,5 &nbsp; P07 87,5 &nbsp; <span style="color:var(--rose);">P08 65,0 (Poor)</span></span>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Results</span><span class="num">11 / 18</span></span></footer>
+</section>
+
+<!-- 12 TARGETS & COMPREHENSION -->
+<section class="slide" id="s12">
+  <h1 class="title">Yang belum tercapai: <em>efisiensi, pemahaman, dan P08</em></h1>
+  <div class="body-area grid-60-40">
+    <div>
+      <table class="data compact target-table">
+        <thead><tr><th>Target Project 11</th><th>Hasil Project 12</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Success 100% tanpa dead-end, T2 naik dari 87,5%</td><td>Semua task 8/8, T2 100%, 0 drop-off</td><td class="ok">Tercapai</td></tr>
+          <tr><td>SUS rata-rata minimal 77,8</td><td>86,9 (Excellent)</td><td class="ok">Tercapai</td></tr>
+          <tr class="hl"><td>Tidak ada partisipan SUS di bawah 68</td><td>7/8 ≥80,3, P08 65,0</td><td class="warn">Belum tercapai</td></tr>
+          <tr><td>T4, T3, T1 tetap 4,9-5,0</td><td>T4 5,00, T3 4,88, T1 5,00</td><td class="warn">Sebagian, T3 turun tipis 0,025</td></tr>
+          <tr class="hl"><td>T5 misclick &lt;15% dan durasi &lt;15 dtk</td><td>37,3% dan 33,2 dtk, 25 misclick sebelum Beranda</td><td class="na">Tidak dapat dinilai adil</td></tr>
+          <tr class="hl"><td>Comprehension ≥85% untuk Tiket Kelas, Sisa tempat, aturan batal, konsekuensi batal</td><td>Tiket Kelas 4/8, Sisa tempat 6/8, nasib tiket 4/8. Aturan H-2 tidak diukur terpisah</td><td class="warn">Belum tercapai</td></tr>
+          <tr><td>Inovatif Design &gt;4,0/7</td><td>5,62</td><td class="ok">Tercapai</td></tr>
+          <tr><td>Gap pragmatik dan hedonik menyempit</td><td>Pragmatik 6,12-6,62, hedonik 5,62-6,50</td><td class="ok">Tercapai</td></tr>
+        </tbody>
+      </table>
+      <p class="caption">Tabel 4.21 Status pencapaian target pengujian Project 11 pada Project 12.</p>
+    </div>
+    <div class="stack">
+      <div class="panel-rose" style="padding:30px 34px;">
+        <div style="font-size:19px;font-weight:700;color:#F6DDE7;">Comprehension check, 8 partisipan</div>
+        <div style="display:flex;flex-direction:column;gap:14px;margin-top:14px;">
+          <div><div style="font-family:var(--display);font-size:42px;line-height:1;">4/8 <span style="font-size:24px;font-family:var(--sans);font-weight:400;color:#F6DDE7;">(50%)</span></div><div style="font-size:21px;color:#F6DDE7;">tepat menjelaskan Tiket Kelas, 0/8 salah arti kapasitas</div></div>
+          <div><div style="font-family:var(--display);font-size:42px;line-height:1;">6/8 <span style="font-size:24px;font-family:var(--sans);font-weight:400;color:#F6DDE7;">(75%)</span></div><div style="font-size:21px;color:#F6DDE7;">tepat menjelaskan Sisa tempat dan jumlah orang</div></div>
+          <div><div style="font-family:var(--display);font-size:42px;line-height:1;">4/8 <span style="font-size:24px;font-family:var(--sans);font-weight:400;color:#F6DDE7;">(50%)</span></div><div style="font-size:21px;color:#F6DDE7;">tepat menjelaskan nasib Tiket Kelas setelah batal</div></div>
+        </div>
+      </div>
+      <div class="panel">
+        <p style="font-size:21px;line-height:1.38;color:var(--body);">Concept test Project 07 mencatat <strong>7/8 benar</strong> untuk Tiket Kelas dan <strong>8/8</strong> untuk Sisa tempat. Pada prototipe, tidak ada yang salah arti kapasitas, tetapi jawabannya belum konsisten dan <strong>target 85% belum tercapai</strong>.</p>
+      </div>
+      <p class="small">Baseline: 7/8 (87,5%) salah mengartikan kuota. 5/8 (62,5%) menjawab hangus atau tidak tahu soal nasib pertemuan setelah batal.</p>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Results</span><span class="num">12 / 18</span></span></footer>
+</section>
+
+<!-- 13 SEMANTIC DIFFERENTIAL & BANDING -->
+<section class="slide" id="s13">
+  <h1 class="title">Visual melompat jauh, <em>39 dari 40 layar</em> dipilih</h1>
+  <div class="body-area grid-60-40">
+    <div>
+      <table class="data compact">
+        <thead><tr><th>Dimensi atau kelompok</th><th>Baseline Project 03</th><th>Baru n=8</th><th>Perubahan</th></tr></thead>
+        <tbody>
+          <tr><td>Pragmatik (4 dimensi)</td><td>5,9-6,3</td><td><strong>6,12-6,62</strong></td><td>Naik di seluruh dimensi</td></tr>
+          <tr class="hl"><td>Hedonik (6 dimensi)</td><td>4,0-5,5</td><td><strong>5,62-6,50</strong></td><td>Semua di atas rentang baseline</td></tr>
+          <tr class="hl"><td>Inovatif Design</td><td>4,0</td><td><strong>5,62</strong></td><td>+1,62, target &gt;4,0 tercapai</td></tr>
+          <tr><td>Ketertarikan</td><td>5,1</td><td><strong>6,50</strong></td><td>+1,40</td></tr>
+        </tbody>
+      </table>
+      <p class="caption">Tabel 4.22 Perbandingan semantic differential baseline dan prototipe baru. Skala 1-7, semakin tinggi semakin positif.</p>
+      <div style="display:flex;gap:18px;margin-top:20px;">
+        <div class="panel" style="flex:1;padding:22px 26px;">
+          <div style="font-size:19px;font-weight:700;color:var(--rose);margin-bottom:8px;">Tiga skala tambahan (1-5)</div>
+          <div style="font-size:21px;line-height:1.45;color:var(--body);">Yakin pembatalan berhasil <strong>4,50</strong><br>Tenang dan yakin saat transaksi <strong>4,63</strong><br>Nyaman membaca teks dan tombol <strong>4,75</strong></div>
+          <p class="small" style="margin-top:8px;">P08 konsisten rendah (2-3). Skor 5 diberikan tujuh partisipan pada skala ketenangan dan kenyamanan membaca, serta enam partisipan pada keyakinan pembatalan (P01 memberi 4).</p>
+        </div>
+        <div class="panel" style="flex:1;padding:22px 26px;">
+          <div style="font-size:19px;font-weight:700;color:var(--rose);margin-bottom:8px;">Sesi Banding Desain</div>
+          <div style="font-family:var(--display);font-size:52px;line-height:1;">39/40</div>
+          <p style="font-size:20px;line-height:1.36;color:var(--body);margin-top:6px;">pilihan layar memilih prototipe baru (97,5%). Beranda, Detail Kelas, Riwayat, Top Up 8/8. Jadwal Saya 7/8, P02 menjawab "Sama saja".</p>
+        </div>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="panel-rose" style="padding:30px 34px;">
+        <div style="font-size:19px;font-weight:700;color:#F6DDE7;">Sesi Banding Desain per layar</div>
+        <table class="data compact" style="margin-top:12px;color:#fff;">
+          <tbody>
+            <tr><td style="border-color:rgba(255,255,255,0.25);">Beranda</td><td class="num" style="border-color:rgba(255,255,255,0.25);">8/8</td></tr>
+            <tr><td style="border-color:rgba(255,255,255,0.25);">Detail Kelas</td><td class="num" style="border-color:rgba(255,255,255,0.25);">8/8</td></tr>
+            <tr><td style="border-color:rgba(255,255,255,0.25);">Riwayat Transaksi</td><td class="num" style="border-color:rgba(255,255,255,0.25);">8/8</td></tr>
+            <tr><td style="border-color:rgba(255,255,255,0.25);">Top Up</td><td class="num" style="border-color:rgba(255,255,255,0.25);">8/8</td></tr>
+            <tr><td style="border-color:rgba(255,255,255,0.25);">Jadwal Saya</td><td class="num" style="border-color:rgba(255,255,255,0.25);">7/8</td></tr>
+            <tr><td style="border:none;font-weight:700;">Total</td><td class="num" style="border:none;font-weight:700;">39/40</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="panel">
+        <p class="quote" style="font-size:27px;">Kesan 5,75 ditarik turun oleh P03 yang memberi 1/7. Tanpa P03, rata-rata Kesan <em>6,43</em>.</p>
+      </div>
+    </div>
+  </div>
+  <div class="banding-row">
+    <div class="banding-copy">
+      <strong>Lima layar yang dibandingkan</strong>
+      <span>Tampilan prototipe baru untuk Beranda, Detail Kelas, Riwayat, Jadwal Saya, dan Top Up.</span>
+    </div>
+    <div class="banding-shots">
+      <figure><img src="../mockup/hero-flow/01-beranda.png" alt="Beranda prototipe baru"><figcaption>Beranda</figcaption></figure>
+      <figure><img src="../mockup/hero-flow/03-detail-kelas.png" alt="Detail Kelas prototipe baru"><figcaption>Detail Kelas</figcaption></figure>
+      <figure><img src="../mockup/hero-flow/14-riwayat.png" alt="Riwayat Transaksi prototipe baru"><figcaption>Riwayat</figcaption></figure>
+      <figure><img src="../mockup/hero-flow/06-jadwal-saya.png" alt="Jadwal Saya prototipe baru"><figcaption>Jadwal Saya</figcaption></figure>
+      <figure><img src="../mockup/hero-flow/09-topup-paket.png" alt="Top Up prototipe baru"><figcaption>Top Up</figcaption></figure>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Results</span><span class="num">13 / 18</span></span></footer>
+</section>
+
+<!-- 14 DISCUSSION: MIRA -->
+<section class="slide" id="s14">
+  <h1 class="title">Skenario Mira: tahu posisinya, <em>yakin tiketnya aman</em></h1>
+  <div class="body-area grid-60-40">
+    <div class="stack">
+      <p class="lead">Mira, ibu rumah tangga, ingin mendaftar kelas yoga dari ponselnya setelah mengatur jadwal keluarga.</p>
+      <div class="panel" style="padding:28px 34px;">
+        <div class="list" style="gap:14px;">
+          <div class="list-item"><span class="mark">1</span><div><p style="font-size:22px;color:var(--body);">Di Beranda, Mira melihat enam Tiket Kelas pada kartu utama. Contoh di kartu menjelaskan bahwa satu kelas memakai satu tiket.</p></div></div>
+          <div class="list-item"><span class="mark">2</span><div><p style="font-size:22px;color:var(--body);">Ia mengetuk tab Kelas, memilih tanggal, dan membuka Detail Kelas. Label Sisa tempat memberi tahu berapa orang yang masih bisa mendaftar, terpisah dari jatah miliknya.</p></div></div>
+          <div class="list-item"><span class="mark">3</span><div><p style="font-size:22px;color:var(--body);">Setelah mengetuk Daftar Kelas, Mira melihat halaman konfirmasi yang merangkum pesanan dan status tiketnya, lalu membuka Jadwal Saya.</p></div></div>
+          <div class="list-item"><span class="mark">4</span><div><p style="font-size:22px;color:var(--body);">Jika jadwal keluarga berubah, ia membaca ketentuan pembatalan di detail kelas dan dapat mengetahui apakah tindakan berhasil dan apakah tiketnya dikembalikan.</p></div></div>
+        </div>
+      </div>
+      <div class="callout"><strong>Namun:</strong> hanya 4 dari 8 partisipan yang menjelaskan nasib tiket setelah batal dengan tepat. Konfirmasi perlu menjelaskan keberhasilan tindakan dan dampaknya terhadap tiket.</div>
+    </div>
+    <div class="stack">
+      <div style="font-size:20px;font-weight:700;color:var(--rose);">Tujuan pengalaman dan dukungannya</div>
+      <table class="data compact">
+        <tbody>
+          <tr><td><strong>Autonomy</strong></td><td>Navigasi lima tab, kembali ke Kelas atau Jadwal lewat jalur tetap</td></tr>
+          <tr><td><strong>Competence</strong></td><td>Penjelasan Tiket Kelas dan pemisahan dari Sisa tempat</td></tr>
+          <tr><td><strong>Security</strong></td><td>Konfirmasi tindakan dan kejelasan konsekuensi pembatalan</td></tr>
+          <tr><td><strong>Physical Thriving</strong></td><td>Hierarki dan kontras mendukung kenyamanan membaca (4,75/5)</td></tr>
+          <tr><td><strong>Stimulation</strong></td><td>Variasi warna, ilustrasi, dan gerak ringan</td></tr>
+        </tbody>
+      </table>
+      <div class="panel" style="padding:24px 28px;">
+        <p style="font-size:21px;line-height:1.4;color:var(--body);">Keyakinan bahwa pembatalan berhasil <strong>4,50/5</strong>, ketenangan saat transaksi <strong>4,63/5</strong>, kenyamanan membaca <strong>4,75/5</strong>. Tujuh dari delapan partisipan memberi 5 pada skala ketenangan dan kenyamanan membaca, enam partisipan pada keyakinan pembatalan.</p>
+      </div>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Discussion</span><span class="num">14 / 18</span></span></footer>
+</section>
+
+<!-- 15 DISCUSSION: LEARNINGS -->
+<section class="slide" id="s15">
+  <h1 class="title">Tiga pembelajaran utama dari <em>Project 12</em></h1>
+  <div class="body-area grid-60-40">
+    <div class="panel-rose" style="min-height:600px;display:flex;flex-direction:column;justify-content:space-between;padding:42px 46px;">
+      <div>
+        <div style="font-size:20px;font-weight:700;color:#F6DDE7;">Pembelajaran 1</div>
+        <h2 style="font-size:47px;line-height:1.14;margin:12px 0 18px;">Keberhasilan tugas harus dibaca bersama efisiensi dan pemahaman</h2>
+        <p style="font-size:23px;line-height:1.42;color:#F6DDE7;">Seluruh task berhasil dan SUS naik ke 86,9. Namun pada Riwayat Transaksi, misclick naik dari 24,1% menjadi 50,6% dan durasi dari 30,1 menjadi 56,8 dtk. Dua partisipan sempat masuk alur top-up.</p>
+      </div>
+      <div style="border-top:1px solid rgba(255,255,255,0.32);padding-top:18px;font-size:21px;line-height:1.4;color:#F6DDE7;">
+        Preferensi layar dan keberhasilan akhir perlu dibaca bersama jalur yang benar-benar ditempuh pengguna. Delapan dari delapan tetap memilih tampilan Riwayat baru di Sesi Banding.
+      </div>
+    </div>
+    <div class="stack" style="gap:22px;">
+      <div class="panel" style="padding:28px 32px;">
+        <div style="font-size:19px;font-weight:700;color:var(--rose);">Pembelajaran 2</div>
+        <h2 style="font-family:var(--display);font-size:33px;line-height:1.16;margin:8px 0 10px;">Makna label diuji saat pengguna memakainya untuk mengambil keputusan</h2>
+        <p style="font-size:21px;line-height:1.38;color:var(--body);">Uji konsep: 7/8 paham Tiket Kelas. Pada prototipe: 4/8 menjelaskan dengan tepat, 0/8 salah arti kapasitas. Nasib tiket setelah batal tepat pada 4/8.</p>
+      </div>
+      <div class="panel" style="padding:28px 32px;">
+        <div style="font-size:19px;font-weight:700;color:var(--rose);">Pembelajaran 3</div>
+        <h2 style="font-family:var(--display);font-size:33px;line-height:1.16;margin:8px 0 10px;">Hasil visual konsisten dengan tujuan desain</h2>
+        <p style="font-size:21px;line-height:1.38;color:var(--body);">Inovatif Design 4,0 → 5,62/7, Ketertarikan 5,1 → 6,50, opinion 4,67 → 4,90, dan 39/40 pilihan layar memilih prototipe baru.</p>
+      </div>
+      <p class="small">Pengujian berikutnya perlu memisahkan langkah onboarding dari tugas mencari saldo tiket agar waktu dan salah klik dapat dibandingkan setara. Komposisi uji yang didominasi mahasiswa membatasi kesimpulan untuk persona utama dan pengguna remaja.</p>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Discussion</span><span class="num">15 / 18</span></span></footer>
+</section>
+
+<!-- 16 DISCUSSION: RECOMMENDATIONS & LIMITATIONS -->
+<section class="slide" id="s16">
+  <h1 class="title">Rekomendasi lanjutan dan <em>batasan yang diakui</em></h1>
+  <div class="body-area grid-60-40">
+    <div>
+      <table class="data compact">
+        <thead><tr><th>Aspek prototipe</th><th>Rekomendasi</th><th>Alasan utama</th></tr></thead>
+        <tbody>
+          <tr><td>Alur inti dan pendaftaran kelas</td><td><strong>Revisi Kecil</strong></td><td>Semua task berhasil, dead-end teratasi. Misclick T2 naik 31,3% → 46,7%, durasi 25,7 → 32,7 dtk. Tinjau penempatan dan label tombol Daftar serta jalur ke detail kelas.</td></tr>
+          <tr class="hl"><td>Navigasi dan akses Riwayat Transaksi</td><td><strong>Revisi Besar</strong></td><td>Misclick T3 24,1% → 50,6%, durasi 30,1 → 56,8 dtk. P04 dan P06 sempat masuk top-up. Bedakan menu Riwayat Transaksi, Kelas Diikuti, dan Top-up.</td></tr>
+          <tr><td>Informasi tiket dan pembatalan kelas</td><td><strong>Revisi Kecil</strong></td><td>Istilah Tiket Kelas mencegah salah tafsir kapasitas (0/8), tetapi hanya 4/8 paham konsekuensi batal. Jelaskan status tiket dikembalikan atau hangus saat konfirmasi dan setelah tindakan.</td></tr>
+          <tr><td>Tampilan visual dan konsistensi desain</td><td><strong>Lanjutkan</strong></td><td>Dipilih pada 39/40 perbandingan layar, opinion naik 4,67 → 4,90, komentar peserta positif.</td></tr>
+        </tbody>
+      </table>
+      <p class="caption">Tabel 4.26 Rekomendasi kelanjutan prototipe.</p>
+    </div>
+    <div class="honest">
+      <h3>Batasan yang tidak disembunyikan</h3>
+      <ul>
+        <li>Komposisi 6 mahasiswa, 2 IRT, 0 remaja. Persona utama hanya 2 dari 8.</li>
+        <li>Perangkat: 3 Windows desktop, 3 Android, 2 iPad, di luar target ponsel 360-390 px.</li>
+        <li>P03 menyebut kendala iPad di formulir, log Maze mencatat Android.</li>
+        <li>T5 mencakup Launch Screen, Onboarding, dan Login, sehingga tidak sebanding dengan baseline.</li>
+        <li>Aturan batal H-2 pukul 11.00 tidak diukur sebagai butir terpisah.</li>
+        <li>P08 memperoleh SUS 65,0 (Poor) dan skor 2-3 pada skala tambahan.</li>
+        <li>Target comprehension 85% belum tercapai.</li>
+      </ul>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Discussion</span><span class="num">16 / 18</span></span></footer>
+</section>
+
+<!-- 17 CONCLUSION -->
+<section class="slide" id="s17">
+  <h1 class="title">Kesimpulan: alur inti dipertahankan, <em>pengalaman naik</em></h1>
+  <div class="body-area grid-60-40">
+    <div class="stack">
+      <p class="lead">Desain lama sudah mendukung pemesanan kelas, top-up, dan pembatalan. Hambatan utamanya adalah istilah kuota yang membingungkan, akses informasi yang sulit diprediksi, umpan balik pembatalan yang kurang jelas, serta tampilan yang kurang menarik.</p>
+      <p class="lead">Redesain mempertahankan alur inti dan menata interaksi melalui navigasi lima tab, pemisahan Tiket Kelas dari Sisa tempat, konfirmasi tindakan, serta hierarki visual dalam palet pink studio.</p>
+      <div class="panel-rose" style="padding:30px 36px;">
+        <p style="font-size:22px;line-height:1.4;color:#F6DDE7;">Pada uji prototipe dengan delapan partisipan, seluruh enam tugas berhasil diselesaikan. Rata-rata SUS naik dari 77,8 menjadi 86,9, opinion scale dari 4,67 menjadi 4,90, dan pendaftaran berhasil diselesaikan oleh seluruh partisipan setelah jalan buntu prototipe lama diatasi.</p>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="panel" style="padding:30px 34px;">
+        <div style="font-size:20px;font-weight:700;color:var(--rose);margin-bottom:12px;">Perubahan angka kunci</div>
+        <table class="data compact">
+          <tbody>
+            <tr><td>Rata-rata SUS</td><td class="num"><strong>77,8 → 86,9</strong></td></tr>
+            <tr><td>Opinion scale</td><td class="num"><strong>4,67 → 4,90</strong></td></tr>
+            <tr><td>Success rate</td><td class="num"><strong>100% di 6 task</strong></td></tr>
+            <tr><td>Inovatif Design</td><td class="num"><strong>4,0 → 5,62/7</strong></td></tr>
+            <tr><td>Ketertarikan</td><td class="num"><strong>5,1 → 6,50</strong></td></tr>
+            <tr><td>Sesi Banding Desain</td><td class="num"><strong>39/40 layar</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><strong>Catatan jujur:</strong> target pemahaman 85% belum tercapai dan satu partisipan (P08) masih memperoleh SUS di bawah 68. Perbaikan berikutnya berfokus pada efisiensi Riwayat Transaksi dan pendaftaran, serta pemahaman tiket dan pembatalan.</div>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Conclusion</span><span class="num">17 / 18</span></span></footer>
+</section>
+
+<!-- 18 FOLLOW UP & THANKS -->
+<section class="slide" id="s18">
+  <h1 class="title">Tindak lanjut: <em>tiga langkah berikutnya</em></h1>
+  <div class="body-area" style="display:flex;flex-direction:column;justify-content:space-between;">
+    <div class="stage-flow" style="grid-template-columns:1.15fr 1.15fr 1fr;gap:44px;">
+      <div class="stage-item"><span class="proj">Langkah 1</span><h3 style="font-size:34px;">Perjelas jalur ke Riwayat Transaksi</h3><p style="font-size:21px;">Bedakan tujuan tab Pembelian Tiket dan Kelas Diikuti, pisahkan tombol menuju Riwayat dari akses top-up, dan tinjau label serta penempatan tombol menuju Detail Kelas dan Daftar Kelas. Pada uji berikutnya, rekam jalur, jumlah ketukan, salah klik, dan durasi tiap tugas.</p></div>
+      <div class="stage-item"><span class="proj">Langkah 2</span><h3 style="font-size:34px;">Jelaskan penggunaan dan pengembalian tiket saat dibutuhkan</h3><p style="font-size:21px;">Tampilkan contoh singkat penggunaan satu tiket di dekat saldo atau tombol daftar. Saat membatalkan, tulis batas waktu dan dampaknya pada tiket di dialog konfirmasi, lalu tampilkan status tiket setelah tindakan selesai. Uji pemahaman sebagai butir terpisah dengan target minimal 85%.</p></div>
+      <div class="stage-item"><span class="proj">Langkah 3</span><h3 style="font-size:34px;">Pertahankan pola visual dan uji ulang setelah revisi</h3><p style="font-size:21px;">Pertahankan palet pink, hierarki informasi, dan kontras yang sudah diterima baik. Mulai pengukuran tugas melihat saldo dari Beranda agar sebanding dengan baseline. Libatkan lebih banyak pengguna dari persona utama dan periksa keterbacaan serta tata letak pada tablet.</p></div>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:26px;">
+      <div>
+        <div style="font-family:var(--display);font-size:76px;line-height:1;color:var(--rose);">Terima kasih</div>
+        <p style="font-size:24px;line-height:1.4;color:var(--body);margin-top:14px;max-width:1050px;">Design Explanation Report, Kelompok Kulit Ayam Slebew. Pertanyaan dan diskusi dipersilakan.</p>
+      </div>
+      <div class="cover-team" style="grid-template-columns:1fr;gap:8px;margin-top:0;text-align:right;">
+        <div class="member">Rifky Muhammad Prayudhi <span class="nim">103022400003</span></div>
+        <div class="member">Muhamad Naufal Nabillansyah <span class="nim">103022400073</span></div>
+        <div class="member">Aruna Jannu Rezasyah <span class="nim">103022430015</span></div>
+        <div class="member">Joanne Agnesia Nempung <span class="nim">103022400114</span></div>
+      </div>
+    </div>
+  </div>
+  <footer class="slide-footer"><span class="brand">Design Explanation Report - Danta Yoga Studio</span><span class="meta"><span class="sec">Conclusion</span><span class="num">18 / 18</span></span></footer>
+</section>
+
+</div>
+<div class="controls" aria-hidden="true">
+  <button type="button" id="prev">Prev</button>
+  <button type="button" id="next">Next</button>
+</div>
+<script>
+(function(){
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var stage = document.getElementById('stage');
+  var params = new URLSearchParams(location.search);
+  var idx = 0;
+  if(params.has('slide')){
+    document.body.classList.add('capture');
+    idx = Math.max(0, Math.min(slides.length - 1, parseInt(params.get('slide'), 10) - 1));
+  }
+  function show(i){
+    idx = Math.max(0, Math.min(slides.length - 1, i));
+    slides.forEach(function(s, n){ s.classList.toggle('active', n === idx); });
+  }
+  function fit(){
+    if(document.body.classList.contains('capture')) return;
+    var sw = window.innerWidth / 1920;
+    var sh = window.innerHeight / 1080;
+    var scale = Math.min(sw, sh);
+    var x = (window.innerWidth - 1920 * scale) / 2;
+    var y = (window.innerHeight - 1080 * scale) / 2;
+    stage.style.transform = 'translate(' + x + 'px,' + y + 'px) scale(' + scale + ')';
+  }
+  show(idx);
+  fit();
+  window.addEventListener('resize', fit);
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' '){ e.preventDefault(); show(idx + 1); }
+    if(e.key === 'ArrowLeft' || e.key === 'PageUp'){ e.preventDefault(); show(idx - 1); }
+    if(e.key === 'Home'){ show(0); }
+    if(e.key === 'End'){ show(slides.length - 1); }
+  });
+  document.getElementById('prev').addEventListener('click', function(){ show(idx - 1); });
+  document.getElementById('next').addEventListener('click', function(){ show(idx + 1); });
+})();
+</script>
+</body>
+</html>
